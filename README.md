@@ -1,0 +1,23 @@
+# Qrossword by QEC Labs
+
+**A little quantum. Every day.**
+
+Daily quantum crosswords for newcomers, engineers and researchers. Three difficulty tracks, mobile play, hints, reveals, learning cards, archive, local progress and spoiler-free sharing. The original v2 application is preserved byte-for-byte. No backend, sign-in, ads or external JavaScript.
+
+## Play
+Open index.html locally (embedded original launch bank), or use a static server for the updated puzzles.json. Once Pages is enabled, the project URL is https://nithinitzme.github.io/Qrossword/ until the custom domain is connected.
+
+## Deployment
+1. In [Settings > Pages](https://github.com/nithinitzme/Qrossword/settings/pages), choose **GitHub Actions** as the source. In Settings > Actions > General, ensure Actions and repository-content writes are permitted.
+2. Open [Actions](https://github.com/nithinitzme/Qrossword/actions), select Qrossword daily generation and Pages, and Run workflow on main. Check both jobs succeeded. A failed validation prevents deployment. GitHub scheduling is best effort; a second daily run is a retry and is idempotent.
+3. Verify the domain in personal GitHub Pages settings using GitHub's TXT instructions. In the repository Pages settings, enter qrossword.qeclabs.com. At the DNS provider add CNAME **qrossword** pointing to **nithinitzme.github.io** (no URL or path). Do not modify the apex, MX or existing website records. Enable Enforce HTTPS when available. Test the final URL and add a link from qeclabs.com.
+4. Enable Actions failure notifications in GitHub account settings and monitor the first few daily runs.
+
+## Maintenance
+- Node.js 22, no npm dependencies. Run `node scripts/generate.cjs --days 30` then `node --test tests/*.test.cjs`.
+- UTC dates; daily runs at 00:17 and 12:37 UTC maintain a 30-date buffer, preserving published grids and rotating least-recently seen terms. Daily generation and Pages deployment share a workflow to avoid GITHUB_TOKEN recursive-trigger problems. Generation writes the updated JSON only after successful validation; commits only changed files.
+- Vocabulary is in data/terms.json, grouped by easy/medium/hard. Add original scientifically accurate clues, optional hints, explanatory notes and reference links by PR. Avoid copying others' clues. PR checks are read-only. Structural validation does not establish scientific accuracy. New and legacy references need editorial review.
+- social_post.json is a draft teaser only; no social account posting is enabled. No API keys required or stored.
+
+## Limitations
+Static site contains puzzle answers and future editions in JSON, though the UI hides future dates. No competitive prize leaderboard. Repetition is unavoidable with a finite vocabulary, and the advanced track has fewer words than the Mini. Local storage is device-specific. The crossword layout is criss-cross rather than a fully checked newspaper crossword. No live browser/DNS verification, analytics or social posting yet. Review and expand the vocabulary before broad promotion.
