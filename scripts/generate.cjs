@@ -29,7 +29,7 @@ function validate(p){
 
 function rng(seed){let x=seed>>>0;return ()=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return x/4294967296}}
 
-function layout(pool,count,seed){
+function layout(pool,count,seed,maxSide=15){
  const rand=rng(seed),key=(r,c)=>`${r},${c}`;
  let best=null,bestScore=-Infinity;
  for(let attempt=0;attempt<40;attempt++){
@@ -43,7 +43,7 @@ function layout(pool,count,seed){
    for(let i=0;i<n;i++){const rr=r+i*dr,cc=c+i*dc,old=cells.get(key(rr,cc));if(old){if(old.ch!==e.answer[i]||old.dirs.includes(d))return null;cross++}else if(cells.has(key(rr+dc,cc+dr))||cells.has(key(rr-dc,cc-dr)))return null}
    if(!cross)return null;
    const b=[Math.min(bounds[0],r),Math.max(bounds[1],r+(n-1)*dr),Math.min(bounds[2],c),Math.max(bounds[3],c+(n-1)*dc)];
-   if(b[1]-b[0]>=15||b[3]-b[2]>=15)return null;
+   if(b[1]-b[0]>=maxSide||b[3]-b[2]>=maxSide)return null;
    return {e,r,c,d,b,cross,score:cross*45-(b[1]-b[0]+1)*(b[3]-b[2]+1)*.28-Math.abs((b[1]-b[0])-(b[3]-b[2]))*1.1+rand()*12}
   }
   while(placed.length<count){
@@ -94,7 +94,7 @@ function maintain(bank,terms,date,days=30){
  }
  out.sort((a,b)=>a.date.localeCompare(b.date)||["easy","medium","hard"].indexOf(a.difficulty)-["easy","medium","hard"].indexOf(b.difficulty));bankCheck(out);return out
 }
-module.exports={validate,bankCheck,maintain};
+module.exports={validate,bankCheck,maintain,layout};
 if(require.main===module){
  const fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'..');
  const args=process.argv.slice(2),get=(k,d)=>args.includes(k)?args[args.indexOf(k)+1]:d;
