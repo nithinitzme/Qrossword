@@ -79,7 +79,15 @@ function maintain(bank,terms,date,days=30){
    const last=new Map(),uses=new Map();for(const p of out.filter(p=>p.date<=day).sort((a,b)=>a.date.localeCompare(b.date)))for(const e of [...p.across,...p.down]){last.set(e.answer,p.date);uses.set(e.answer,(uses.get(e.answer)||0)+1)}
    const sorted=terms[level].slice().sort((a,b)=>(last.get(a.answer)||"").localeCompare(last.get(b.answer)||"")||(uses.get(a.answer)||0)-(uses.get(b.answer)||0)||a.answer.localeCompare(b.answer));
    const seed=Number(day.replace(/-/g,""))+count*991;let grid;
-   for(const n of [Math.min(20,sorted.length),Math.min(32,sorted.length),sorted.length]){try{grid=layout(sorted.slice(0,n),count,seed+n);break}catch{}}
+   // Enforce a recent-use cooldown when feasible, then relax it only if no valid grid fits.
+   const target=Math.min(7,Math.max(1,Math.floor(sorted.length/count)-1));
+   for(let cooldown=target;cooldown>=0&&!grid;cooldown--){
+    const eligible=sorted.filter(t=>!last.has(t.answer)||(Date.parse(day)-Date.parse(last.get(t.answer)))/86400000>cooldown);
+    if(eligible.length<count)continue;
+    for(const n of [...new Set([Math.min(count+4,eligible.length),Math.min(count+8,eligible.length),Math.min(24,eligible.length),eligible.length])]){
+     try{grid=layout(eligible.slice(0,n),count,seed+n+cooldown*101);break}catch{}
+    }
+   }
    if(!grid)throw Error(`No valid ${level} grid for ${day}`);
    out.push({id:`qross-${day}-${level}`,date:day,dayNumber:Math.round((d-base)/86400000)+1,title,difficulty:level,...grid})
   }

@@ -23,3 +23,25 @@ test('editorial review is complete and approved content is hash-bound',()=>{cons
 
 
 test('publication approval records its reviewer type accurately',()=>{const a=require('../data/editorial-approval.json');if(a.status==='approved')assert.ok(['delegated_ai','human'].includes(a.reviewerType));});
+
+test('browser application parses and progress helpers are deterministic and backward compatible',()=>{
+ const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+ const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
+ const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+ assert.ok(scripts.length);for(const s of scripts)new vm.Script(s[1]);
+ const helpers=html.split('// BEGIN QROSSWORD PROGRESS HELPERS')[1].split('// END QROSSWORD PROGRESS HELPERS')[0].replace(/^ \(also exercised by node tests\)/,'');
+ const ctx=vm.createContext({});vm.runInContext(helpers,ctx);
+ const q=(id,date,difficulty,answer)=>({id,date,difficulty,across:[{answer,explanation:'Learning note',refUrl:'https://example.com'}],down:[]});
+ const puzzles=[q('a','2026-12-01','easy','QUBIT'),q('b','2026-12-01','medium','QUBIT'),q('c','2026-12-01','hard','CODE'),q('d','2026-12-02','easy','SPIN'),q('e','2026-12-03','medium','PHASE')];
+ const h={a:{played:'2026-12-01',seconds:40,assisted:false},b:{played:'2026-12-01',seconds:20,assisted:true},c:{played:'',seconds:2,assisted:true},d:{played:'2026-12-02',seconds:50,assisted:false},e:{played:'2026-12-03',seconds:30,assisted:false}};
+ const m=ctx.progressMetrics(h,puzzles,'2026-12-04');
+ assert.equal(m.completed,5);assert.equal(m.uniqueTerms,4);assert.equal(m.unassisted,3);assert.equal(m.longest,3);assert.equal(m.current,3);assert.equal(m.best.easy,40);assert.equal(m.triple,true);
+ assert.ok(ctx.milestones(m).find(x=>x.id==='triple').earned);assert.equal(ctx.milestones(m).find(x=>x.id==='fifty').earned,false);
+ assert.equal(ctx.featuredConcept(puzzles[0]).answer,'QUBIT');assert.equal(ctx.featuredConcept({...puzzles[0],across:[]}),null);
+ const zero=ctx.progressMetrics({},puzzles,'2026-12-04');assert.equal(zero.completed,0);assert.equal(zero.longest,0);
+});
+test('next-day generation avoids immediate repeats when the current vocabulary permits',()=>{
+ const date=bank.at(-1).date,next=new Date(Date.parse(date+'T00:00:00Z')+86400000).toISOString().slice(0,10);
+ const out=maintain(bank,terms,next,1),prior=new Set(bank.filter(p=>p.date===date).flatMap(p=>[...p.across,...p.down].map(e=>e.answer)));
+ for(const p of out.filter(p=>p.date===next))for(const e of [...p.across,...p.down])assert.ok(!prior.has(e.answer),'Immediate repeat: '+e.answer);
+});
