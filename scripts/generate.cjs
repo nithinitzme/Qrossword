@@ -93,6 +93,7 @@ function maintain(bank,terms,date,days=30){
    const chosen=[...grid.across,...grid.down].map(e=>byAnswer.get(e.answer));
    const quality=p=>{const filled=p.grid.flat().filter(Boolean).length;const cross=[...p.across,...p.down].reduce((n,e)=>n+e.length,0)-filled;return cross/filled+(filled/(p.rows*p.cols))*.04};
    for(let i=1;i<=3;i++){try{const alternative=layout(chosen,count,seed+i*7919,15,true);if(quality(alternative)>quality(grid))grid=alternative}catch{}}
+   grid=require('./crossing-optimizer.cjs').optimizeGrid(grid,{width:48});validate(grid);
    out.push({id:`qross-${day}-${level}`,date:day,dayNumber:Math.round((d-base)/86400000)+1,title,difficulty:level,...grid})
   }
  }
