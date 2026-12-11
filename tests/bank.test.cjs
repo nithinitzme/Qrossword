@@ -45,3 +45,10 @@ test('next-day generation avoids immediate repeats when the current vocabulary p
  const out=maintain(bank,terms,next,1),prior=new Set(bank.filter(p=>p.date===date).flatMap(p=>[...p.across,...p.down].map(e=>e.answer)));
  for(const p of out.filter(p=>p.date===next))for(const e of [...p.across,...p.down])assert.ok(!prior.has(e.answer),'Immediate repeat: '+e.answer);
 });
+
+test('PWA manifest, service worker and icon assets are structurally valid',()=>{
+ const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),root=path.join(__dirname,'..');
+ const manifest=JSON.parse(fs.readFileSync(path.join(root,'manifest.webmanifest'),'utf8'));assert.equal(manifest.scope,'./');assert.equal(manifest.start_url,'./');assert.equal(manifest.display,'standalone');
+ const {png}=require('../scripts/app-icons.cjs');for(const n of [192,512]){const b=png(n);assert.equal(b.subarray(0,8).toString('hex'),'89504e470d0a1a0a');assert.equal(b.readUInt32BE(16),n);assert.equal(b.readUInt32BE(20),n);assert.ok(manifest.icons.some(x=>x.sizes===n+'x'+n&&x.src==='icons/icon-'+n+'.png'));}
+ const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');new vm.Script(sw);assert.ok(sw.includes('puzzles.json'));assert.ok(sw.includes("req.method!=='GET'"));const html=fs.readFileSync(path.join(root,'index.html'),'utf8');assert.ok(html.includes('manifest.webmanifest'));assert.ok(html.includes("register('./sw.js')"));assert.ok(html.includes('scienceFigure(c.answer)'));
+});

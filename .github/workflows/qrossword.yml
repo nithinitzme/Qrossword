@@ -60,7 +60,8 @@ jobs:
       - name: Stage public files
         run: |
           mkdir -p _site
-          cp index.html puzzles.json _site/
+          cp index.html puzzles.json manifest.webmanifest sw.js _site/
+          node scripts/app-icons.cjs _site/icons
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

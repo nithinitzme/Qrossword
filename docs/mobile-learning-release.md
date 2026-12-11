@@ -1,0 +1,7 @@
+# Mobile and learning release
+
+- Progressive web app: relative manifest scope, generated 192/512 PNG icons, optional install prompt, Safari instructions and a scope-isolated service worker. Network-first puzzle and page retrieval with cached fallback; no external requests cached. Offline cache requires a successful initial online load. Native installability and offline behavior still need device testing.
+- Five original schematic SVG diagrams for qubit states, Bell circuit, Tanner graph, repetition code and dephasing, visible only after completion. They illustrate idealized concepts rather than hardware results.
+- 42 new terms; Mini 61→69, Explorer 77→91, Research 28→48. Source matching from retrieved IBM instructional pages, paper abstracts and technical documentation; not independent peer review. Delegated AI approval rehashed for the exact vocabulary and ledger. Existing puzzle grids and embedded bank are unchanged; new terms enter on newly generated dates. No new account data or tracking.
+
+New terms: MEASURE, CONTROL, TARGET, SHOT, OUTCOME, SUPERPOSITION, ROTATION, PROBABILITY, TOFFOLI, FREDKIN, TENSOR, TRACE, MIXED, CHANNEL, DEPHASING, RELAXATION, DEPOLARIZING, CLONING, KICKBACK, DETECTOR, PHYSICAL, REPETITION, KRAUS, CHOI, STINESPRING, PARTIALTRACE, ANTICOMMUTE, EIGENSPACE, COMMUTING, GENERATORS, SYNDROMEBIT, OSD, UNIONFIND, LIFTEDPRODUCT, NONABELIAN, ASYMPTOTIC, BLOCKLENGTH, OBSERVABLE, CIRCUITFAULT, LOGICALFRAME, DISTANCEBOUND, NONCLIFFORD.

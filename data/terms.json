@@ -548,6 +548,78 @@
       "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
       "hint": "Constructive or destructive.",
       "explanation": "Relative phases determine how amplitudes add before squared magnitudes become probabilities."
+    },
+    {
+      "answer": "MEASURE",
+      "clue": "Obtain a classical outcome by observing a quantum system",
+      "explanation": "A projective measurement of a qubit in the computational basis yields zero or one according to its state; it generally changes that state.",
+      "hint": "What a detector does.",
+      "ref": "IBM Quantum Learning — Bits, gates and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "CONTROL",
+      "clue": "Qubit that determines whether a controlled gate acts on its target",
+      "explanation": "For a controlled-X gate, the target is flipped in the branch where the controlling qubit is one. A superposed control can produce entanglement.",
+      "hint": "Opposite role to target.",
+      "ref": "IBM Quantum Learning — Circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/circuits",
+      "topic": "Quantum Algorithms"
+    },
+    {
+      "answer": "TARGET",
+      "clue": "Qubit acted on conditionally by a controlled gate",
+      "explanation": "A controlled-NOT applies X on this qubit in the control-one branch; the operation acts coherently on superpositions.",
+      "hint": "The receiving wire of a CNOT.",
+      "ref": "IBM Quantum Learning — Circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/circuits",
+      "topic": "Quantum Algorithms"
+    },
+    {
+      "answer": "SHOT",
+      "clue": "One execution of a quantum circuit yielding a sample of measurement outcomes",
+      "explanation": "Repeating a circuit many times gives a histogram rather than a direct list of its amplitudes.",
+      "hint": "One run of an experiment.",
+      "ref": "IBM Quantum Learning — Bits, gates and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "OUTCOME",
+      "clue": "Result recorded in a quantum measurement",
+      "explanation": "A measurement can produce different results on identical state preparations; repeated observations estimate their probabilities.",
+      "hint": "What happened after a measurement.",
+      "ref": "IBM Quantum Learning — Bits, gates and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "SUPERPOSITION",
+      "clue": "Linear combination of quantum basis states",
+      "explanation": "For a pure qubit, two complex coefficients determine its state up to global phase; this is not a classical mixture.",
+      "hint": "The state after H acts on zero is an example.",
+      "ref": "IBM Quantum Learning — Bits, gates and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "ROTATION",
+      "clue": "Turning operation on the Bloch sphere describing a single-qubit unitary up to global phase",
+      "explanation": "A rotation is specified by an axis and angle; a Pauli X operation is equivalent up to phase to a half-turn about the x axis.",
+      "hint": "An angular transformation.",
+      "ref": "IBM Quantum Learning — Bits, gates and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "PROBABILITY",
+      "clue": "Number between zero and one describing the likelihood of a measurement result",
+      "explanation": "For an orthonormal basis measurement of a pure state, the squared magnitude of each basis amplitude gives the corresponding value.",
+      "hint": "A fair binary coin has one half for each outcome.",
+      "ref": "IBM Quantum Learning — Bits, gates and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
     }
   ],
   "medium": [
@@ -1243,6 +1315,132 @@
       "refUrl": "https://www.nature.com/articles/s41586-024-07107-7",
       "hint": "Timetable.",
       "explanation": "Extraction gate ordering changes propagated faults; decoder update ordering affects convergence and latency."
+    },
+    {
+      "answer": "TOFFOLI",
+      "clue": "Surname of the double-controlled NOT gate",
+      "explanation": "This reversible three-qubit gate flips the target in the branch where both controls are one.",
+      "hint": "Also called CCX.",
+      "ref": "IBM Quantum Learning — Circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/circuits",
+      "topic": "Quantum Algorithms"
+    },
+    {
+      "answer": "FREDKIN",
+      "clue": "Surname of the controlled-SWAP gate",
+      "explanation": "It conditionally exchanges two target qubits when its control is one.",
+      "hint": "One control and two exchangeable targets.",
+      "ref": "IBM Quantum Learning — Circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/circuits",
+      "topic": "Quantum Algorithms"
+    },
+    {
+      "answer": "TENSOR",
+      "clue": "___ product: operation combining state spaces of separate quantum systems",
+      "explanation": "The tensor product of two two-dimensional state spaces has dimension four; not all joint states factor into products.",
+      "hint": "Symbolized by a circled multiplication sign.",
+      "ref": "IBM Quantum Learning — Multiple systems and reduced states",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/multiple-systems",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "TRACE",
+      "clue": "Sum of diagonal entries of a square matrix",
+      "explanation": "A normalized density matrix has this quantity equal to one; taking a partial version produces a reduced state.",
+      "hint": "The operation written Tr.",
+      "ref": "IBM Quantum Learning — Multiple systems and reduced states",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/multiple-systems",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "MIXED",
+      "clue": "___ state: density operator that is not a rank-one projector",
+      "explanation": "Such a state can describe statistical uncertainty or a subsystem entangled with another system.",
+      "hint": "Opposite of pure.",
+      "ref": "IBM Quantum Learning — Multiple systems and reduced states",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/multiple-systems",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "CHANNEL",
+      "clue": "Completely positive trace-preserving linear map on density operators",
+      "explanation": "It models deterministic quantum evolution including noise; unitary transformations are special cases.",
+      "hint": "A quantum communication or noise map.",
+      "ref": "IBM Quantum Learning — Channel representations",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/quantum-channels/representations-of-channels",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "DEPHASING",
+      "clue": "Noise process suppressing off-diagonal coherences in a specified basis",
+      "explanation": "In the computational basis, pure dephasing leaves populations unchanged while reducing coherence.",
+      "hint": "Phase information is lost.",
+      "ref": "IBM Quantum Learning — Noise and errors",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/noise-and-errors",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "RELAXATION",
+      "clue": "Process by which a quantum system tends toward equilibrium populations",
+      "explanation": "Energy relaxation in a qubit can change excited-state populations; it is distinct from pure dephasing.",
+      "hint": "Associated with T1 in qubit experiments.",
+      "ref": "IBM Quantum Learning — Noise and errors",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/noise-and-errors",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "DEPOLARIZING",
+      "clue": "___ channel: noise model mixing a state with the maximally mixed state",
+      "explanation": "This channel shrinks the Bloch vector toward the origin for the usual positive mixing parameter.",
+      "hint": "The output becomes less polarized.",
+      "ref": "IBM Quantum Learning — Noise and errors",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/noise-and-errors",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "CLONING",
+      "clue": "Making an exact independent copy of an arbitrary unknown quantum state, forbidden by a theorem",
+      "explanation": "Quantum theory permits copying orthogonal known alternatives but not a universal exact copying operation for arbitrary states.",
+      "hint": "The no-___ theorem.",
+      "ref": "IBM Quantum Learning — Limitations on quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/limitations-on-quantum-information",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "KICKBACK",
+      "clue": "Phase ___: transfer of an eigenvalue phase to a control branch of a controlled unitary",
+      "explanation": "If the target is an eigenstate of the unitary, its eigenvalue can become a relative phase on the control qubit.",
+      "hint": "A key mechanism in phase estimation.",
+      "ref": "IBM Quantum Learning — Phase-estimation procedure",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/phase-estimation-and-factoring/phase-estimation-procedure",
+      "topic": "Quantum Algorithms"
+    },
+    {
+      "answer": "DETECTOR",
+      "clue": "Parity of measurement outcomes whose ideal value is predictable in a detector error model",
+      "explanation": "A deviation from the predicted parity flags a detection event; faults may flip several detectors.",
+      "hint": "Often compares successive check measurements.",
+      "ref": "NVIDIA CUDA-Q QEC — Detector Error Models",
+      "refUrl": "https://nvidia.github.io/cudaq-qec/components/qec/detector_error_models.html",
+      "topic": "QEC"
+    },
+    {
+      "answer": "PHYSICAL",
+      "clue": "___ qubit: device-level quantum degree of freedom used to encode protected information",
+      "explanation": "A logical qubit generally uses multiple such degrees of freedom, plus resources for operations and checks.",
+      "hint": "Opposite of logical in QEC.",
+      "ref": "IBM Quantum Learning — Error correction I",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-i",
+      "topic": "QEC"
+    },
+    {
+      "answer": "REPETITION",
+      "clue": "___ code: simple encoding that stores redundant copies of a classical bit",
+      "explanation": "Its quantum version protects against a selected Pauli error type, not arbitrary single-qubit errors without additional structure.",
+      "hint": "Three-bit majority voting is the classical example.",
+      "ref": "IBM Quantum Learning — Error correction I",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-i",
+      "topic": "QEC"
     }
   ],
   "hard": [
@@ -1497,6 +1695,186 @@
       "hint": "Blend new messages with old ones.",
       "ref": "Erasure Decoding for Quantum LDPC Codes via Belief Propagation with Guided Decimation (2024 preprint)",
       "explanation": "Combining old and new message values can reduce oscillations. The cited erasure-decoding study reports benefits in some cases, not a universal guarantee."
+    },
+    {
+      "answer": "KRAUS",
+      "clue": "Surname of the operator representation of a quantum channel",
+      "explanation": "For a trace-preserving channel the sum of each operator adjoint times itself is the identity; the representation is not unique.",
+      "hint": "An operator-sum representation.",
+      "ref": "IBM Quantum Learning — Channel representations",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/quantum-channels/representations-of-channels",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "CHOI",
+      "clue": "Surname associated with the matrix representation obtained by applying a channel to part of a maximally entangled operator",
+      "explanation": "Complete positivity corresponds to positivity of the matrix; trace preservation gives a partial-trace constraint, with normalization depending on convention.",
+      "hint": "Related to the channel-state correspondence.",
+      "ref": "IBM Quantum Learning — Equivalence of channel representations",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/quantum-channels/representation-equivalence",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "STINESPRING",
+      "clue": "Surname of the dilation theorem representing channels using an isometry and an environment",
+      "explanation": "A channel can be realized by an isometric embedding followed by discarding an environment; this is equivalent to an operator-sum representation.",
+      "hint": "A dilation theorem in operator theory.",
+      "ref": "IBM Quantum Learning — Equivalence of channel representations",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/quantum-channels/representation-equivalence",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "PARTIALTRACE",
+      "clue": "Operation discarding one subsystem from a joint density operator (no space)",
+      "explanation": "It preserves predictions for measurements on the retained subsystem; an entangled pure joint state can yield a mixed reduced state.",
+      "hint": "Sum over a basis of the discarded subsystem.",
+      "ref": "IBM Quantum Learning — Multiple systems and reduced states",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/multiple-systems",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "ANTICOMMUTE",
+      "clue": "Have operator products AB and BA that are negatives of one another",
+      "explanation": "Two distinct nonidentity single-qubit Pauli matrices have this relation. A Pauli error with this relation to a stabilizer generator flips its eigenvalue.",
+      "hint": "The anticommutator vanishes.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "EIGENSPACE",
+      "clue": "Subspace spanned by eigenvectors belonging to a specified eigenvalue, together with zero",
+      "explanation": "Stabilizer codes are the intersection of the plus-one spaces of their commuting generators.",
+      "hint": "A subspace rather than a scalar.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "COMMUTING",
+      "clue": "Describes operators for which AB equals BA",
+      "explanation": "Commuting Hermitian operators admit a common eigenbasis in finite dimensions, enabling compatible stabilizer constraints.",
+      "hint": "Their commutator is zero.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "GENERATORS",
+      "clue": "Elements whose products produce every element of a specified group",
+      "explanation": "Independent commuting stabilizer generators determine the syndrome bits and the common code space; redundant generators can also be measured.",
+      "hint": "A generating set of a group.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "SYNDROMEBIT",
+      "clue": "Binary record of an ideal stabilizer generator's plus or minus eigenvalue (no space)",
+      "explanation": "The bit convention usually maps plus one to zero and minus one to one. The full pattern need not identify an error uniquely.",
+      "hint": "One component of a syndrome.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "OSD",
+      "clue": "Three-letter abbreviation for ordered-statistics decoding",
+      "explanation": "In BP-assisted quantum LDPC decoding, reliability information helps select variables for a syndrome-consistent post-processing step.",
+      "hint": "A common BP postprocessor.",
+      "ref": "Roffe et al. (2020), Decoding Across the Quantum LDPC Code Landscape",
+      "refUrl": "https://arxiv.org/abs/2005.07016",
+      "topic": "QEC Papers"
+    },
+    {
+      "answer": "UNIONFIND",
+      "clue": "Decoder family based on growing and merging clusters of detection events (no hyphen)",
+      "explanation": "The cited topological-code algorithm uses disjoint-set data structures and has an almost-linear time complexity under its stated conditions.",
+      "hint": "Named after two operations on disjoint sets.",
+      "ref": "Delfosse and Nickerson (2017 preprint), Almost-linear time decoding algorithm for topological codes",
+      "refUrl": "https://arxiv.org/abs/1709.06218",
+      "topic": "QEC Papers"
+    },
+    {
+      "answer": "LIFTEDPRODUCT",
+      "clue": "QLDPC construction extending product codes using algebraic lifts (no space)",
+      "explanation": "Panteleev and Kalachev used non-Abelian constructions to prove existence of asymptotically good quantum LDPC families. This is a theoretical result.",
+      "hint": "The LP in LP codes.",
+      "ref": "Panteleev and Kalachev (2021 preprint), Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+      "refUrl": "https://arxiv.org/abs/2111.03654",
+      "topic": "QEC Papers"
+    },
+    {
+      "answer": "NONABELIAN",
+      "clue": "Describes a group whose elements need not commute (no hyphen)",
+      "explanation": "Products depend on order for at least one pair of elements. Such groups feature in some lifted-product constructions.",
+      "hint": "Not commutative.",
+      "ref": "Panteleev and Kalachev (2021 preprint), Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+      "refUrl": "https://arxiv.org/abs/2111.03654",
+      "topic": "QEC Papers"
+    },
+    {
+      "answer": "ASYMPTOTIC",
+      "clue": "___ goodness: rate and relative minimum distance both bounded away from zero along a growing code family",
+      "explanation": "The qLDPC conjecture was resolved by a construction satisfying these scaling conditions while retaining sparse checks.",
+      "hint": "A statement about growing blocklength.",
+      "ref": "Panteleev and Kalachev (2021 preprint), Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+      "refUrl": "https://arxiv.org/abs/2111.03654",
+      "topic": "QEC Papers"
+    },
+    {
+      "answer": "BLOCKLENGTH",
+      "clue": "Number of physical data coordinates in a block code (no space)",
+      "explanation": "For a quantum block code this is n in the usual parameter notation; syndrome ancillas are not included in this code parameter.",
+      "hint": "The n in [[n,k,d]].",
+      "ref": "Panteleev and Kalachev (2021 preprint), Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+      "refUrl": "https://arxiv.org/abs/2111.03654",
+      "topic": "QEC Papers"
+    },
+    {
+      "answer": "OBSERVABLE",
+      "clue": "Measurable physical quantity represented by a Hermitian operator in the usual finite-dimensional formulation",
+      "explanation": "Logical Pauli observables can be encoded as products of physical Pauli operators; a detector error model records fault effects on specified logical observables.",
+      "hint": "Its eigenvalues can be measurement outcomes.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "CIRCUITFAULT",
+      "clue": "An elementary error event occurring within a syndrome-extraction circuit (no space)",
+      "explanation": "Its effect can include multiple detection events or logical flips. Circuit faults differ from idealized independent errors on data qubits alone.",
+      "hint": "A failure at a gate, measurement or other circuit location.",
+      "ref": "NVIDIA CUDA-Q QEC — Detector Error Models",
+      "refUrl": "https://nvidia.github.io/cudaq-qec/components/qec/detector_error_models.html",
+      "topic": "QEC"
+    },
+    {
+      "answer": "LOGICALFRAME",
+      "clue": "Classical record of accumulated encoded corrections (no space)",
+      "explanation": "A known Pauli correction may be tracked in software rather than immediately applied physically, provided subsequent operations account for it.",
+      "hint": "Tracks corrections to the encoded state.",
+      "ref": "IBM Quantum Learning — Error correction II",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-ii",
+      "topic": "QEC"
+    },
+    {
+      "answer": "DISTANCEBOUND",
+      "clue": "A mathematical constraint on how large code distance can be (no space)",
+      "explanation": "An existence proof or scaling bound is not itself a measured logical error rate; the latter also depends on the error model and recovery.",
+      "hint": "A limit or guarantee on d.",
+      "ref": "Panteleev and Kalachev (2021 preprint), Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+      "refUrl": "https://arxiv.org/abs/2111.03654",
+      "topic": "QEC Papers"
+    },
+    {
+      "answer": "NONCLIFFORD",
+      "clue": "Describes a gate outside the normalizer of the Pauli group (no hyphen)",
+      "explanation": "Adding suitable resources beyond stabilizer operations enables universality; the T gate is a standard example.",
+      "hint": "Not in the Clifford group.",
+      "ref": "IBM Quantum Learning — Error correction II",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-ii",
+      "topic": "QEC"
     }
   ]
 }

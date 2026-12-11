@@ -3,13 +3,13 @@
   "reviewer": "ChatGPT (delegated editorial review)",
   "reviewerType": "delegated_ai",
   "authorizedBy": "Repository owner via explicit chat authorization",
-  "digest": "bba00264cd8cf3ed84463f3193ee650fe2213888477e7417a775f16e9eee0d28",
+  "digest": "80f18337ad1c23e31f9a5a1976d81df86eb3b1144f4595b5b00b9f639612b569",
   "approvedAt": "2026-12-11T00:00:00Z",
-  "datePrecision": "UTC date; not exact event time",
-  "statement": "Approved for publication as an AI-assisted educational crossword, subject to documented limitations. This is not independent human peer review.",
+  "datePrecision": "UTC date only",
+  "statement": "Delegated AI editorial approval of original terms and reviewed vocabulary expansion. Not independent human scientific peer review.",
   "limitations": [
-    "Some references support background rather than every claim.",
-    "Difficulty remains provisional until real-user playtesting.",
+    "Principal-concept source matching, not independent sentence-level verification.",
+    "Difficulty provisional; real-player testing outstanding.",
     "No independent scientific sign-off."
   ]
 }
