@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'manifest.webmanifest'
+      - 'sw.js'
       - 'puzzles.json'
       - 'data/**'
       - 'scripts/**'
