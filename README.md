@@ -49,7 +49,7 @@ Progress stays in browser-local storage. No account, ad tracking or analytics ba
 
 ## Licensing
 
-This is a public source repository. An explicit open-source license is proposed separately for owner approval; until adopted, public visibility is not a general license to reuse or redistribute the code or content. QEC Labs branding and third-party material are not offered as freely reusable assets.
+The software code is available under the [MIT License](LICENSE). See [license scope](LICENSE-SCOPE.md) for exclusions covering branding, third-party material and puzzle/editorial datasets. Qrossword is separate from proprietary QEC Labs research and technology.
 
 ## Maintainer references
 

@@ -17,7 +17,7 @@ Start with an issue describing the proposed change. For code changes, keep the P
 
 Vocabulary lives in `data/terms.json`; paper candidates and editions are in `data/papers.json`. Do not edit the approval files merely to bypass checks. A maintainer records the actual reviewer type and exact-content approval after reviewing contributions. Cite original sources where possible, distinguish theory, simulation and experiments, and avoid copying published clues or figures. Submit only material you have the right to share.
 
-The repository is public. An explicit license proposal is pending owner approval. Until licensing is settled, start with issue reports or suggestions rather than assuming reuse permissions or contributing substantial copyrighted code or text.
+Software code contributions are submitted under the [MIT License](LICENSE). By submitting a code contribution, confirm you have authority to license it. See [license scope](LICENSE-SCOPE.md) for puzzle content, branding and third-party material. Discuss substantial scientific-content contributions with maintainers before submission.
 
 ## Community expectations
 
