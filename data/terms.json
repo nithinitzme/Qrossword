@@ -620,6 +620,186 @@
       "ref": "IBM Quantum Learning — Bits, gates and circuits",
       "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
       "topic": "Quantum Basics"
+    },
+    {
+      "answer": "PURE",
+      "clue": "A quantum state described by a single normalized state vector, rather than a statistical mixture",
+      "explanation": "A pure qubit is represented by a point on the Bloch sphere.",
+      "hint": "Opposite of mixed.",
+      "ref": "IBM Quantum Learning — Bits, gates, and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "COMPLEX",
+      "clue": "Number type with real and imaginary parts used for quantum amplitudes",
+      "explanation": "Quantum amplitudes can include an imaginary component, not just a real probability.",
+      "hint": "Includes i.",
+      "ref": "IBM Quantum Learning — Bits, gates, and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "REAL",
+      "clue": "Number type with no imaginary part",
+      "explanation": "Measurement probabilities are nonnegative real numbers even when amplitudes are complex.",
+      "hint": "Opposite of imaginary.",
+      "ref": "IBM Quantum Learning — Bits, gates, and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "NORM",
+      "clue": "Vector length; equal to one for a normalized state vector",
+      "explanation": "The squared Euclidean length of a pure-state vector equals the sum of squared amplitude magnitudes.",
+      "hint": "Four letters.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "AXIS",
+      "clue": "Line about which a single-qubit Bloch rotation occurs",
+      "explanation": "Single-qubit rotations can be specified by a direction and an angle.",
+      "hint": "X, Y or Z can name one.",
+      "ref": "IBM Quantum Learning — Bits, gates, and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "POLE",
+      "clue": "One of the two opposite endpoints of the Bloch sphere's vertical axis",
+      "explanation": "The north and south endpoints represent the computational basis states.",
+      "hint": "North or south.",
+      "ref": "IBM Quantum Learning — Bits, gates, and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "WIRE",
+      "clue": "Horizontal line representing a qubit in a circuit diagram",
+      "explanation": "A gate symbol on a wire acts on that qubit.",
+      "hint": "A circuit track.",
+      "ref": "IBM Quantum Learning — Bits, gates, and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "INPUT",
+      "clue": "State supplied to a circuit before its operations",
+      "explanation": "The circuit maps its supplied state to an output through operations.",
+      "hint": "Opposite of output.",
+      "ref": "IBM Quantum Learning — Bits, gates, and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "OUTPUT",
+      "clue": "Result at the end of a circuit",
+      "explanation": "A quantum output can be a state or a classical measurement record, depending on the circuit.",
+      "hint": "Opposite of input.",
+      "ref": "IBM Quantum Learning — Bits, gates, and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "SQUARE",
+      "clue": "Shape of a common local check face on a square-lattice surface code",
+      "explanation": "A square lattice supports local checks; boundary checks may have smaller support.",
+      "hint": "Four equal sides.",
+      "ref": "Horsman et al., Surface code quantum computing by lattice surgery",
+      "refUrl": "https://arxiv.org/abs/1111.4022",
+      "topic": "Fault Tolerance"
+    },
+    {
+      "answer": "ROW",
+      "clue": "Horizontal line of elements in a matrix or atom array",
+      "explanation": "Reconfigurable atom arrays can arrange sites into rows and columns.",
+      "hint": "Not a column.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "COLUMN",
+      "clue": "Vertical sequence of entries in a matrix",
+      "explanation": "Each column of a matrix describes its action on the corresponding standard basis vector.",
+      "hint": "Not a row.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "COORDINATE",
+      "clue": "Number identifying a position along a spatial dimension",
+      "explanation": "An atom trap can be addressed by its position in a two-dimensional array.",
+      "hint": "An x or y value.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "FOCUS",
+      "clue": "Point where a converging lens concentrates light",
+      "explanation": "Tightly focused laser beams can create optical tweezers.",
+      "hint": "A lens has a focal point.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "BEAM",
+      "clue": "Directed bundle of laser light used to manipulate atoms",
+      "explanation": "Focused light can trap or address neutral atoms.",
+      "hint": "A laser ___ .",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "NEUTRAL",
+      "clue": "Describes an atom with equal numbers of protons and electrons",
+      "explanation": "Neutral atom platforms manipulate uncharged atoms with light.",
+      "hint": "Not ionized.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "DETECT",
+      "clue": "Identify the presence of an error without necessarily correcting it",
+      "explanation": "Error detection determines whether measured code constraints have been violated.",
+      "hint": "Notice an error.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "ENCODE",
+      "clue": "Map information into a protected code space",
+      "explanation": "A quantum encoding maps logical states into a subspace of physical qubits.",
+      "hint": "Opposite of decode.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "RECOVER",
+      "clue": "Restore encoded information after an error using a suitable correction",
+      "explanation": "A recovery need not identify the exact physical error if it acts equivalently on the code.",
+      "hint": "Get back.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "BOUNDARY",
+      "clue": "Edge region of a finite planar code patch",
+      "explanation": "The boundary determines which stabilizers and logical strings can terminate there.",
+      "hint": "Outer edge.",
+      "ref": "Horsman et al., Surface code quantum computing by lattice surgery",
+      "refUrl": "https://arxiv.org/abs/1111.4022",
+      "topic": "Fault Tolerance"
     }
   ],
   "medium": [
@@ -1441,6 +1621,240 @@
       "ref": "IBM Quantum Learning — Error correction I",
       "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-i",
       "topic": "QEC"
+    },
+    {
+      "answer": "ORTHOGONAL",
+      "clue": "Property of two vectors with zero inner product",
+      "explanation": "Orthogonal pure quantum states can be perfectly distinguished by an appropriate projective measurement.",
+      "hint": "Perpendicular in real space.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "ORTHONORMAL",
+      "clue": "Describes mutually orthogonal vectors of unit norm",
+      "explanation": "A computational basis is an orthonormal basis.",
+      "hint": "Orthogonal and normalized.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "CONJUGATE",
+      "clue": "Complex number obtained by reversing the sign of its imaginary part",
+      "explanation": "Conjugation is part of the Hermitian inner product.",
+      "hint": "Change i to minus i.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "ADJOINT",
+      "clue": "Conjugate transpose of an operator",
+      "explanation": "Unitary matrices have their inverse equal to their adjoint.",
+      "hint": "Dagger operation.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "HERMITIAN",
+      "clue": "Matrix equal to its conjugate transpose",
+      "explanation": "A finite-dimensional quantum observable is represented by a Hermitian operator.",
+      "hint": "Self-adjoint.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "EIGENVECTOR",
+      "clue": "Nonzero vector mapped to a scalar multiple of itself by a linear operator",
+      "explanation": "The scalar is the eigenvalue.",
+      "hint": "A special direction of a matrix.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "IDENTITY",
+      "clue": "Operator that leaves every state vector unchanged",
+      "explanation": "It is the trivial operation and also a Pauli-group element.",
+      "hint": "Often denoted I.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "INVERSE",
+      "clue": "Operation that undoes an invertible transformation",
+      "explanation": "For a unitary, this is its conjugate transpose.",
+      "hint": "Undo operation.",
+      "ref": "IBM Quantum Learning — Bits, gates, and circuits",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits",
+      "topic": "Quantum Basics"
+    },
+    {
+      "answer": "NORMALIZED",
+      "clue": "Describes a state vector with unit length",
+      "explanation": "The total probability of all orthonormal-basis outcomes is one.",
+      "hint": "Unit norm.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "RYDBERG",
+      "clue": "Highly excited atomic states used for neutral-atom interactions",
+      "explanation": "Interactions between excited atoms support entangling gates.",
+      "hint": "Named after a physicist.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "TWEEZER",
+      "clue": "Tightly focused optical trap for an individual atom",
+      "explanation": "Arrays of these traps allow atom positioning and transport.",
+      "hint": "Optical ___ .",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "BLOCKADE",
+      "clue": "Interaction-induced suppression of simultaneous Rydberg excitation",
+      "explanation": "This mechanism enables conditional dynamics between nearby atoms.",
+      "hint": "An excitation is blocked.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "RUBIDIUM",
+      "clue": "Alkali element frequently used in neutral-atom quantum processors",
+      "explanation": "Its isotope 87 has hyperfine ground states suitable for qubit encoding.",
+      "hint": "Chemical symbol Rb.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "RAMAN",
+      "clue": "Two-photon transition mechanism used in atomic control",
+      "explanation": "Optical fields can drive transitions between suitable internal states.",
+      "hint": "Named after a scattering effect.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "HYPERFINE",
+      "clue": "Atomic energy-level splitting involving nuclear and electronic angular momenta",
+      "explanation": "Selected hyperfine states can encode a neutral-atom qubit.",
+      "hint": "Finer than fine structure.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "FLUORESCENCE",
+      "clue": "Light emitted by excited atoms and collected for optical detection",
+      "explanation": "State-selective fluorescence can provide qubit readout.",
+      "hint": "Glowing after excitation.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "TRANSPORT",
+      "clue": "Physical movement of atoms between trapping locations",
+      "explanation": "Moving atoms can change the connectivity available for gates.",
+      "hint": "Move the qubits.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "REARRANGEMENT",
+      "clue": "Reordering trapped atoms into a desired configuration",
+      "explanation": "It can assemble arrays and change which atoms are neighbors.",
+      "hint": "Change arrangement.",
+      "ref": "Browaeys et al., Quantum science with optical tweezer arrays",
+      "refUrl": "https://www.nature.com/articles/s41567-021-01357-2",
+      "topic": "Neutral Atoms"
+    },
+    {
+      "answer": "FEEDFORWARD",
+      "clue": "Use of measurement results to determine later control actions",
+      "explanation": "Fault-tolerant circuits may require adaptive operations conditioned on classical outcomes.",
+      "hint": "Measurement-dependent control.",
+      "ref": "IBM Quantum Learning — Error correction II",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-ii",
+      "topic": "Fault Tolerance"
+    },
+    {
+      "answer": "ENCODING",
+      "clue": "Mapping logical information into physical degrees of freedom",
+      "explanation": "A stabilizer encoding maps states into the common plus-one eigenspace.",
+      "hint": "Putting information into a code.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "CORRECTION",
+      "clue": "Operation chosen to repair an observed error syndrome",
+      "explanation": "Equivalent recoveries may differ by a stabilizer without changing logical information.",
+      "hint": "Repair action.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "REDUNDANCY",
+      "clue": "Additional physical degrees of freedom used to protect information",
+      "explanation": "Quantum codes distribute logical information without making independent copies of arbitrary unknown states.",
+      "hint": "Extra encoding resources.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "TRANSPOSE",
+      "clue": "Matrix obtained by exchanging rows and columns",
+      "explanation": "A transpose differs from an adjoint when entries are complex.",
+      "hint": "Swap row and column indices.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "KERNEL",
+      "clue": "Set of vectors mapped to zero by a linear map",
+      "explanation": "For a parity-check matrix over the binary field, this is the classical linear code.",
+      "hint": "Null space.",
+      "ref": "IBM Quantum Learning — CSS codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/quantum-code-constructions/css-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "RANK",
+      "clue": "Dimension of the image of a linear map",
+      "explanation": "Independent parity constraints contribute to matrix rank.",
+      "hint": "Number of independent columns.",
+      "ref": "IBM Quantum Learning — CSS codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/quantum-code-constructions/css-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "NULLITY",
+      "clue": "Dimension of the kernel of a linear map",
+      "explanation": "Rank plus nullity equals the domain dimension in finite dimensions.",
+      "hint": "Kernel dimension.",
+      "ref": "IBM Quantum Learning — CSS codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/quantum-code-constructions/css-codes",
+      "topic": "QEC"
     }
   ],
   "hard": [
@@ -1875,6 +2289,312 @@
       "ref": "IBM Quantum Learning — Error correction II",
       "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-ii",
       "topic": "QEC"
+    },
+    {
+      "answer": "SYNDROMESPACE",
+      "clue": "Set of attainable syndrome vectors for a check map (no space)",
+      "explanation": "Redundant checks can constrain which measurement patterns are ideal syndromes.",
+      "hint": "Space of check outputs.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "CODESPACE",
+      "clue": "Subspace encoding the logical quantum states (no space)",
+      "explanation": "It is the common plus-one eigenspace of the stabilizer group.",
+      "hint": "Protected subspace.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "CENTRALIZER",
+      "clue": "Elements of a group commuting with every element of a specified subset",
+      "explanation": "The Pauli centralizer of a stabilizer contains undetectable Pauli operations.",
+      "hint": "Commutes with a whole subgroup.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "INDEPENDENT",
+      "clue": "Describes stabilizer generators with none expressible as a product of the others",
+      "explanation": "For an n-qubit stabilizer code with r independent constraints, the encoded dimension is 2 to the n minus r.",
+      "hint": "No redundant generator.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "INJECTIVE",
+      "clue": "Property of a map assigning different outputs to distinct inputs",
+      "explanation": "An isometric quantum encoding preserves inner products and is injective.",
+      "hint": "One-to-one.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "ISOMETRY",
+      "clue": "Linear map preserving inner products, possibly into a larger space",
+      "explanation": "A quantum encoding can embed logical states in a larger physical Hilbert space.",
+      "hint": "Length-preserving embedding.",
+      "ref": "IBM Quantum Learning — Inner products and projections",
+      "refUrl": "https://qiskit.qotlabs.org/learning/courses/basics-of-quantum-information/quantum-circuits/inner-products-and-projections",
+      "topic": "Mathematical Foundations"
+    },
+    {
+      "answer": "COMMUTATION",
+      "clue": "Property of two operators satisfying AB equals BA",
+      "explanation": "Commuting stabilizer checks can have a common eigenspace.",
+      "hint": "Zero commutator.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "SYMPLECTICFORM",
+      "clue": "Bilinear form encoding Pauli commutation in a binary representation (no space)",
+      "explanation": "The binary X and Z components determine whether Pauli operators commute.",
+      "hint": "Pauli commutation pairing.",
+      "ref": "IBM Quantum Learning — Stabilizer codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/stabilizer-formalism/stabilizer-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "DUAL",
+      "clue": "Classical linear code of vectors orthogonal to every codeword of another code",
+      "explanation": "CSS constructions require appropriate orthogonality between constituent check spaces.",
+      "hint": "Orthogonal complement code.",
+      "ref": "IBM Quantum Learning — CSS codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/quantum-code-constructions/css-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "ROWSPACE",
+      "clue": "Linear span of the rows of a matrix (no space)",
+      "explanation": "The rows of a binary check matrix generate its row space.",
+      "hint": "Span of check rows.",
+      "ref": "IBM Quantum Learning — CSS codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/quantum-code-constructions/css-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "NULLSPACE",
+      "clue": "Alternative name for the kernel of a matrix (no space)",
+      "explanation": "For classical parity checks, this contains the codewords.",
+      "hint": "Vectors mapped to zero.",
+      "ref": "IBM Quantum Learning — CSS codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/quantum-code-constructions/css-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "CHAINCOMPLEX",
+      "clue": "Sequence of linear maps whose consecutive compositions vanish (no space)",
+      "explanation": "Homological code constructions exploit this compatibility.",
+      "hint": "Boundary of a boundary vanishes.",
+      "ref": "Panteleev and Kalachev, Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+      "refUrl": "https://arxiv.org/abs/2111.03654",
+      "topic": "QEC"
+    },
+    {
+      "answer": "COHOMOLOGY",
+      "clue": "Dual algebraic-topological construction associated with cochain complexes",
+      "explanation": "Cohomology and homology can describe complementary logical operators in homological codes.",
+      "hint": "Dual to homology.",
+      "ref": "Panteleev and Kalachev, Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+      "refUrl": "https://arxiv.org/abs/2111.03654",
+      "topic": "QEC"
+    },
+    {
+      "answer": "BOUNDARYMAP",
+      "clue": "Linear map between adjacent chain spaces (no space)",
+      "explanation": "The composition of two successive boundary maps is zero.",
+      "hint": "Map taking chains to boundaries.",
+      "ref": "Panteleev and Kalachev, Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+      "refUrl": "https://arxiv.org/abs/2111.03654",
+      "topic": "QEC"
+    },
+    {
+      "answer": "GROUPALGEBRA",
+      "clue": "Algebra of formal linear combinations of group elements (no space)",
+      "explanation": "Multiplication extends the group's operation by linearity and supports lifted products.",
+      "hint": "Algebra built from a group.",
+      "ref": "Panteleev and Kalachev, Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+      "refUrl": "https://arxiv.org/abs/2111.03654",
+      "topic": "QEC"
+    },
+    {
+      "answer": "INCIDENCE",
+      "clue": "Matrix relationship between nodes and edges of a graph",
+      "explanation": "In a Tanner graph an edge indicates a nonzero check-matrix entry.",
+      "hint": "Node-edge membership.",
+      "ref": "IBM Quantum Learning — CSS codes",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction/quantum-code-constructions/css-codes",
+      "topic": "QEC"
+    },
+    {
+      "answer": "MARGINAL",
+      "clue": "Probability distribution obtained by summing over other variables",
+      "explanation": "Sum-product messages can estimate bit marginals on graphical models.",
+      "hint": "Probability of a subset.",
+      "ref": "Decoding correlated errors in quantum LDPC codes",
+      "refUrl": "https://www.nature.com/articles/s41467-026-70556-3",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "LIKELIHOOD",
+      "clue": "Probability of observed data under a specified hypothesis",
+      "explanation": "Decoding can compare candidate errors using noise-model likelihoods and prior probabilities.",
+      "hint": "How plausible are the data under a model?",
+      "ref": "Roffe et al., Decoding Across the Quantum LDPC Code Landscape",
+      "refUrl": "https://arxiv.org/abs/2005.07016",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "POSTERIOR",
+      "clue": "Distribution conditioned on observed syndrome information",
+      "explanation": "A decoder can estimate probabilities of candidate errors given the measured checks.",
+      "hint": "Opposite of prior.",
+      "ref": "Decoding correlated errors in quantum LDPC codes",
+      "refUrl": "https://www.nature.com/articles/s41467-026-70556-3",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "PRIOR",
+      "clue": "Probability model for errors before incorporating syndrome observations",
+      "explanation": "Channel information initializes many iterative decoders.",
+      "hint": "Before observing data.",
+      "ref": "Decoding correlated errors in quantum LDPC codes",
+      "refUrl": "https://www.nature.com/articles/s41467-026-70556-3",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "MINSUM",
+      "clue": "Approximate message-passing rule based on signs and minimum magnitudes (no hyphen)",
+      "explanation": "In its usual log-likelihood form it replaces the sum-product check update with a minimum-magnitude approximation.",
+      "hint": "Minimum plus sum.",
+      "ref": "Decoding correlated errors in quantum LDPC codes",
+      "refUrl": "https://www.nature.com/articles/s41467-026-70556-3",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "SUMPRODUCT",
+      "clue": "Belief-propagation algorithm for computing marginals using local factors (no hyphen)",
+      "explanation": "It is exact on tree-structured factor graphs under the usual assumptions.",
+      "hint": "Sum and multiply messages.",
+      "ref": "Decoding correlated errors in quantum LDPC codes",
+      "refUrl": "https://www.nature.com/articles/s41467-026-70556-3",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "DECIMATION",
+      "clue": "Heuristic fixing selected variable estimates during iterative inference",
+      "explanation": "Fixing reliable variables can help break some decoding ambiguities, but can also introduce wrong decisions.",
+      "hint": "Freeze some variables.",
+      "ref": "Decoding correlated errors in quantum LDPC codes",
+      "refUrl": "https://www.nature.com/articles/s41467-026-70556-3",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "DIVERSITY",
+      "clue": "Ensemble approach using several decoding attempts or variants",
+      "explanation": "Different message-passing paths can reduce the chance of a shared failure mode.",
+      "hint": "Multiple distinct attempts.",
+      "ref": "Decoding correlated errors in quantum LDPC codes",
+      "refUrl": "https://www.nature.com/articles/s41467-026-70556-3",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "POSTSELECTION",
+      "clue": "Discarding selected runs based on measurement or decoder information (no hyphen)",
+      "explanation": "Accepted-run accuracy must be assessed alongside acceptance probability.",
+      "hint": "Select after observing.",
+      "ref": "Decoding correlated errors in quantum LDPC codes",
+      "refUrl": "https://www.nature.com/articles/s41467-026-70556-3",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "BACKLOG",
+      "clue": "Accumulated unprocessed decoding work when input exceeds service capacity",
+      "explanation": "Real-time decoding must keep pace over sustained syndrome streams to prevent this growth.",
+      "hint": "Work waiting in a queue.",
+      "ref": "Decoding correlated errors in quantum LDPC codes",
+      "refUrl": "https://www.nature.com/articles/s41467-026-70556-3",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "PEELING",
+      "clue": "Decoder that removes leaf edges in an appropriate erasure graph",
+      "explanation": "Union-find decoding can use a peeling stage after expanding erasures.",
+      "hint": "Remove layers.",
+      "ref": "Delfosse and Nickerson, Almost-linear time decoding algorithm for topological codes",
+      "refUrl": "https://arxiv.org/abs/1709.06218",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "CLUSTER",
+      "clue": "Connected collection of syndrome vertices or erased graph elements",
+      "explanation": "Union-find methods grow and merge such collections before recovery.",
+      "hint": "Group of connected elements.",
+      "ref": "Delfosse and Nickerson, Almost-linear time decoding algorithm for topological codes",
+      "refUrl": "https://arxiv.org/abs/1709.06218",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "ACKERMANN",
+      "clue": "Function whose inverse appears in the union-find time-complexity bound",
+      "explanation": "The inverse function grows extremely slowly.",
+      "hint": "A mathematician's surname.",
+      "ref": "Delfosse and Nickerson, Almost-linear time decoding algorithm for topological codes",
+      "refUrl": "https://arxiv.org/abs/1709.06218",
+      "topic": "Decoding"
+    },
+    {
+      "answer": "PLAQUETTE",
+      "clue": "Elementary face of a lattice supporting a local check in a surface-code convention",
+      "explanation": "The check geometry depends on the chosen lattice and boundary convention.",
+      "hint": "A small face.",
+      "ref": "Horsman et al., Surface code quantum computing by lattice surgery",
+      "refUrl": "https://arxiv.org/abs/1111.4022",
+      "topic": "Fault Tolerance"
+    },
+    {
+      "answer": "ROUGH",
+      "clue": "Boundary type supporting one of the two complementary surface-code string endpoints",
+      "explanation": "Rough and smooth terminology follows a particular convention for primal and dual checks.",
+      "hint": "Opposite of smooth.",
+      "ref": "Horsman et al., Surface code quantum computing by lattice surgery",
+      "refUrl": "https://arxiv.org/abs/1111.4022",
+      "topic": "Fault Tolerance"
+    },
+    {
+      "answer": "SMOOTH",
+      "clue": "Boundary type complementary to rough in a planar surface code",
+      "explanation": "The complementary string type may terminate at this boundary under the paper's convention.",
+      "hint": "Opposite of rough.",
+      "ref": "Horsman et al., Surface code quantum computing by lattice surgery",
+      "refUrl": "https://arxiv.org/abs/1111.4022",
+      "topic": "Fault Tolerance"
+    },
+    {
+      "answer": "MERGE",
+      "clue": "Lattice-surgery operation joining two encoded patches through new checks",
+      "explanation": "Repeated measurements can infer a joint logical parity.",
+      "hint": "Join.",
+      "ref": "Horsman et al., Surface code quantum computing by lattice surgery",
+      "refUrl": "https://arxiv.org/abs/1111.4022",
+      "topic": "Fault Tolerance"
+    },
+    {
+      "answer": "SPLIT",
+      "clue": "Lattice-surgery operation separating an encoded patch through measurements",
+      "explanation": "Changing the measured checks can produce two individually stabilized patches.",
+      "hint": "Separate.",
+      "ref": "Horsman et al., Surface code quantum computing by lattice surgery",
+      "refUrl": "https://arxiv.org/abs/1111.4022",
+      "topic": "Fault Tolerance"
     }
   ]
 }

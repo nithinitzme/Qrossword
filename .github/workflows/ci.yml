@@ -13,4 +13,5 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/editorial.cjs
+      - run: node scripts/refresh-future.cjs
       - run: node --test tests/*.test.cjs

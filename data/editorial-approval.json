@@ -3,10 +3,10 @@
   "reviewer": "ChatGPT (delegated editorial review)",
   "reviewerType": "delegated_ai",
   "authorizedBy": "Repository owner via explicit chat authorization",
-  "digest": "80f18337ad1c23e31f9a5a1976d81df86eb3b1144f4595b5b00b9f639612b569",
+  "digest": "5de121c1803110dca0a8c1e3c3f2f4499964ef1a319eb16db5a096e47bf57e21",
   "approvedAt": "2026-12-11T00:00:00Z",
   "datePrecision": "UTC date only",
-  "statement": "Delegated AI editorial approval of original terms and reviewed vocabulary expansion. Not independent human scientific peer review.",
+  "statement": "Delegated AI editorial approval of vocabulary expansion; background references are explicitly labeled. Not independent human peer review.",
   "limitations": [
     "Principal-concept source matching, not independent sentence-level verification.",
     "Difficulty provisional; real-player testing outstanding.",
