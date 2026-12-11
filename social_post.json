@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "text": "A little quantum. Every day. Three fresh Qrossword challenges from QEC Labs: Mini, Explorer and Research. https://qrossword.qeclabs.com/",
   "editions": [
     {
-      "id": "qci-2026-12-10",
-      "title": "Mixed Quantum • Archive",
+      "id": "qross-2026-12-11-easy",
+      "title": "Quantum Mini",
       "words": 6
     },
     {
-      "id": "qross-2026-12-10-medium",
+      "id": "qross-2026-12-11-medium",
       "title": "Quantum Explorer",
       "words": 7
     },
     {
-      "id": "qross-2026-12-10-hard",
+      "id": "qross-2026-12-11-hard",
       "title": "QEC Research Challenge",
       "words": 8
     }
