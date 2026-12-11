@@ -16,3 +16,17 @@ jobs:
       - run: node scripts/refresh-future.cjs
       - run: node scripts/refresh-crossings.cjs
       - run: node --test tests/*.test.cjs
+      - name: Stage browser fixtures
+        run: |
+          node scripts/app-icons.cjs icons
+          node scripts/papers.cjs paper-puzzles.json
+      - name: Install pinned browser test driver
+        run: npm install --no-save --package-lock=false playwright-core@1.56.1
+      - name: Chromium release smoke tests
+        run: node tests/browser-smoke.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: qrossword-browser-qa
+          path: browser-qa/
+          if-no-files-found: ignore

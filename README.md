@@ -59,3 +59,6 @@ The software code is available under the [MIT License](LICENSE). See [license sc
 - [Technical development history](docs/development-history.md)
 
 Built as a scientific community initiative by [QEC Labs](https://qeclabs.com/).
+
+## Release quality checks
+Pull requests run structural checks plus real Chromium smoke tests (test-only pinned Playwright driver). Browser tests cover the four modes, state restoration, navigation, pause/reset, solve/reveal flow, deep-link fallback, mobile overflow and offline reload. The deployed app still has no runtime dependencies. Screenshots are CI artifacts, not published to the website.
