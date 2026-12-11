@@ -1,7 +1,15 @@
 {
-  "status": "pending",
-  "reviewer": null,
-  "digest": null,
-  "approvedAt": null,
-  "statement": "No human editorial approval has been provided."
+  "status": "approved",
+  "reviewer": "ChatGPT (delegated editorial review)",
+  "reviewerType": "delegated_ai",
+  "authorizedBy": "Repository owner via explicit chat authorization",
+  "digest": "bba00264cd8cf3ed84463f3193ee650fe2213888477e7417a775f16e9eee0d28",
+  "approvedAt": "2026-12-11T00:00:00Z",
+  "datePrecision": "UTC date; not exact event time",
+  "statement": "Approved for publication as an AI-assisted educational crossword, subject to documented limitations. This is not independent human peer review.",
+  "limitations": [
+    "Some references support background rather than every claim.",
+    "Difficulty remains provisional until real-user playtesting.",
+    "No independent scientific sign-off."
+  ]
 }

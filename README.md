@@ -27,3 +27,5 @@ See [the per-term audit](docs/scientific-audit-2026-12-10.md). All 166 terms hav
 
 ## Editorial publication gate
 See [the nine-check editorial process](docs/editorial-process.md). The pending review intentionally prevents production publication until a human explicitly approves the exact vocabulary and ledger digest. The approval is reusable for daily generation and invalidated by content changes.
+
+The owner subsequently authorized delegated AI editorial review. This release records the actual reviewer type and retains the exact-content approval gate; it is not independently peer-reviewed. See [delegated review](docs/delegated-review-2026-12-10.md).

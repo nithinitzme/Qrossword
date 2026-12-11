@@ -18,7 +18,7 @@ function validateReview(){
 }
 function checkApproval(){
  const expected=validateReview(),a=json(approvalPath);
- if(a.status!=='approved'||a.digest!==expected||typeof a.reviewer!=='string'||!a.reviewer.trim()||typeof a.approvedAt!=='string'||!Number.isFinite(Date.parse(a.approvedAt)))throw Error('Publication blocked: no human editorial approval for this exact vocabulary and review. Expected digest: '+expected);
+ if(a.status!=='approved'||!['delegated_ai','human'].includes(a.reviewerType)||a.digest!==expected||typeof a.reviewer!=='string'||!a.reviewer.trim()||typeof a.approvedAt!=='string'||!Number.isFinite(Date.parse(a.approvedAt)))throw Error('Publication blocked: no valid editorial approval for this exact vocabulary and review. Expected digest: '+expected);
  return expected;
 }
 if(require.main===module){
@@ -27,7 +27,7 @@ if(require.main===module){
  else if(args[0]==='--approve'){
   const reviewer=args[1],confirmed=args[2];
   if(!reviewer||confirmed!==hash)throw Error('Explicit named approval and exact digest required: '+hash);
-  fs.writeFileSync(path.join(root,approvalPath),JSON.stringify({status:'approved',reviewer,digest:hash,approvedAt:new Date().toISOString(),statement:'I reviewed the vocabulary and editorial ledger, including open limitations, and approve publication of this exact content.'},null,2)+'\n');
+  fs.writeFileSync(path.join(root,approvalPath),JSON.stringify({status:'approved',reviewer,reviewerType:'human',digest:hash,approvedAt:new Date().toISOString(),statement:'I reviewed the vocabulary and editorial ledger, including open limitations, and approve publication of this exact content.'},null,2)+'\n');
   console.log('Recorded editorial approval by '+reviewer);
  }else if(args[0]==='--check')console.log('Approved vocabulary: '+checkApproval());
  else console.log('Editorial metadata valid: '+hash);

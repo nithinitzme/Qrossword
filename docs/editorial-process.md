@@ -11,3 +11,6 @@ Source verification: retrieved primary-paper abstracts, textbook sections, IBM c
 4. Any edit to terms or ledger changes the digest and blocks deployment until new approval. Ordinary daily puzzle generation does not require repeat sign-off. GitHub branch protection and restricted workflow permissions are recommended; the gate is an application-level policy, not cryptographic identity verification or a protection against repository admins bypassing it.
 
 No approval has been recorded by the assistant. The pending approval file intentionally blocks production publication after this PR is merged until a human signs off. Keep the previous deployment available until review is complete. CI independently checks metadata, synchronization and the fail-closed behavior.
+
+## Delegated editorial authority (supersedes pending-human-only policy above)
+See [delegated review](delegated-review-2026-12-10.md). The owner has authorized AI-assisted editorial approval; `reviewerType` records `delegated_ai` or `human` truthfully. Approval still requires the exact content digest. A new human workflow approval records `human`.

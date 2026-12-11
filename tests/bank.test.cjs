@@ -20,3 +20,6 @@ test('scientific metadata complete and synchronized with archive and fallback',(
 
 
 test('editorial review is complete and approved content is hash-bound',()=>{const editorial=require('../scripts/editorial.cjs');assert.match(editorial.validateReview(),/^[a-f0-9]{64}$/);const a=require('../data/editorial-approval.json');if(a.status==='approved'){assert.equal(editorial.checkApproval(),a.digest);}else{assert.throws(()=>editorial.checkApproval(),/Publication blocked/);}});
+
+
+test('publication approval records its reviewer type accurately',()=>{const a=require('../data/editorial-approval.json');if(a.status==='approved')assert.ok(['delegated_ai','human'].includes(a.reviewerType));});
