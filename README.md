@@ -21,3 +21,6 @@ Open index.html locally (embedded original launch bank), or use a static server 
 
 ## Limitations
 Static site contains puzzle answers and future editions in JSON, though the UI hides future dates. No competitive prize leaderboard. Repetition is unavoidable with a finite vocabulary, and the advanced track has fewer words than the Mini. Local storage is device-specific. The crossword layout is criss-cross rather than a fully checked newspaper crossword. No live browser/DNS verification, analytics or social posting yet. Review and expand the vocabulary before broad promotion.
+
+## Scientific review
+See [the per-term audit](docs/scientific-audit-2026-12-10.md). All 166 terms have individually reviewed clues, explanations, hints and further-reading links. This model-assisted audit is not independent peer review. CI checks archive and fallback metadata against the vocabulary; individual source verification and human editorial approval remain outstanding.
