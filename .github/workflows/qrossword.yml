@@ -49,6 +49,7 @@ jobs:
       - name: Generate rolling 30-day buffer and validate
         run: |
           node scripts/refresh-future.cjs
+          node scripts/refresh-crossings.cjs
           node scripts/generate.cjs --days 30
           node --test tests/*.test.cjs
       - name: Commit new bank
