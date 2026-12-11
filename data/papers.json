@@ -1,0 +1,1058 @@
+{
+  "version": 1,
+  "startDate": "2026-12-14",
+  "themes": [
+    "Quantum Architectures",
+    "Quantum Codes",
+    "Quantum Decoding",
+    "Fault-Tolerant Computing",
+    "Distributed Quantum Computing",
+    "Quantum Hardware & Noise",
+    "AI for Quantum Computing"
+  ],
+  "discovery": {
+    "name": "QEC arXiv — Siddhant Singh",
+    "url": "https://www.siddhant-singh.com/qecarxiv/",
+    "policy": "Discovery only. Verify all clues against original sources; credit QEC arXiv for discoveries when used."
+  },
+  "editions": [
+    {
+      "date": "2026-12-14",
+      "theme": 0,
+      "title": "Constant-overhead fault-tolerant quantum computation with reconfigurable atom arrays",
+      "authors": "Qian Xu, J. Pablo Bonilla Ataides, Christopher A. Pattison, Nithin Raveendran, Dolev Bluvstein, Jonathan Wurtz, Bane Vasić, Mikhail D. Lukin, Liang Jiang and Hengyun Zhou",
+      "venue": "Nature Physics 20, 1084–1090 (2024)",
+      "url": "https://www.nature.com/articles/s41567-024-02479-z",
+      "textUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648",
+      "evidence": "Architecture proposal, fault-tolerance analysis and numerical circuit simulations",
+      "summary": "A high-rate memory is connected to computational blocks by ancillary codes. Product-code connectivity is realized through parallel atom transport rather than fixed long-range wiring.",
+      "limitation": "Transport-related idle noise grows with system size in the model; the practical constant-overhead conclusion is not an asymptotic threshold claim or a hardware demonstration.",
+      "question": "How would loss, correlated transport noise and decoding deadlines alter the optimal memory–processor balance?",
+      "id": "paper-2026-12-14",
+      "review": {
+        "status": "approved",
+        "reviewer": "ChatGPT (delegated editorial review)",
+        "reviewerType": "delegated_ai",
+        "scope": "Primary paper text and source sections; no independent human peer review",
+        "date": "2026-12-11"
+      },
+      "entries": [
+        {
+          "answer": "QLDPC",
+          "clue": "High-rate sparse quantum code class used for memory (acronym)",
+          "section": "Introduction",
+          "explanation": "Multiple encoded qubits per block can reduce space cost.",
+          "hint": "Five letters.",
+          "topic": "Quantum Architectures",
+          "ref": "Introduction",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        },
+        {
+          "answer": "HYPERGRAPH",
+          "clue": "___ product: one code construction benchmarked",
+          "section": "Introduction; Fig. 2",
+          "explanation": "Its factorized structure permits parallel connectivity operations.",
+          "hint": "HGP first word.",
+          "topic": "Quantum Architectures",
+          "ref": "Introduction; Fig. 2",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        },
+        {
+          "answer": "LIFTED",
+          "clue": "___ product: the other benchmarked construction",
+          "section": "Introduction; Fig. 3",
+          "explanation": "Quasi-cyclic LP instances are analyzed numerically.",
+          "hint": "LP first word.",
+          "topic": "Quantum Architectures",
+          "ref": "Introduction; Fig. 3",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        },
+        {
+          "answer": "TWEEZERS",
+          "clue": "Optical traps used to transport individual atoms",
+          "section": "Implementation in Neutral Atom Arrays",
+          "explanation": "Moving trapped qubits changes which pairs can interact.",
+          "hint": "Optical ___.",
+          "topic": "Quantum Architectures",
+          "ref": "Implementation in Neutral Atom Arrays",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        },
+        {
+          "answer": "AOD",
+          "clue": "Acousto-optic deflector abbreviation",
+          "section": "Implementation in Neutral Atom Arrays",
+          "explanation": "Two coordinate waveforms control rectangular atom grids.",
+          "hint": "Three letters.",
+          "topic": "Quantum Architectures",
+          "ref": "Implementation in Neutral Atom Arrays",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        },
+        {
+          "answer": "PERMUTATION",
+          "clue": "Reordering of atom positions, performed on rows and columns",
+          "section": "Fig. 2",
+          "explanation": "The schedule exploits a product structure.",
+          "hint": "A bijective rearrangement.",
+          "topic": "Quantum Architectures",
+          "ref": "Fig. 2",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        },
+        {
+          "answer": "SYNDROME",
+          "clue": "Check information gathered by the nonlocal extraction circuit",
+          "section": "Implementation in Neutral Atom Arrays",
+          "explanation": "Transport makes distant checks accessible.",
+          "hint": "Error signature.",
+          "topic": "Quantum Architectures",
+          "ref": "Implementation in Neutral Atom Arrays",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        },
+        {
+          "answer": "MEMORY",
+          "clue": "High-rate block storing encoded information",
+          "section": "Fig. 1",
+          "explanation": "It is separated from computational blocks.",
+          "hint": "Storage.",
+          "topic": "Quantum Architectures",
+          "ref": "Fig. 1",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        },
+        {
+          "answer": "SURGERY",
+          "clue": "Lattice ___ used with ancillary blocks to connect memory and processor",
+          "section": "Overview; Fig. 1",
+          "explanation": "Logical information is transferred using measurements.",
+          "hint": "A medical metaphor.",
+          "topic": "Quantum Architectures",
+          "ref": "Overview; Fig. 1",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        },
+        {
+          "answer": "IDLING",
+          "clue": "Noise incurred while qubits wait during transport",
+          "section": "Circuit-level simulations",
+          "explanation": "Its modeled growth removes the asymptotic threshold.",
+          "hint": "Waiting rather than gating.",
+          "topic": "Quantum Architectures",
+          "ref": "Circuit-level simulations",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        },
+        {
+          "answer": "SURFACE",
+          "clue": "Code family serving as the space-overhead comparison",
+          "section": "Introduction; Fig. 3",
+          "explanation": "The comparison depends on the assumed noise and target reliability.",
+          "hint": "Planar ___ code.",
+          "topic": "Quantum Architectures",
+          "ref": "Introduction; Fig. 3",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        },
+        {
+          "answer": "OSD",
+          "clue": "Postprocessor combined with belief propagation in the final memory round (acronym)",
+          "section": "Circuit-level simulations",
+          "explanation": "The final decoder projects back to the code space.",
+          "hint": "Ordered statistics decoding.",
+          "topic": "Quantum Architectures",
+          "ref": "Circuit-level simulations",
+          "refUrl": "https://ar5iv.labs.arxiv.org/html/2308.08648"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "theme": 1,
+      "title": "Quantum LDPC codes with positive rate and minimum distance proportional to the square root of the blocklength",
+      "authors": "Jean-Pierre Tillich and Gilles Zémor",
+      "venue": "IEEE Transactions on Information Theory 60, 1193–1202 (2014)",
+      "url": "https://arxiv.org/abs/0903.0566",
+      "textUrl": "https://arxiv.org/abs/0903.0566",
+      "evidence": "Mathematical construction and proof",
+      "summary": "The construction extends toric-code geometry by combining classical code descriptions into a quantum code with nonvanishing rate and square-root distance scaling under its assumptions.",
+      "limitation": "The result concerns code parameters, not a circuit-level threshold or decoder performance.",
+      "question": "Which properties of the classical seed graphs are most useful for a practical decoder?",
+      "id": "paper-2026-12-15",
+      "review": {
+        "status": "approved",
+        "reviewer": "ChatGPT (delegated editorial review)",
+        "reviewerType": "delegated_ai",
+        "scope": "Primary paper text and source sections; no independent human peer review",
+        "date": "2026-12-11"
+      },
+      "entries": [
+        {
+          "answer": "HYPERGRAPH",
+          "clue": "Object generalized from ordinary graphs to build the product",
+          "section": "Sections 2–3",
+          "explanation": "An edge can join more than two vertices.",
+          "hint": "First word of HGP.",
+          "topic": "Quantum Codes",
+          "ref": "Sections 2–3",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        },
+        {
+          "answer": "TORIC",
+          "clue": "Topological code whose product structure motivates the construction",
+          "section": "Section 2",
+          "explanation": "A pair of cycle graphs gives its square-grid geometry.",
+          "hint": "Code on a torus.",
+          "topic": "Quantum Codes",
+          "ref": "Section 2",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        },
+        {
+          "answer": "TRANSPOSE",
+          "clue": "Matrix operation defining two additional classical codes",
+          "section": "Section 2",
+          "explanation": "Exchanging rows and columns supplies further parameter information.",
+          "hint": "Swap row and column indices.",
+          "topic": "Quantum Codes",
+          "ref": "Section 2",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        },
+        {
+          "answer": "RATE",
+          "clue": "Ratio k/n that the construction keeps nonzero",
+          "section": "Introduction",
+          "explanation": "It measures encoding efficiency.",
+          "hint": "Four letters.",
+          "topic": "Quantum Codes",
+          "ref": "Introduction",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        },
+        {
+          "answer": "DISTANCE",
+          "clue": "Minimum nontrivial logical Pauli weight",
+          "section": "Introduction; Section 2",
+          "explanation": "The proof establishes square-root scaling.",
+          "hint": "The d in code parameters.",
+          "topic": "Quantum Codes",
+          "ref": "Introduction; Section 2",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        },
+        {
+          "answer": "SPARSE",
+          "clue": "Property of the parity-check matrices underlying LDPC",
+          "section": "Section 3",
+          "explanation": "Bounded check weights limit interaction requirements.",
+          "hint": "Not dense.",
+          "topic": "Quantum Codes",
+          "ref": "Section 3",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        },
+        {
+          "answer": "BINARY",
+          "clue": "Alphabet of the classical seed parity matrices",
+          "section": "Section 3",
+          "explanation": "Their entries are zero or one.",
+          "hint": "Base two.",
+          "topic": "Quantum Codes",
+          "ref": "Section 3",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        },
+        {
+          "answer": "INCIDENCE",
+          "clue": "Matrix relating vertices and hyperedges",
+          "section": "Section 3",
+          "explanation": "It represents membership relationships.",
+          "hint": "An ___ matrix.",
+          "topic": "Quantum Codes",
+          "ref": "Section 3",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        },
+        {
+          "answer": "DIMENSION",
+          "clue": "Parameter related to the number of encoded qubits",
+          "section": "Section 2",
+          "explanation": "The proof uses linear algebra to evaluate it.",
+          "hint": "The k parameter.",
+          "topic": "Quantum Codes",
+          "ref": "Section 2",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        },
+        {
+          "answer": "DUALITY",
+          "clue": "Relationship between the two product-hypergraph descriptions",
+          "section": "Section 2",
+          "explanation": "It helps establish distance bounds.",
+          "hint": "A primal–dual relationship.",
+          "topic": "Quantum Codes",
+          "ref": "Section 2",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        },
+        {
+          "answer": "CHAMBER",
+          "clue": "Product-hypergraph structure replacing square faces",
+          "section": "Section 2",
+          "explanation": "It supplies the second check matrix.",
+          "hint": "A room-like term.",
+          "topic": "Quantum Codes",
+          "ref": "Section 2",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        },
+        {
+          "answer": "WEIGHT",
+          "clue": "Count of nonzero entries in a binary vector",
+          "section": "Section 2",
+          "explanation": "It enters the distance argument.",
+          "hint": "Hamming ___.",
+          "topic": "Quantum Codes",
+          "ref": "Section 2",
+          "refUrl": "https://arxiv.org/abs/0903.0566"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "theme": 2,
+      "title": "Decoding Across the Quantum LDPC Code Landscape",
+      "authors": "Joschka Roffe, David R. White, Simon Burton and Earl T. Campbell",
+      "venue": "Physical Review Research 2, 043423 (2020)",
+      "url": "https://arxiv.org/abs/2005.07016",
+      "textUrl": "https://arxiv.org/abs/2005.07016",
+      "evidence": "Algorithm and numerical decoding simulations",
+      "summary": "The study combines iterative probabilistic inference with a reliability-guided postprocessing step and tests the combination across several product-code families.",
+      "limitation": "Reported thresholds depend on the modeled errors and code families; they are not hardware latency benchmarks.",
+      "question": "Which components of the postprocessor dominate latency as code sizes grow?",
+      "id": "paper-2026-12-16",
+      "review": {
+        "status": "approved",
+        "reviewer": "ChatGPT (delegated editorial review)",
+        "reviewerType": "delegated_ai",
+        "scope": "Primary paper text and source sections; no independent human peer review",
+        "date": "2026-12-11"
+      },
+      "entries": [
+        {
+          "answer": "BELIEF",
+          "clue": "___ propagation: the iterative inference stage",
+          "section": "Introduction; Section V",
+          "explanation": "Graph messages estimate error likelihoods.",
+          "hint": "BP first word.",
+          "topic": "Quantum Decoding",
+          "ref": "Introduction; Section V",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        },
+        {
+          "answer": "OSD",
+          "clue": "Ordered-statistics decoding abbreviation",
+          "section": "Introduction; Section V",
+          "explanation": "A second stage uses reliability information.",
+          "hint": "Three letters.",
+          "topic": "Quantum Decoding",
+          "ref": "Introduction; Section V",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        },
+        {
+          "answer": "SYNDROME",
+          "clue": "Binary parity-check output H times the error",
+          "section": "Section II",
+          "explanation": "It constrains candidate corrections.",
+          "hint": "Error signature.",
+          "topic": "Quantum Decoding",
+          "ref": "Section II",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        },
+        {
+          "answer": "FACTOR",
+          "clue": "___ graph: bipartite representation of parity constraints",
+          "section": "Section II",
+          "explanation": "Nodes represent bits and checks.",
+          "hint": "Graphical model.",
+          "topic": "Quantum Decoding",
+          "ref": "Section II",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        },
+        {
+          "answer": "AUGMENTATION",
+          "clue": "Edge ___: insertion of graph chain segments",
+          "section": "Section II",
+          "explanation": "It constructs related code families.",
+          "hint": "An addition.",
+          "topic": "Quantum Decoding",
+          "ref": "Section II",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        },
+        {
+          "answer": "TOPOLOGICAL",
+          "clue": "Code family including the toric example",
+          "section": "Introduction; Section VI",
+          "explanation": "Spatial structure supports specialized decoders.",
+          "hint": "Related to topology.",
+          "topic": "Quantum Decoding",
+          "ref": "Introduction; Section VI",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        },
+        {
+          "answer": "RANDOM",
+          "clue": "Fixed-rate ___ codes: another tested family",
+          "section": "Abstract; Introduction",
+          "explanation": "These are contrasted with spatially structured codes.",
+          "hint": "Not deterministic in construction.",
+          "topic": "Quantum Decoding",
+          "ref": "Abstract; Introduction",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        },
+        {
+          "answer": "SWEEP",
+          "clue": "Combination ___: higher-order search strategy",
+          "section": "Section VI outline",
+          "explanation": "The strategy explores candidate solutions greedily.",
+          "hint": "A pass across possibilities.",
+          "topic": "Quantum Decoding",
+          "ref": "Section VI outline",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        },
+        {
+          "answer": "PARITY",
+          "clue": "___ check matrix H defines classical constraints",
+          "section": "Section II",
+          "explanation": "Syndrome multiplication uses this matrix.",
+          "hint": "Even or odd.",
+          "topic": "Quantum Decoding",
+          "ref": "Section II",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        },
+        {
+          "answer": "NULLSPACE",
+          "clue": "Set of vectors mapped to zero by H",
+          "section": "Section II",
+          "explanation": "Classical codewords belong to this set.",
+          "hint": "Kernel.",
+          "topic": "Quantum Decoding",
+          "ref": "Section II",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        },
+        {
+          "answer": "MATCHING",
+          "clue": "Minimum-weight perfect ___: comparator for topological codes",
+          "section": "Introduction",
+          "explanation": "A specialized graph algorithm supplies a benchmark.",
+          "hint": "Pairing.",
+          "topic": "Quantum Decoding",
+          "ref": "Introduction",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        },
+        {
+          "answer": "TORIC",
+          "clue": "Code with reported threshold near 9.9 percent in the modeled setting",
+          "section": "Abstract",
+          "explanation": "This is a numerical result under the study's assumptions.",
+          "hint": "Periodic surface code.",
+          "topic": "Quantum Decoding",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/2005.07016"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "theme": 3,
+      "title": "Low-overhead fault-tolerant quantum computing using long-range connectivity",
+      "authors": "Lawrence Z. Cohen, Isaac H. Kim, Stephen D. Bartlett and Benjamin J. Brown",
+      "venue": "Science Advances 8, eabn1717 (2022)",
+      "url": "https://arxiv.org/abs/2110.10794",
+      "textUrl": "https://arxiv.org/abs/2110.10794",
+      "evidence": "Fault-tolerant protocol and resource estimates",
+      "summary": "Auxiliary systems enable encoded Pauli measurements while retaining favorable space requirements. A bound on concurrent logical operations controls ancillary cost.",
+      "limitation": "Equal code distance is a resource-comparison proxy, not a guarantee of equal logical failure rates under realistic noise.",
+      "question": "How should the concurrency limit be chosen for algorithms with heterogeneous measurement dependencies?",
+      "id": "paper-2026-12-17",
+      "review": {
+        "status": "approved",
+        "reviewer": "ChatGPT (delegated editorial review)",
+        "reviewerType": "delegated_ai",
+        "scope": "Primary paper text and source sections; no independent human peer review",
+        "date": "2026-12-11"
+      },
+      "entries": [
+        {
+          "answer": "PAULI",
+          "clue": "Family of logical operators measured to perform gates",
+          "section": "Abstract; Introduction",
+          "explanation": "Encoded parity measurements implement Clifford operations.",
+          "hint": "X, Y and Z.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Abstract; Introduction",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        },
+        {
+          "answer": "ANCILLA",
+          "clue": "Auxiliary quantum system supporting a logical measurement",
+          "section": "Introduction",
+          "explanation": "Its construction is adapted from weight-reduction methods.",
+          "hint": "Helper qubit or block.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Introduction",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        },
+        {
+          "answer": "CLIFFORD",
+          "clue": "Gate family realized using encoded parity measurements",
+          "section": "Introduction; Fig. 1",
+          "explanation": "Universal computation needs an additional non-Clifford resource.",
+          "hint": "Normalizer of Pauli operators.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Introduction; Fig. 1",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        },
+        {
+          "answer": "MAGIC",
+          "clue": "___ state distillation: resource for universality",
+          "section": "Introduction",
+          "explanation": "Noisy injected states can be improved for logical gates.",
+          "hint": "Not an illusion.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Introduction",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        },
+        {
+          "answer": "PARALLELISM",
+          "clue": "Bound on logical qubits involved in a measurement round",
+          "section": "Fig. 1",
+          "explanation": "Restricting concurrent work controls ancillary requirements.",
+          "hint": "Simultaneous work.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Fig. 1",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        },
+        {
+          "answer": "WEIGHT",
+          "clue": "Number of nonidentity sites in a check operator",
+          "section": "Introduction",
+          "explanation": "Larger checks can worsen circuit-noise performance.",
+          "hint": "Operator support size.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Introduction",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        },
+        {
+          "answer": "DISTANCE",
+          "clue": "Code parameter held equal in the surface-code comparison",
+          "section": "Table 1",
+          "explanation": "It serves as a protection proxy.",
+          "hint": "The d parameter.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Table 1",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        },
+        {
+          "answer": "SURFACE",
+          "clue": "Local code family used as comparison",
+          "section": "Table 1",
+          "explanation": "The paper estimates space savings relative to it.",
+          "hint": "Planar ___ code.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Table 1",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        },
+        {
+          "answer": "HYPERBICYCLE",
+          "clue": "One of the explicit qLDPC code families compared",
+          "section": "Table 1 discussion",
+          "explanation": "Finite-size constructions enter the overhead estimate.",
+          "hint": "A bicycle generalization.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Table 1 discussion",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        },
+        {
+          "answer": "HYPERGRAPH",
+          "clue": "___ product: another family in Table 1",
+          "section": "Table 1 discussion",
+          "explanation": "The comparison uses specified existing codes.",
+          "hint": "HGP first word.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Table 1 discussion",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        },
+        {
+          "answer": "CONNECTIVITY",
+          "clue": "Long-range ___ is the architectural enabler",
+          "section": "Abstract",
+          "explanation": "Distant check support motivates nonlocal interactions.",
+          "hint": "Which qubits can interact.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        },
+        {
+          "answer": "OVERHEAD",
+          "clue": "Additional physical resources required for encoding and gates",
+          "section": "Abstract; Table 1",
+          "explanation": "The study estimates rather than experimentally demonstrates savings.",
+          "hint": "Resource cost beyond the logical system.",
+          "topic": "Fault-Tolerant Computing",
+          "ref": "Abstract; Table 1",
+          "refUrl": "https://arxiv.org/abs/2110.10794"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "theme": 4,
+      "title": "Topological quantum computing with a very noisy network and local error rates approaching one percent",
+      "authors": "Naomi H. Nickerson, Ying Li and Simon C. Benjamin",
+      "venue": "Nature Communications 4, 1756 (2013)",
+      "url": "https://arxiv.org/abs/1211.2217",
+      "textUrl": "https://arxiv.org/abs/1211.2217",
+      "evidence": "Distributed architecture proposal and numerical error-model analysis",
+      "summary": "Groups of small processors prepare shared entangled resources using repeated noisy connections, then use these resources to stabilize distributed encoded data.",
+      "limitation": "Thresholds depend on local operation and link noise assumptions and purification protocol; these are not measured network performance.",
+      "question": "How would variable link generation times and memory decoherence change the resource-state protocol?",
+      "id": "paper-2026-12-18",
+      "review": {
+        "status": "approved",
+        "reviewer": "ChatGPT (delegated editorial review)",
+        "reviewerType": "delegated_ai",
+        "scope": "Primary paper text and source sections; no independent human peer review",
+        "date": "2026-12-11"
+      },
+      "entries": [
+        {
+          "answer": "NETWORK",
+          "clue": "Noisy inter-cell links connect the processors",
+          "section": "Abstract",
+          "explanation": "Modularity avoids a single monolithic device.",
+          "hint": "Connected systems.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        },
+        {
+          "answer": "CELLS",
+          "clue": "Small processor units that share entangled resources",
+          "section": "Abstract",
+          "explanation": "Groups of these units cooperate in stabilization.",
+          "hint": "Building blocks.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        },
+        {
+          "answer": "PURIFICATION",
+          "clue": "Procedure consuming noisy resources to improve shared entanglement",
+          "section": "Abstract",
+          "explanation": "The protocol tolerates imperfect local operations under its model.",
+          "hint": "Improving entangled-state quality.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        },
+        {
+          "answer": "BELL",
+          "clue": "___ pairs: two-party resources generated before GHZ preparation",
+          "section": "Supplementary Tables S1–S2",
+          "explanation": "Multiple production and checking stages are modeled.",
+          "hint": "Named after John.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Supplementary Tables S1–S2",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        },
+        {
+          "answer": "GHZ",
+          "clue": "Three-letter abbreviation for multipartite entangled resource",
+          "section": "Supplementary Tables S1–S2",
+          "explanation": "The preparation is checked before stabilization.",
+          "hint": "Greenberger–Horne–Zeilinger.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Supplementary Tables S1–S2",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        },
+        {
+          "answer": "STABILIZER",
+          "clue": "Operator measured using the prepared resource",
+          "section": "Supplementary Tables S1–S2",
+          "explanation": "Measurement detects encoded errors.",
+          "hint": "A code constraint.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Supplementary Tables S1–S2",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        },
+        {
+          "answer": "EXPEDIENT",
+          "clue": "Name of the protocol listed in Supplementary Table S1",
+          "section": "Supplementary Table S1",
+          "explanation": "It has fewer checking steps than STRINGENT.",
+          "hint": "A word meaning convenient.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Supplementary Table S1",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        },
+        {
+          "answer": "STRINGENT",
+          "clue": "Name of the protocol with extra Bell-pair checks",
+          "section": "Supplementary Table S2",
+          "explanation": "More verification changes resource cost and tolerance.",
+          "hint": "A word meaning strict.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Supplementary Table S2",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        },
+        {
+          "answer": "THRESHOLD",
+          "clue": "Error-rate boundary estimated by simulation",
+          "section": "Supplementary Fig. S2",
+          "explanation": "The reported value varies by protocol and noise setting.",
+          "hint": "A critical error rate.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Supplementary Fig. S2",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        },
+        {
+          "answer": "MONOLITHIC",
+          "clue": "Single-system architecture used for comparison",
+          "section": "Supplementary Fig. S1",
+          "explanation": "It has no inter-cell network error parameter.",
+          "hint": "Opposite of modular.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Supplementary Fig. S1",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        },
+        {
+          "answer": "LOCAL",
+          "clue": "Error class associated with operations inside a cell",
+          "section": "Abstract",
+          "explanation": "The study distinguishes this from inter-cell link noise.",
+          "hint": "Within one processor.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        },
+        {
+          "answer": "FIDELITY",
+          "clue": "Quality measure of a prepared entangled state",
+          "section": "Abstract; Supplement",
+          "explanation": "Imperfect links motivate purification.",
+          "hint": "State agreement.",
+          "topic": "Distributed Quantum Computing",
+          "ref": "Abstract; Supplement",
+          "refUrl": "https://arxiv.org/abs/1211.2217"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "theme": 5,
+      "title": "Logical quantum processor based on reconfigurable atom arrays",
+      "authors": "Dolev Bluvstein, Simon J. Evered, Alexandra A. Geim et al.",
+      "venue": "Nature 626, 58–65 (2024; online 2023)",
+      "url": "https://arxiv.org/abs/2312.03982",
+      "textUrl": "https://arxiv.org/abs/2312.03982",
+      "evidence": "Experimental logical processor demonstrations",
+      "summary": "The neutral-atom platform uses zoned transport and logical-level control to implement encoded gates, measurements and sampling circuits across several code types.",
+      "limitation": "Selected error-detected and fault-tolerant operations do not by themselves demonstrate universal arbitrarily deep fault-tolerant execution.",
+      "question": "What is the most important hardware constraint for scaling repeated logical operations without postselection?",
+      "id": "paper-2026-12-19",
+      "review": {
+        "status": "approved",
+        "reviewer": "ChatGPT (delegated editorial review)",
+        "reviewerType": "delegated_ai",
+        "scope": "Primary paper text and source sections; no independent human peer review",
+        "date": "2026-12-11"
+      },
+      "entries": [
+        {
+          "answer": "STORAGE",
+          "clue": "Zone for keeping atoms away from active gates",
+          "section": "Fig. 1",
+          "explanation": "The processor separates functions spatially.",
+          "hint": "Memory area.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Fig. 1",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        },
+        {
+          "answer": "ENTANGLING",
+          "clue": "Zone for applying two-qubit operations",
+          "section": "Fig. 1",
+          "explanation": "Encoded blocks can be interlaced for parallel gates.",
+          "hint": "Creating nonseparable states.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Fig. 1",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        },
+        {
+          "answer": "READOUT",
+          "clue": "Zone used for state-sensitive measurement",
+          "section": "Fig. 1",
+          "explanation": "Measurements support adaptive circuits.",
+          "hint": "Detection area.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Fig. 1",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        },
+        {
+          "answer": "RUBIDIUM",
+          "clue": "Atomic species whose isotope 87 encodes the physical qubits",
+          "section": "Fig. 1",
+          "explanation": "Its ground-state levels store information.",
+          "hint": "Chemical symbol Rb.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Fig. 1",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        },
+        {
+          "answer": "RYDBERG",
+          "clue": "Highly excited atomic states used for interactions",
+          "section": "Fig. 1",
+          "explanation": "Excitation mediates entangling gates.",
+          "hint": "Named after a physicist.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Fig. 1",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        },
+        {
+          "answer": "RAMAN",
+          "clue": "Optical excitation used for programmable single-qubit rotations",
+          "section": "Fig. 1",
+          "explanation": "Focused beams address selected sites.",
+          "hint": "Named after a scattering effect.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Fig. 1",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        },
+        {
+          "answer": "FPGA",
+          "clue": "Programmable electronics processing images and feedforward",
+          "section": "Fig. 1",
+          "explanation": "Classical control responds to mid-circuit outcomes.",
+          "hint": "Four-letter hardware acronym.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Fig. 1",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        },
+        {
+          "answer": "TRANSVERSAL",
+          "clue": "Gate applied across corresponding physical qubits of blocks",
+          "section": "Fig. 1",
+          "explanation": "Parallel operations reduce control complexity.",
+          "hint": "Across a block.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Fig. 1",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        },
+        {
+          "answer": "HYPERCUBE",
+          "clue": "Connectivity of the 48-logical-qubit sampling circuit",
+          "section": "Abstract",
+          "explanation": "Three-dimensional code blocks support this circuit structure.",
+          "hint": "Higher-dimensional cube.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        },
+        {
+          "answer": "CCZ",
+          "clue": "Three-qubit controlled-controlled phase gate (abbreviation)",
+          "section": "Abstract",
+          "explanation": "The sampling demonstration includes logical instances.",
+          "hint": "Three letters.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        },
+        {
+          "answer": "GHZ",
+          "clue": "Multipartite logical entangled state prepared fault-tolerantly",
+          "section": "Abstract",
+          "explanation": "The experiment demonstrates encoded state creation.",
+          "hint": "Three initials.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        },
+        {
+          "answer": "FEEDFORWARD",
+          "clue": "Adaptive control using earlier measurement results",
+          "section": "Abstract; Fig. 1",
+          "explanation": "It is used in entanglement teleportation.",
+          "hint": "Forwarding classical outcomes.",
+          "topic": "Quantum Hardware & Noise",
+          "ref": "Abstract; Fig. 1",
+          "refUrl": "https://arxiv.org/abs/2312.03982"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "theme": 6,
+      "title": "Learning high-accuracy error decoding for quantum processors",
+      "authors": "Johannes Bausch, Andrew W. Senior et al.",
+      "venue": "Nature 635, 834–840 (2024)",
+      "url": "https://www.nature.com/articles/s41586-024-08148-8",
+      "textUrl": "https://arxiv.org/abs/2310.05900",
+      "evidence": "Neural decoder evaluation on experimental and simulated data",
+      "summary": "AlphaQubit learns to interpret repeated check records through a recurrent neural architecture. The work compares learned decoding with algorithmic alternatives on measured and synthetic data.",
+      "limitation": "Accuracy and generalization results do not establish that the original model meets real-time hardware latency at scale.",
+      "question": "Which training and model compression methods preserve logical accuracy under changing device noise and strict inference deadlines?",
+      "id": "paper-2026-12-20",
+      "review": {
+        "status": "approved",
+        "reviewer": "ChatGPT (delegated editorial review)",
+        "reviewerType": "delegated_ai",
+        "scope": "Primary paper text and source sections; no independent human peer review",
+        "date": "2026-12-11"
+      },
+      "entries": [
+        {
+          "answer": "ALPHAQUBIT",
+          "clue": "Name of the learned decoder in the published study",
+          "section": "Published abstract",
+          "explanation": "It predicts corrections from syndrome history.",
+          "hint": "Alpha plus quantum bit.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Published abstract",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        },
+        {
+          "answer": "RECURRENT",
+          "clue": "Network property retaining information across rounds",
+          "section": "Preprint Section 2",
+          "explanation": "It processes sequential measurement records.",
+          "hint": "State carried forward.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Preprint Section 2",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        },
+        {
+          "answer": "TRANSFORMER",
+          "clue": "Attention-based neural architecture used in the decoder",
+          "section": "Preprint title; Section 2",
+          "explanation": "It learns relationships in syndrome data.",
+          "hint": "Common architecture in language models.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Preprint title; Section 2",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        },
+        {
+          "answer": "SYCAMORE",
+          "clue": "Google processor supplying experimental records",
+          "section": "Abstract",
+          "explanation": "Measured data tests the learned decoder.",
+          "hint": "A tree name.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        },
+        {
+          "answer": "SURFACE",
+          "clue": "Code family decoded in the study",
+          "section": "Abstract; Section 1",
+          "explanation": "Repeated local checks supply inputs.",
+          "hint": "Planar ___ code.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Abstract; Section 1",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        },
+        {
+          "answer": "DISTANCE",
+          "clue": "Code-size protection parameter tested at 3 and 5 experimentally",
+          "section": "Abstract",
+          "explanation": "Larger distances are studied with simulated noise.",
+          "hint": "The d parameter.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        },
+        {
+          "answer": "LEAKAGE",
+          "clue": "Noise taking a system outside its computational subspace",
+          "section": "Abstract",
+          "explanation": "The synthetic noise model includes this mechanism.",
+          "hint": "Escaping the qubit space.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        },
+        {
+          "answer": "CROSSTALK",
+          "clue": "Unintended influence between controls or qubits (no hyphen)",
+          "section": "Abstract",
+          "explanation": "Correlated disturbances are modeled in simulation.",
+          "hint": "Interference between channels.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Abstract",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        },
+        {
+          "answer": "ANALOG",
+          "clue": "___ readout: graded measurement information",
+          "section": "Preprint abstract",
+          "explanation": "Soft observations can supplement hard outcomes.",
+          "hint": "Not purely binary.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Preprint abstract",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        },
+        {
+          "answer": "SYNDROME",
+          "clue": "History of check information processed by the network",
+          "section": "Preprint Section 1",
+          "explanation": "It informs the logical prediction.",
+          "hint": "Error signature.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Preprint Section 1",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        },
+        {
+          "answer": "DETECTION",
+          "clue": "___ event: change in consecutive check outcomes",
+          "section": "Preprint Section 1",
+          "explanation": "It signals an inconsistency in the measurement history.",
+          "hint": "An observed change.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Preprint Section 1",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        },
+        {
+          "answer": "LOGICAL",
+          "clue": "Encoded error being predicted rather than every physical fault",
+          "section": "Preprint Section 1",
+          "explanation": "The decoder aims to recover the correct logical outcome.",
+          "hint": "Opposite of physical.",
+          "topic": "AI for Quantum Computing",
+          "ref": "Preprint Section 1",
+          "refUrl": "https://arxiv.org/abs/2310.05900"
+        }
+      ]
+    }
+  ],
+  "queue": [
+    {
+      "date": "2026-12-21",
+      "theme": 0,
+      "title": "A fault-tolerant neutral-atom architecture for universal quantum computation",
+      "url": "https://www.nature.com/articles/s41586-025-09848-5",
+      "status": "candidate_pending_full_text_review"
+    },
+    {
+      "date": "2026-12-28",
+      "theme": 0,
+      "title": "Architecture and Compilation Co-Design for High-Rate Quantum Product Codes on Neutral Atom Arrays",
+      "url": "https://arxiv.org/abs/2608.20164",
+      "status": "candidate_pending_full_text_review"
+    },
+    {
+      "date": "2027-01-04",
+      "theme": 0,
+      "title": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays",
+      "url": "https://arxiv.org/abs/2612.07454",
+      "status": "candidate_pending_full_text_review"
+    },
+    {
+      "date": "2027-01-11",
+      "theme": 0,
+      "title": "An Architecture for Real-Time Quantum Error Correction with Neutral Atoms",
+      "url": "https://arxiv.org/abs/2611.15104",
+      "status": "candidate_pending_full_text_review"
+    },
+    {
+      "date": "2027-01-18",
+      "theme": 0,
+      "title": "qSIEVE: Efficient qLDPC Memory via Systolic Movement in Atom Arrays",
+      "url": "https://doi.org/10.1145/3779066",
+      "status": "candidate_pending_full_text_review"
+    }
+  ]
+}
