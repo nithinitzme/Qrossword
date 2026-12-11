@@ -32,3 +32,6 @@ The owner subsequently authorized delegated AI editorial review. This release re
 
 ## Player experience
 My progress records completions, unassisted best times, distinct encountered terms, longest daily streak and achievements using existing browser-local history. After completing an edition, a deterministic featured concept highlights one reviewed answer and its source, without spoilers before completion. Sharing supports the native share sheet where available, clipboard fallback, and a direct challenge link. The generator now tries a recent-word cooldown with a smaller oldest-first candidate pool, relaxing only when no valid grid can be found. Existing generated grids and editorial approval remain unchanged; cooldown applies when new dates are generated. No new analytics or account data is collected.
+
+## Installable app and illustrated learning
+See [mobile and learning release](docs/mobile-learning-release.md). Production Pages generates the PNG app icons during staging. Local testing: run `node scripts/app-icons.cjs icons` and serve the directory over localhost. The service worker uses a scope-specific cache and network-first fetches; an initial online load is needed. Offline reference links may not work. Diagrams are shown after solving. New vocabulary enters on future generation, not by changing existing puzzles.
