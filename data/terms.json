@@ -2,201 +2,201 @@
   "easy": [
     {
       "answer": "QUBIT",
-      "clue": "Basic unit of quantum information, analogous to a classical bit",
+      "clue": "Basic unit of quantum information with a two-dimensional state space",
       "topic": "Quantum Basics",
-      "ref": "Schumacher (1995)",
-      "refUrl": "https://doi.org/10.1103/PhysRevA.51.2738",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Quantum counterpart of a bit.",
+      "explanation": "Pure states have two complex amplitudes; a density matrix also describes mixed states."
     },
     {
       "answer": "PLANCK",
-      "clue": "Physicist whose constant h sets the quantum scale",
+      "clue": "Physicist whose constant h relates photon energy to frequency",
       "topic": "Quantum History",
-      "refUrl": "",
-      "hint": "",
-      "ref": "",
-      "explanation": "Physicist whose constant h sets the quantum scale."
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+      "hint": "Max.",
+      "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
+      "explanation": "His blackbody work introduced energy quantization; photon energy is hf."
     },
     {
       "answer": "BOHR",
-      "clue": "Danish pioneer of the quantized atomic model",
+      "clue": "Danish physicist known for a 1913 quantized atomic model",
       "topic": "Quantum History",
-      "ref": "Bohr (1913)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+      "hint": "Niels.",
+      "explanation": "Discrete electron energies explained hydrogen spectra; modern quantum mechanics replaces classical orbits."
     },
     {
       "answer": "DIRAC",
       "clue": "Physicist behind bra-ket notation and the relativistic electron equation",
       "topic": "Quantum History",
-      "ref": "Dirac (1928)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "Nielsen & Chuang, Quantum Computation and Quantum Information — background",
+      "refUrl": "https://www.cambridge.org/highereducation/books/quantum-computation-and-quantuminformation/01E10196D0A682A6AEFFEA52D53BE9AE",
+      "hint": "Paul.",
+      "explanation": "Bra-ket notation expresses inner products; his relativistic equation led to the prediction of antimatter."
     },
     {
       "answer": "BELL",
-      "clue": "Physicist whose inequality bounds local hidden-variable correlations",
+      "clue": "Physicist whose inequalities constrain local hidden-variable correlations",
       "topic": "Quantum History",
-      "ref": "Bell (1964)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "NSF — 2022 Nobel Prize in Physics",
+      "refUrl": "https://www.nsf.gov/news/nsf-congratulates-laureates-2022-nobel-prize-physics",
+      "hint": "John Stewart.",
+      "explanation": "Violations rule out corresponding local hidden-variable models under the assumptions of the test, not all hidden-variable theories."
     },
     {
       "answer": "SPIN",
       "clue": "Intrinsic angular momentum of a particle",
       "topic": "Quantum Basics",
-      "ref": "Stern-Gerlach (1922)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+      "hint": "Up or down for spin-half.",
+      "explanation": "Intrinsic angular momentum is not literal rotation of a tiny particle; projections are quantized."
     },
     {
       "answer": "PHOTON",
-      "clue": "Single quantum of electromagnetic light",
+      "clue": "Quantum of the electromagnetic field",
       "topic": "Quantum History",
-      "ref": "Einstein (1905)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+      "hint": "Particle-like unit of light.",
+      "explanation": "Its energy is hf; photons can encode information in polarization or other modes."
     },
     {
       "answer": "BORN",
-      "clue": "Physicist behind the |psi|^2 probability rule",
+      "clue": "Physicist associated with the quantum probability rule",
       "topic": "Quantum History",
-      "ref": "Born (1926)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "OpenStax University Physics Volume 3 — Wave Functions",
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions",
+      "hint": "Max.",
+      "explanation": "Squared amplitude magnitude gives outcome probability in a discrete orthonormal measurement basis."
     },
     {
       "answer": "PAULI",
       "clue": "Physicist associated with the exclusion principle and three familiar quantum matrices",
       "topic": "Quantum History",
-      "refUrl": "",
-      "hint": "",
-      "ref": "",
-      "explanation": "Physicist associated with the exclusion principle and three familiar quantum matrices."
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Wolfgang.",
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "explanation": "The X, Y and Z matrices describe spin-half observables and span single-qubit operators together with identity."
     },
     {
       "answer": "FEYNMAN",
-      "clue": "Nobel laureate who proposed quantum simulators in 1981",
+      "clue": "Physicist who proposed quantum simulation in the early 1980s",
       "topic": "Quantum History",
       "ref": "Feynman (1982)",
       "refUrl": "https://doi.org/10.1007/bf02650179",
-      "hint": "",
-      "explanation": ""
+      "hint": "Richard.",
+      "explanation": "His 1982 paper argued that quantum systems could simulate some physics more naturally than classical computers."
     },
     {
       "answer": "GATE",
-      "clue": "Operation used as a building block of a quantum circuit",
+      "clue": "Basic operation in the quantum circuit model",
       "topic": "Quantum Algorithms",
-      "ref": "Deutsch (1985)",
-      "refUrl": "https://doi.org/10.1098/rspa.1985.0070",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Circuit building block.",
+      "explanation": "Ideal gates are unitary; measurements and resets are generally nonunitary circuit operations."
     },
     {
       "answer": "CNOT",
-      "clue": "Controlled-NOT gate (abbr.)",
+      "clue": "Four-letter abbreviation for a gate that flips a target if its control is one",
       "topic": "Quantum Algorithms",
       "ref": "Barenco et al. (1995)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9503016",
-      "hint": "",
-      "explanation": ""
+      "hint": "Controlled NOT.",
+      "explanation": "This two-qubit gate can create entanglement from suitable product states."
     },
     {
       "answer": "SWAP",
       "clue": "Two-qubit gate that exchanges the states of two qubits",
       "topic": "Quantum Algorithms",
-      "refUrl": "https://arxiv.org/abs/quant-ph/9503016",
-      "hint": "",
-      "ref": "",
-      "explanation": "Two-qubit gate that exchanges the states of two qubits."
+      "refUrl": "https://www.cambridge.org/highereducation/books/quantum-computation-and-quantuminformation/01E10196D0A682A6AEFFEA52D53BE9AE",
+      "hint": "Exchange.",
+      "ref": "Nielsen & Chuang, Quantum Computation and Quantum Information — background",
+      "explanation": "It maps basis state ab to ba; linearity specifies its action on superpositions."
     },
     {
       "answer": "BLOCH",
-      "clue": "___ sphere: geometric representation of a single qubit state",
+      "clue": "Surname in the sphere representing pure single-qubit states",
       "topic": "Quantum Basics",
-      "ref": "Bloch (1946)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Sphere with poles.",
+      "explanation": "Pure states up to global phase lie on the sphere; mixed states lie inside the ball."
     },
     {
       "answer": "KET",
       "clue": "State vector written as |ψ⟩ in Dirac notation",
       "topic": "Quantum Basics",
-      "ref": "Dirac (1939)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Second half of bra-ket.",
+      "explanation": "A normalized ket represents a pure state; its adjoint is a bra."
     },
     {
       "answer": "BRA",
       "clue": "Dual vector in Dirac notation, paired with a ket",
       "topic": "Quantum Basics",
-      "refUrl": "",
-      "hint": "",
-      "ref": "",
-      "explanation": "Dual vector in Dirac notation, paired with a ket."
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "First half of bra-ket.",
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "explanation": "In finite dimensions the corresponding bra is the conjugate transpose of a ket."
     },
     {
       "answer": "ATOM",
       "clue": "Smallest unit of an element retaining its chemical identity",
       "topic": "Quantum Basics",
       "refUrl": "https://doi.org/10.1038/s41586-023-06927-3",
-      "hint": "",
-      "ref": "",
-      "explanation": "Smallest unit of an element retaining its chemical identity."
+      "hint": "Nucleus and electrons.",
+      "ref": "Bluvstein et al., reconfigurable atom arrays (online 2023; issue 2024)",
+      "explanation": "Trapped neutral atoms can encode qubits in selected internal levels."
     },
     {
       "answer": "ION",
-      "clue": "Trapped ___: charged atom used as a high-fidelity qubit",
+      "clue": "Charged atom or molecule, as in a trapped-particle quantum computer",
       "topic": "QEC Hardware",
-      "ref": "Cirac & Zoller (1995)",
+      "ref": "Cirac & Zoller (1995), trapped-ion computation",
       "refUrl": "https://doi.org/10.1103/PhysRevLett.74.4091",
-      "hint": "",
-      "explanation": ""
+      "hint": "Atom with net charge.",
+      "explanation": "Trapped-ion processors commonly encode qubits in internal levels of atomic ions."
     },
     {
       "answer": "LASER",
-      "clue": "Coherent light source used to cool and manipulate trapped ions",
+      "clue": "Light source based on stimulated emission",
       "topic": "Quantum Hardware",
-      "ref": "Cirac & Zoller (1995)",
+      "ref": "Cirac & Zoller (1995), trapped-ion computation",
       "refUrl": "https://doi.org/10.1103/PhysRevLett.74.4091",
-      "hint": "",
-      "explanation": ""
+      "hint": "Narrow beam of light.",
+      "explanation": "Controlled beams can cool, trap or drive atomic transitions depending on the setup."
     },
     {
       "answer": "SHOR",
-      "clue": "Creator of the 1994 factoring algorithm and 9-qubit error-correcting code",
+      "clue": "Surname associated with quantum factoring and the nine-qubit code",
       "topic": "QEC & Algorithms",
-      "ref": "Shor (1994, 1995)",
+      "ref": "Shor, Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms (1995 preprint)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9508027",
-      "hint": "",
-      "explanation": ""
+      "hint": "Peter.",
+      "explanation": "His factoring algorithm and pioneering nine-qubit error-correcting code are separate contributions."
     },
     {
       "answer": "GROVER",
-      "clue": "Surname of the inventor of the quadratic-query-speedup search algorithm",
+      "clue": "Surname associated with a quadratic query speedup for unstructured search",
       "topic": "Quantum Algorithms",
       "ref": "Grover (1996)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9605043",
-      "hint": "",
-      "explanation": ""
+      "hint": "Lov.",
+      "explanation": "For one marked item among N, it takes order square root of N oracle queries; implementation costs are separate."
     },
     {
       "answer": "CODE",
-      "clue": "Encoding scheme that protects logical information from noise",
+      "clue": "Encoding scheme protecting quantum information from specified errors",
       "topic": "QEC",
-      "refUrl": "https://doi.org/10.1103/PhysRevA.52.R2493",
-      "hint": "",
-      "ref": "",
-      "explanation": "Encoding scheme that protects logical information from noise."
+      "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
+      "hint": "Protective encoding.",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
+      "explanation": "A quantum code uses a larger Hilbert space to allow recovery from a designed class of errors."
     },
     {
       "answer": "NOISE",
@@ -204,89 +204,89 @@
       "topic": "QEC",
       "ref": "Preskill (2018)",
       "refUrl": "https://arxiv.org/abs/1801.00862",
-      "hint": "",
-      "explanation": ""
+      "hint": "Opposite of clean signal.",
+      "explanation": "Noise includes coherent misrotations, leakage, decoherence and measurement faults."
     },
     {
       "answer": "BIT",
       "clue": "Classical unit of information with values 0 or 1",
       "topic": "Quantum Basics",
-      "refUrl": "",
-      "hint": "",
-      "ref": "",
-      "explanation": "Classical unit of information with values 0 or 1."
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Binary digit.",
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "explanation": "Unlike a qubit, it has no relative quantum phase between its two possible values."
     },
     {
       "answer": "PHASE",
-      "clue": "Angle associated with a complex amplitude",
+      "clue": "Angle of a nonzero complex amplitude",
       "topic": "QEC",
-      "ref": "Shor (1995)",
-      "refUrl": "https://doi.org/10.1103/PhysRevA.52.R2493",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Radians.",
+      "explanation": "Common global phase is unobservable, while relative phases change interference."
     },
     {
       "answer": "FLIP",
       "clue": "Bit ___ (X error) or phase ___ (Z error)",
       "topic": "QEC",
-      "refUrl": "https://doi.org/10.1103/PhysRevA.52.R2493",
-      "hint": "",
-      "ref": "",
-      "explanation": "Bit ___ (X error) or phase ___ (Z error)."
+      "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
+      "hint": "Reverse.",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
+      "explanation": "X exchanges computational basis states; Z changes the sign of the one-state amplitude relative to zero."
     },
     {
       "answer": "TRAP",
       "clue": "Device that confines particles using fields or light",
       "topic": "Quantum Hardware",
-      "ref": "Cirac & Zoller (1995)",
+      "ref": "Cirac & Zoller (1995), trapped-ion computation",
       "refUrl": "https://doi.org/10.1103/PhysRevLett.74.4091",
-      "hint": "",
-      "explanation": ""
+      "hint": "Prevents escape.",
+      "explanation": "Electric fields confine ions; optical tweezers can confine neutral atoms."
     },
     {
       "answer": "NODE",
-      "clue": "Vertex in a quantum network or Tanner graph",
+      "clue": "Another name for a vertex in a graph or network",
       "topic": "QEC",
-      "refUrl": "",
-      "hint": "",
-      "ref": "",
-      "explanation": "Vertex in a quantum network or Tanner graph."
+      "refUrl": "https://arxiv.org/abs/2103.06309",
+      "hint": "Point connected by edges.",
+      "ref": "Breuckmann & Eberhardt, Quantum LDPC Codes (2021)",
+      "explanation": "Tanner-graph nodes represent variables or constraints; network nodes may be stations or processors."
     },
     {
       "answer": "ZERO",
-      "clue": "Computational basis state |0>",
+      "clue": "Number labeling the first computational-basis state of a qubit",
       "topic": "Quantum Basics",
-      "ref": "Quantum Computing",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Neither positive nor negative.",
+      "explanation": "Basis measurement produces zero or one and need not reveal the original amplitudes."
     },
     {
       "answer": "ONE",
-      "clue": "Computational basis state |1>",
+      "clue": "Number labeling the second computational-basis state of a qubit",
       "topic": "Quantum Basics",
-      "ref": "Quantum Computing",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Multiplicative identity.",
+      "explanation": "Zero and one form a basis, not the only possible qubit states."
     },
     {
       "answer": "CAT",
-      "clue": "Schrodinger's famous superposition thought-experiment animal",
+      "clue": "Animal in Schrödinger's famous superposition thought experiment",
       "topic": "Quantum History",
-      "ref": "Schrodinger (1935)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "OpenStax University Physics Volume 3 — Wave Functions",
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions",
+      "hint": "Feline.",
+      "explanation": "The thought experiment illustrates a measurement paradox; no actual animal experiment is implied."
     },
     {
       "answer": "WAVE",
-      "clue": "___ function: mathematical description of a pure quantum state",
+      "clue": "___ function: position-space amplitude for a pure quantum state",
       "topic": "Quantum Basics",
-      "refUrl": "",
-      "hint": "",
-      "ref": "",
-      "explanation": "___ function: mathematical description of a pure quantum state."
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions",
+      "hint": "Peaks and troughs.",
+      "ref": "OpenStax University Physics Volume 3 — Wave Functions",
+      "explanation": "Squared magnitude gives spatial probability density for a normalized spatial wavefunction."
     },
     {
       "answer": "QAOA",
@@ -294,8 +294,8 @@
       "topic": "Quantum Algorithms",
       "ref": "Farhi et al. (2014)",
       "refUrl": "https://arxiv.org/abs/1411.4028",
-      "hint": "",
-      "explanation": ""
+      "hint": "Four-letter acronym.",
+      "explanation": "Alternating problem and mixing operations are tuned variationally, with no general advantage guarantee."
     },
     {
       "answer": "VQE",
@@ -303,17 +303,17 @@
       "topic": "Quantum Algorithms",
       "ref": "Peruzzo et al. (2014)",
       "refUrl": "https://doi.org/10.1038/ncomms5213",
-      "hint": "",
-      "explanation": ""
+      "hint": "Three-letter acronym.",
+      "explanation": "This hybrid algorithm estimates energy expectation values for trial states and uses classical optimization."
     },
     {
       "answer": "QFT",
       "clue": "Quantum Fourier transform (abbr.)",
       "topic": "Quantum Algorithms",
-      "ref": "Shor (1994, 1995)",
+      "ref": "Shor, Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms (1995 preprint)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9508027",
-      "hint": "",
-      "explanation": ""
+      "hint": "F means Fourier.",
+      "explanation": "A unitary discrete Fourier transform on amplitudes used in phase estimation and Shor's algorithm."
     },
     {
       "answer": "HHL",
@@ -321,8 +321,8 @@
       "topic": "Quantum Algorithms",
       "ref": "Harrow, Hassidim, Lloyd (2009)",
       "refUrl": "https://arxiv.org/abs/0811.3171",
-      "hint": "",
-      "explanation": ""
+      "hint": "Three surnames.",
+      "explanation": "Under data-access and conditioning assumptions it prepares a state proportional to a linear-system solution, not the full classical vector for free."
     },
     {
       "answer": "NISQ",
@@ -330,487 +330,487 @@
       "topic": "Quantum History",
       "ref": "Preskill (2018)",
       "refUrl": "https://arxiv.org/abs/1801.00862",
-      "hint": "",
-      "explanation": ""
+      "hint": "N means noisy.",
+      "explanation": "Refers to imperfect intermediate-scale processors without full large-scale fault tolerance."
     },
     {
       "answer": "CSS",
       "clue": "Initials of the Calderbank–Shor–Steane code family",
       "topic": "QEC",
-      "ref": "Calderbank, Shor, Steane (1996)",
-      "refUrl": "https://doi.org/10.1103/PhysRevA.54.1098",
-      "hint": "",
-      "explanation": ""
+      "ref": "Steane (1996), Multiple-particle interference and quantum error correction",
+      "refUrl": "https://arxiv.org/abs/quant-ph/9601029",
+      "hint": "Three surnames.",
+      "explanation": "These codes have separate X-type and Z-type generators from compatible classical codes."
     },
     {
       "answer": "STATE",
       "clue": "Mathematical description of a quantum system, pure or mixed",
       "topic": "Quantum Basics",
-      "ref": "Dirac (1939)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Density matrices",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/introduction",
+      "hint": "System's condition.",
+      "explanation": "Pure states admit ket representations; density operators also represent mixed states."
     },
     {
       "answer": "ERROR",
       "clue": "Unwanted change to quantum information",
       "topic": "QEC",
-      "ref": "Shor (1995)",
-      "refUrl": "https://doi.org/10.1103/PhysRevA.52.R2493",
-      "hint": "",
-      "explanation": ""
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
+      "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
+      "hint": "What QEC addresses.",
+      "explanation": "An error can act nontrivially on physical qubits yet be correctable without disturbing logical information."
     },
     {
       "answer": "CHECK",
-      "clue": "Parity ___: stabilizer measurement that detects errors",
+      "clue": "Parity ___: measurement of a constraint used in error correction",
       "topic": "QEC",
-      "ref": "Gottesman (1997)",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "explanation": ""
+      "hint": "Consistency test.",
+      "explanation": "Generator outcomes give syndrome information; errors may remain undetected or indistinguishable."
     },
     {
       "answer": "RATE",
-      "clue": "Ratio k/n of logical qubits to physical qubits in a code",
+      "clue": "Code parameter k/n for n data qubits encoding k logical qubits",
       "topic": "QEC",
-      "ref": "Breuckmann & Eberhardt (2021)",
+      "ref": "Breuckmann & Eberhardt, Quantum LDPC Codes (2021)",
       "refUrl": "https://arxiv.org/abs/2103.06309",
-      "hint": "",
-      "explanation": ""
+      "hint": "Fraction, not speed.",
+      "explanation": "Encoding rate excludes additional measurement ancillas unless another resource metric is specified."
     },
     {
       "answer": "CYCLE",
-      "clue": "One complete round of syndrome extraction in QEC",
+      "clue": "One repeated round of syndrome extraction in a QEC memory experiment",
       "topic": "QEC Papers",
-      "ref": "Google Quantum AI, Nature (2025)",
-      "refUrl": "https://doi.org/10.1038/s41586-024-08449-y",
-      "hint": "",
-      "explanation": ""
+      "ref": "Google Quantum AI et al., below-threshold surface code (online 2024; issue 2025)",
+      "refUrl": "https://www.nature.com/articles/s41586-024-08449-y",
+      "hint": "Recurring round.",
+      "explanation": "Repeated check outcomes help distinguish data errors from measurement faults."
     },
     {
       "answer": "CHIP",
-      "clue": "Microfabricated processor hosting superconducting or spin qubits",
+      "clue": "Microfabricated substrate or processor hosting some types of qubits",
       "topic": "Quantum Hardware",
-      "ref": "Google Quantum AI, Nature (2025)",
-      "refUrl": "https://doi.org/10.1038/s41586-024-08449-y",
-      "hint": "",
-      "explanation": ""
+      "ref": "Google Quantum AI et al., below-threshold surface code (online 2024; issue 2025)",
+      "refUrl": "https://www.nature.com/articles/s41586-024-08449-y",
+      "hint": "Made using wafers.",
+      "explanation": "Superconducting and semiconductor qubits may be integrated on chips; other modalities need not use solid-state qubits."
     },
     {
       "answer": "LOGIC",
-      "clue": "Rules of reasoning or digital computation",
+      "clue": "Digital ___: rules and operations for binary information processing",
       "topic": "QEC",
-      "ref": "Shor (1996)",
-      "refUrl": "https://arxiv.org/abs/quant-ph/9605011",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "AND, OR, NOT.",
+      "explanation": "Classical digital logic supports syndrome processing and decoder decisions."
     },
     {
       "answer": "ARRAY",
-      "clue": "2D grid of optical tweezers holding neutral atoms",
+      "clue": "Ordered arrangement of sites, such as optical tweezers for neutral atoms",
       "topic": "QEC Hardware",
-      "ref": "Bluvstein et al., Nature (2023)",
+      "ref": "Bluvstein et al., reconfigurable atom arrays (online 2023; issue 2024)",
       "refUrl": "https://doi.org/10.1038/s41586-023-06927-3",
-      "hint": "",
-      "explanation": ""
+      "hint": "Rows of sites.",
+      "explanation": "Reconfigurable arrays can move atoms for operations and QEC; arrays need not be two-dimensional."
     },
     {
       "answer": "LIGHT",
-      "clue": "Electromagnetic radiation, whose quanta are photons",
+      "clue": "Electromagnetic radiation, including visible wavelengths",
       "topic": "Quantum Basics",
-      "refUrl": "",
-      "hint": "It makes vision possible.",
-      "ref": "",
-      "explanation": "Electromagnetic radiation, whose quanta are photons."
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+      "hint": "Enables vision.",
+      "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
+      "explanation": "Photons are quantized electromagnetic excitations; optical beams carry information and control atoms."
     },
     {
       "answer": "WAVES",
-      "clue": "Ripples on water, or an analogy for quantum amplitudes",
+      "clue": "Oscillatory disturbances that can superpose and interfere",
       "topic": "Quantum Basics",
-      "refUrl": "",
-      "hint": "They can overlap.",
-      "ref": "",
-      "explanation": "Ripples on water, or an analogy for quantum amplitudes."
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+      "hint": "Ripples.",
+      "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
+      "explanation": "Classical waves illustrate interference; quantum amplitudes are not ordinary water waves."
     },
     {
       "answer": "ENERGY",
       "clue": "Quantity measured in joules",
       "topic": "Quantum Basics",
-      "refUrl": "",
-      "hint": "A battery stores it.",
-      "ref": "",
-      "explanation": "Quantity measured in joules."
+      "refUrl": "https://openstax.org/books/university-physics-volume-1/pages/preface",
+      "hint": "Work transfers it.",
+      "ref": "OpenStax University Physics Volume 1 — background",
+      "explanation": "Quantum systems may have discrete energies; resonant drives induce transitions."
     },
     {
       "answer": "MIRROR",
       "clue": "Optical object that reflects light",
       "topic": "Quantum Hardware",
-      "ref": "",
-      "refUrl": "",
-      "hint": "You use one to see your reflection.",
-      "explanation": "Mirrors steer photons and help form optical cavities."
+      "ref": "OpenStax University Physics Volume 3 — optics",
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/1-introduction",
+      "hint": "Shows reflection.",
+      "explanation": "Reflective surfaces can form optical resonators to confine light."
     },
     {
       "answer": "PULSE",
-      "clue": "Short burst of light or microwave radiation",
+      "clue": "Brief burst of a control signal, often optical or microwave",
       "topic": "Quantum Hardware",
-      "ref": "",
-      "refUrl": "",
-      "hint": "A brief signal.",
-      "explanation": "Controlled pulses implement many physical qubit operations."
+      "ref": "Nielsen & Chuang, Quantum Computation and Quantum Information — background",
+      "refUrl": "https://www.cambridge.org/highereducation/books/quantum-computation-and-quantuminformation/01E10196D0A682A6AEFFEA52D53BE9AE",
+      "hint": "Short timed signal.",
+      "explanation": "Duration, amplitude and phase can determine a qubit rotation."
     },
     {
       "answer": "CHARGE",
-      "clue": "Electrical property carried by an electron",
+      "clue": "Electrical property carried by an electron or proton",
       "topic": "Quantum Basics",
-      "refUrl": "",
-      "hint": "It can be positive or negative.",
-      "ref": "",
-      "explanation": "Electrical property carried by an electron."
+      "refUrl": "https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
+      "hint": "Positive or negative.",
+      "ref": "OpenStax University Physics Volume 2 — background",
+      "explanation": "An electron carries negative elementary charge; fields exert forces on charged particles."
     },
     {
       "answer": "FIELD",
-      "clue": "Magnetic or electric quantity distributed through space",
+      "clue": "Physical quantity assigned throughout space, such as an electric or magnetic one",
       "topic": "Quantum Basics",
-      "refUrl": "",
+      "refUrl": "https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
       "hint": "A magnet produces one.",
-      "ref": "",
-      "explanation": "Magnetic or electric quantity distributed through space."
+      "ref": "OpenStax University Physics Volume 2 — background",
+      "explanation": "Fields can shift energy levels or exert forces for trapping and control."
     },
     {
       "answer": "CLOCK",
       "clue": "Device that measures time",
       "topic": "Quantum Hardware",
-      "ref": "",
-      "refUrl": "",
+      "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
       "hint": "It ticks.",
-      "explanation": "Atomic clocks exploit stable quantum transition frequencies."
+      "explanation": "Atomic clocks exploit stable transition frequencies; digital clocks synchronize electronics."
     },
     {
       "answer": "VACUUM",
-      "clue": "Space with very little matter",
+      "clue": "Region with very little matter or low gas pressure",
       "topic": "Quantum Hardware",
-      "refUrl": "",
-      "hint": "A chamber can be pumped down to create it.",
-      "ref": "",
-      "explanation": "Space with very little matter."
+      "refUrl": "https://doi.org/10.1103/PhysRevLett.74.4091",
+      "hint": "Pumped-down chamber.",
+      "ref": "Cirac & Zoller (1995), trapped-ion computation",
+      "explanation": "Ultra-high vacuum reduces background collisions in atomic experiments; fields may still be present."
     },
     {
       "answer": "CRYSTAL",
       "clue": "Solid with an ordered repeating atomic structure",
       "topic": "Quantum Hardware",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Salt is an example.",
-      "explanation": "Crystals can host defects, spins and optical components used in quantum devices."
+      "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+      "hint": "Salt.",
+      "explanation": "Crystals can host defects or provide optical components for quantum devices."
     },
     {
       "answer": "SENSOR",
       "clue": "Device that detects a physical quantity",
       "topic": "Quantum Hardware",
-      "ref": "",
-      "refUrl": "",
-      "hint": "A thermometer is an example.",
-      "explanation": "Quantum sensors exploit quantum states to measure physical signals."
+      "ref": "Nielsen & Chuang, Quantum Computation and Quantum Information — background",
+      "refUrl": "https://www.cambridge.org/highereducation/books/quantum-computation-and-quantuminformation/01E10196D0A682A6AEFFEA52D53BE9AE",
+      "hint": "Thermometer.",
+      "explanation": "Quantum sensors use properties such as spin coherence to estimate physical quantities."
     },
     {
       "answer": "SIGNAL",
       "clue": "Information-bearing electrical or optical disturbance",
       "topic": "Quantum Hardware",
-      "refUrl": "",
-      "hint": "Distinguish it from unwanted noise.",
-      "ref": "",
-      "explanation": "Information-bearing electrical or optical disturbance."
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Distinguished from noise.",
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "explanation": "Readout electronics convert detector responses into processable signals."
     },
     {
       "answer": "MATRIX",
       "clue": "Rectangular arrangement of numbers",
       "topic": "Quantum Basics",
-      "refUrl": "",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
       "hint": "Rows and columns.",
-      "ref": "",
-      "explanation": "Rectangular arrangement of numbers."
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "explanation": "Gates and density operators are matrices in a chosen basis."
     },
     {
       "answer": "VECTOR",
       "clue": "Mathematical object with components in a basis",
       "topic": "Quantum Basics",
-      "refUrl": "",
-      "hint": "An arrow is a geometric example.",
-      "ref": "",
-      "explanation": "Mathematical object with components in a basis."
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Arrow analogy.",
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "explanation": "A normalized complex vector represents a finite-dimensional pure state up to global phase."
     },
     {
       "answer": "SAMPLE",
       "clue": "One observation drawn from a distribution",
       "topic": "Quantum Basics",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Repeated measurements produce many of these.",
-      "explanation": "Quantum measurement produces samples from a probability distribution."
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "One observation.",
+      "explanation": "A circuit shot yields one result; many samples estimate outcome probabilities."
     },
     {
       "answer": "RANDOM",
-      "clue": "Not deterministically predictable in advance",
+      "clue": "Describes an outcome not predetermined by its probability model",
       "topic": "Quantum Basics",
-      "ref": "",
-      "refUrl": "",
-      "hint": "A fair coin toss is often described this way.",
-      "explanation": "Quantum measurements can produce inherently probabilistic outcomes."
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Coin toss analogy.",
+      "explanation": "Even a fixed pure state can produce several possible measurement outcomes."
     },
     {
       "answer": "CIRCUIT",
       "clue": "Sequence of quantum gates and measurements",
       "topic": "Quantum Basics",
-      "refUrl": "",
-      "hint": "Also a path for electricity.",
-      "ref": "",
-      "explanation": "Sequence of quantum gates and measurements."
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Wires and gates.",
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "explanation": "An abstract quantum circuit differs from the electronic circuitry controlling hardware."
     },
     {
       "answer": "COIL",
       "clue": "Looped wire that can generate a magnetic field",
       "topic": "Quantum Hardware",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Wire wound into loops.",
-      "explanation": "Coils can produce fields for spin and atomic control."
+      "ref": "OpenStax University Physics Volume 2 — background",
+      "refUrl": "https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
+      "hint": "Wound wire.",
+      "explanation": "Current through wound wire produces magnetic fields for some qubit controls."
     },
     {
       "answer": "COOL",
       "clue": "Reduce the temperature of something",
       "topic": "Quantum Hardware",
-      "refUrl": "",
+      "refUrl": "https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
       "hint": "Opposite of heat up.",
-      "ref": "",
-      "explanation": "Reduce the temperature of something."
+      "ref": "OpenStax University Physics Volume 2 — background",
+      "explanation": "Cooling reduces thermal excitations or motion; requirements vary by modality."
     },
     {
       "answer": "PROBE",
       "clue": "Device or signal used to investigate a system",
       "topic": "Quantum Basics",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Something used to test or examine.",
-      "explanation": "A probe can extract information about a quantum system."
+      "ref": "IBM Quantum Learning — Density matrices",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/introduction",
+      "hint": "Examines something.",
+      "explanation": "Interaction with a quantum system can extract information and disturb its state."
     },
     {
       "answer": "MODEL",
       "clue": "Simplified representation of a system",
       "topic": "Quantum Basics",
-      "ref": "",
-      "refUrl": "",
-      "hint": "A miniature or mathematical description.",
-      "explanation": "Noise models help researchers predict quantum device errors."
+      "ref": "Breuckmann & Eberhardt, Quantum LDPC Codes (2021)",
+      "refUrl": "https://arxiv.org/abs/2103.06309",
+      "hint": "Representation, not device.",
+      "explanation": "Noise models specify assumptions for simulation and comparison of QEC protocols."
     },
     {
       "answer": "LAB",
       "clue": "Short name for a place where experiments are performed",
       "topic": "General Science",
-      "ref": "",
-      "refUrl": "",
+      "ref": "OpenStax University Physics Volume 1 — background",
+      "refUrl": "https://openstax.org/books/university-physics-volume-1/pages/preface",
       "hint": "Short for laboratory.",
-      "explanation": "Quantum hardware experiments are conducted in controlled laboratory environments."
+      "explanation": "Quantum experiments need controlled optical, electronic, thermal or vacuum environments."
     },
     {
       "answer": "MATH",
       "clue": "Short name for the study of quantities, structures and patterns",
       "topic": "General Science",
-      "refUrl": "",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
       "hint": "Arithmetic is part of it.",
-      "ref": "",
-      "explanation": "Short name for the study of quantities, structures and patterns."
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "explanation": "Linear algebra and probability describe states, transformations and measurements."
     },
     {
       "answer": "COUNT",
       "clue": "Determine how many items are present",
       "topic": "General Science",
-      "refUrl": "",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
       "hint": "One, two, three.",
-      "ref": "",
-      "explanation": "Determine how many items are present."
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "explanation": "Counting repeated outcomes estimates outcome frequencies."
     },
     {
       "answer": "ANGLE",
       "clue": "Quantity measured in degrees or radians",
       "topic": "Quantum Basics",
-      "ref": "",
-      "refUrl": "",
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
       "hint": "A right one is 90 degrees.",
-      "explanation": "Rotation gates are parameterized by angles."
+      "explanation": "Rotation gates have an angle parameter often controlled by pulse strength and duration."
     },
     {
       "answer": "BINARY",
       "clue": "Number system using just 0 and 1",
       "topic": "Quantum Basics",
-      "ref": "",
-      "refUrl": "",
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
       "hint": "Base two.",
-      "explanation": "Qubit computational-basis measurements yield binary outcomes."
+      "explanation": "Classical control uses binary strings; quantum amplitudes are not binary values."
     },
     {
       "answer": "SILICON",
       "clue": "Element used in many computer chips",
       "topic": "Quantum Hardware",
-      "refUrl": "",
-      "hint": "Chemical symbol Si.",
-      "ref": "",
-      "explanation": "Element used in many computer chips."
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+      "hint": "Symbol Si.",
+      "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
+      "explanation": "Semiconductor devices made from this element can host spin qubits."
     },
     {
       "answer": "CAVITY",
       "clue": "Hollow region that can confine electromagnetic modes",
       "topic": "Quantum Hardware",
-      "refUrl": "",
-      "hint": "A resonant enclosure.",
-      "ref": "",
-      "explanation": "Hollow region that can confine electromagnetic modes."
+      "refUrl": "https://arxiv.org/abs/quant-ph/0008040",
+      "hint": "Resonant enclosure.",
+      "ref": "Gottesman, Kitaev & Preskill (2001), Encoding a qubit in an oscillator",
+      "explanation": "Optical or microwave resonators can mediate light-matter interactions or store quantum information."
     },
     {
       "answer": "LENS",
       "clue": "Optical element that focuses or spreads light",
       "topic": "Quantum Hardware",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Found in glasses and cameras.",
-      "explanation": "Lenses can focus lasers for optical tweezers."
+      "ref": "OpenStax University Physics Volume 3 — optics",
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/1-introduction",
+      "hint": "Found in cameras.",
+      "explanation": "Focusing a laser can create an optical tweezer for an atom."
     },
     {
       "answer": "REPEAT",
       "clue": "Do something again",
       "topic": "General Science",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Run the same experiment once more.",
-      "explanation": "Repeated shots estimate quantum measurement probabilities."
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Do it once more.",
+      "explanation": "Independent repeated circuit shots estimate outcome probabilities."
     },
     {
       "answer": "HEAT",
       "clue": "Energy transferred because of a temperature difference",
       "topic": "General Science",
-      "refUrl": "",
-      "hint": "Flows spontaneously from hotter to colder bodies.",
-      "ref": "",
-      "explanation": "Energy transferred because of a temperature difference."
+      "refUrl": "https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
+      "hint": "Flows spontaneously hot to cold.",
+      "ref": "OpenStax University Physics Volume 2 — background",
+      "explanation": "Heat is energy in transfer, not a stored substance; thermal environments may cause unwanted excitations."
     },
     {
       "answer": "SPEED",
-      "clue": "Distance traveled per unit time",
+      "clue": "Magnitude of velocity, measured in meters per second",
       "topic": "General Science",
-      "refUrl": "",
-      "hint": "Meters per second.",
-      "ref": "",
-      "explanation": "Distance traveled per unit time."
+      "refUrl": "https://openstax.org/books/university-physics-volume-1/pages/preface",
+      "hint": "Distance per time for constant speed.",
+      "ref": "OpenStax University Physics Volume 1 — background",
+      "explanation": "Signal propagation speed limits hardware timing; it differs from decoder throughput."
     }
   ],
   "medium": [
     {
       "answer": "STEANE",
-      "clue": "Seven-qubit [[7,1,3]] CSS error-correcting code",
+      "clue": "Surname associated with the seven-qubit CSS code",
       "topic": "QEC",
-      "ref": "Steane (1996)",
+      "ref": "Steane (1996), Multiple-particle interference and quantum error correction",
       "refUrl": "https://arxiv.org/abs/quant-ph/9601029",
-      "hint": "",
-      "explanation": ""
+      "hint": "Andrew.",
+      "explanation": "The [[7,1,3]] code encodes one logical qubit and corrects arbitrary single-qubit errors in the ideal setting."
     },
     {
       "answer": "KITAEV",
-      "clue": "Physicist who introduced the toric and surface codes in 1997",
+      "clue": "Surname associated with the toric code and fault-tolerant computing using anyons",
       "topic": "QEC",
-      "ref": "Kitaev (1997)",
+      "ref": "Kitaev, Fault-tolerant quantum computation by anyons (1997 preprint; 2003 journal)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9707021",
-      "hint": "",
-      "explanation": ""
+      "hint": "Alexei.",
+      "explanation": "His work links topology and QEC; planar boundary variants were developed subsequently with Bravyi."
     },
     {
       "answer": "TORIC",
-      "clue": "Topological code defined on a 2D donut-shaped lattice",
+      "clue": "___ code: topological stabilizer code with periodic boundaries on a torus",
       "topic": "QEC",
-      "ref": "Kitaev (1997)",
+      "ref": "Kitaev, Fault-tolerant quantum computation by anyons (1997 preprint; 2003 journal)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9707021",
-      "hint": "",
-      "explanation": ""
+      "hint": "Donut topology.",
+      "explanation": "The standard square-lattice code encodes two logical qubits with noncontractible loops acting logically."
     },
     {
       "answer": "SURFACE",
-      "clue": "2D planar topological code tested below threshold on Willow",
+      "clue": "___ code: topological quantum code family with local checks on a two-dimensional lattice",
       "topic": "QEC",
-      "ref": "Fowler et al. (2012)",
+      "ref": "Fowler et al. (2012), Surface codes",
       "refUrl": "https://arxiv.org/abs/1208.0928",
-      "hint": "",
-      "explanation": ""
+      "hint": "Outer boundary.",
+      "explanation": "Planar variants have boundaries; the toric code is a periodic-boundary relative."
     },
     {
       "answer": "WILLOW",
-      "clue": "Google Quantum AI chip demonstrating below-threshold surface code",
+      "clue": "Google superconducting processor used for below-threshold surface-code memories",
       "topic": "QEC Papers",
-      "ref": "Google Quantum AI, Nature (2025)",
-      "refUrl": "https://doi.org/10.1038/s41586-024-08449-y",
-      "hint": "",
-      "explanation": ""
+      "ref": "Google Quantum AI et al., below-threshold surface code (online 2024; issue 2025)",
+      "refUrl": "https://www.nature.com/articles/s41586-024-08449-y",
+      "hint": "Named after a tree.",
+      "explanation": "The experiments showed logical error suppression with increasing distance, not universal fault-tolerant computation."
     },
     {
       "answer": "ANCILLA",
-      "clue": "Helper qubit measured to extract error syndromes",
+      "clue": "Auxiliary quantum system used to assist computation or measurement",
       "topic": "QEC",
-      "ref": "Gottesman (1997)",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "explanation": ""
+      "hint": "Helper qubit.",
+      "explanation": "An auxiliary qubit may assist syndrome extraction, but has other uses too."
     },
     {
       "answer": "SYNDROME",
       "clue": "Pattern of check outcomes providing information about possible errors",
       "topic": "QEC",
-      "ref": "Gottesman (1997)",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "explanation": "Different errors can produce the same syndrome. A decoder uses syndrome data and a noise model to infer a recovery."
+      "hint": "Pattern of violated constraints.",
+      "explanation": "Different Pauli errors can share a syndrome; decoding considers their logical effects and probabilities."
     },
     {
       "answer": "LOGICAL",
-      "clue": "___ qubit: encoded quantum information protected by a code",
+      "clue": "___ qubit: quantum information encoded in a code space",
       "topic": "QEC",
-      "ref": "Shor (1995)",
-      "refUrl": "https://doi.org/10.1103/PhysRevA.52.R2493",
-      "hint": "",
-      "explanation": ""
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
+      "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
+      "hint": "Opposite of physical in QEC.",
+      "explanation": "A protected degree of freedom rather than a physical device; protection depends on operations and noise."
     },
     {
       "answer": "DECODER",
-      "clue": "Classical algorithm that infers corrections from syndromes",
+      "clue": "Algorithm inferring a recovery or logical-frame update from error information",
       "topic": "QEC",
       "ref": "Dennis et al. (2002)",
       "refUrl": "https://arxiv.org/abs/quant-ph/0110143",
-      "hint": "",
-      "explanation": ""
+      "hint": "Converts checks into recovery decisions.",
+      "explanation": "It can use syndromes, erasure flags and noise models; it need not reconstruct the exact physical error."
     },
     {
       "answer": "PARITY",
-      "clue": "Even/odd check measured by stabilizer generators",
+      "clue": "Even or odd property of a bit sum, as in a Z-type check",
       "topic": "QEC",
-      "ref": "Gottesman (1997)",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "explanation": ""
+      "hint": "Even versus odd.",
+      "explanation": "Products of Z report computational-basis parity; X checks use the corresponding X basis."
     },
     {
       "answer": "QLDPC",
-      "clue": "Quantum code family with bounded-weight checks and bounded qubit participation (abbr.)",
+      "clue": "Abbreviation for quantum low-density parity-check codes",
       "topic": "QEC Papers",
-      "ref": "Breuckmann & Eberhardt (2021)",
+      "ref": "Breuckmann & Eberhardt, Quantum LDPC Codes (2021)",
       "refUrl": "https://arxiv.org/abs/2103.06309",
-      "hint": "",
-      "explanation": ""
+      "hint": "Q followed by LDPC.",
+      "explanation": "A family admits generators of bounded weight and participation per qubit as blocklength grows; good rate or distance is not guaranteed."
     },
     {
       "answer": "GROSS",
-      "clue": "Nickname of the 144-physical-qubit bivariate bicycle code",
+      "clue": "Nickname for the [[144,12,12]] bivariate bicycle code",
       "topic": "QEC Papers",
-      "ref": "Bravyi et al., Nature (2024)",
-      "refUrl": "https://doi.org/10.1038/s41586-024-07107-7",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Error correction II",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-ii",
+      "hint": "A dozen dozen.",
+      "explanation": "Encodes 12 logical qubits in 144 data qubits with code distance 12; ancillas and circuit distance are separate."
     },
     {
       "answer": "ORACLE",
@@ -818,17 +818,17 @@
       "topic": "Quantum Algorithms",
       "ref": "Grover (1996)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9605043",
-      "hint": "",
-      "explanation": ""
+      "hint": "Source of answers to queries.",
+      "explanation": "Query complexity counts accesses to a specified function; implementation may have extra costs."
     },
     {
       "answer": "DEUTSCH",
-      "clue": "Pioneer of the universal quantum computer and 1985 algorithm",
+      "clue": "Surname associated with a 1985 universal quantum computer proposal and a one-input-bit function algorithm",
       "topic": "Quantum Algorithms",
       "ref": "Deutsch (1985)",
       "refUrl": "https://doi.org/10.1098/rspa.1985.0070",
-      "hint": "",
-      "explanation": ""
+      "hint": "David.",
+      "explanation": "His original algorithm addresses whether a Boolean function on one bit is constant or balanced."
     },
     {
       "answer": "HADAMARD",
@@ -836,361 +836,361 @@
       "topic": "Quantum Algorithms",
       "ref": "Barenco et al. (1995)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9503016",
-      "hint": "",
-      "explanation": ""
+      "hint": "Written H.",
+      "explanation": "Applying H twice yields identity; it interchanges X and Z measurement bases."
     },
     {
       "answer": "CLIFFORD",
-      "clue": "Group of gates normalizing Pauli operators, efficiently simulable",
+      "clue": "Group of unitaries conjugating Pauli operators to Pauli operators",
       "topic": "QEC",
-      "ref": "Gottesman (1997)",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "explanation": ""
+      "hint": "Includes H, S and CNOT.",
+      "explanation": "With stabilizer preparations, Pauli measurements and efficient classical control, these circuits are efficiently simulable; non-stabilizer inputs change the assumptions."
     },
     {
       "answer": "MAGIC",
-      "clue": "___ state: non-Clifford resource distilled for universal computation",
+      "clue": "___ state: non-stabilizer resource used to supplement Clifford operations",
       "topic": "QEC",
       "ref": "Bravyi & Kitaev (2005)",
       "refUrl": "https://arxiv.org/abs/quant-ph/0403025",
-      "hint": "",
-      "explanation": ""
+      "hint": "Special resource.",
+      "explanation": "Suitable non-stabilizer resources enable universality with stabilizer operations; noisy copies may be distilled."
     },
     {
       "answer": "ANYON",
-      "clue": "Quasiparticle excitation used in topological quantum computation",
+      "clue": "Two-dimensional quasiparticle with exchange statistics beyond ordinary bosons and fermions",
       "topic": "QEC",
-      "ref": "Kitaev (2003)",
+      "ref": "Kitaev, Fault-tolerant quantum computation by anyons (1997 preprint; 2003 journal)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9707021",
-      "hint": "",
-      "explanation": ""
+      "hint": "Neither ordinary boson nor fermion in 2D.",
+      "explanation": "Abelian exchanges can give phases; non-Abelian exchanges act on degenerate spaces. Not every model is computationally universal."
     },
     {
       "answer": "BRAIDING",
-      "clue": "Exchanging worldlines of anyons or defects to perform logical gates",
+      "clue": "Exchanging worldlines of anyons or moving defects along paths",
       "topic": "QEC",
       "refUrl": "https://arxiv.org/abs/quant-ph/9707021",
-      "hint": "",
-      "ref": "",
-      "explanation": "Exchanging worldlines of anyons or defects to perform logical gates."
+      "hint": "Weaving strands.",
+      "ref": "Kitaev, Fault-tolerant quantum computation by anyons (1997 preprint; 2003 journal)",
+      "explanation": "Logical action depends on topology and paths; not every set of braids is universal."
     },
     {
       "answer": "LATTICE",
-      "clue": "___ surgery: merging and splitting code patches for logical gates",
+      "clue": "___ surgery: joint logical measurements using merging and splitting code patches",
       "topic": "QEC",
-      "ref": "Horsman et al. (2012)",
-      "refUrl": "https://arxiv.org/abs/1111.4022",
-      "hint": "",
-      "explanation": ""
+      "ref": "Horsman et al. (2012), lattice surgery",
+      "refUrl": "https://doi.org/10.1088/1367-2630/14/12/123011",
+      "hint": "Grid of sites.",
+      "explanation": "New checks obtain joint logical parities and can enable entangling gates without a transversal CNOT across patches."
     },
     {
       "answer": "DISTANCE",
-      "clue": "Minimum weight of a nontrivial logical Pauli for a stabilizer code",
+      "clue": "Minimum weight of a nontrivial logical Pauli for an ordinary stabilizer code",
       "topic": "QEC",
-      "ref": "Gottesman (1997)",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "explanation": ""
+      "hint": "The d in [[n,k,d]].",
+      "explanation": "Minimum Pauli weight in the normalizer outside the stabilizer, ignoring phases; circuit distance is a separate fault metric."
     },
     {
       "answer": "WEIGHT",
       "clue": "Number of qubits on which a Pauli operator acts non-trivially",
       "topic": "QEC",
-      "ref": "Gottesman (1997)",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "explanation": ""
+      "hint": "Count non-identity factors.",
+      "explanation": "X tensor I tensor Z has weight two; low-weight checks constrain extraction complexity."
     },
     {
       "answer": "TANNER",
       "clue": "___ graph: bipartite representation of variables and parity checks",
       "topic": "QEC",
-      "ref": "Breuckmann & Eberhardt (2021)",
+      "ref": "Breuckmann & Eberhardt, Quantum LDPC Codes (2021)",
       "refUrl": "https://arxiv.org/abs/2103.06309",
-      "hint": "",
-      "explanation": ""
+      "hint": "Graph used for LDPC decoding.",
+      "explanation": "Edges represent nonzero check-matrix entries and guide message passing."
     },
     {
       "answer": "ASPECT",
-      "clue": "Alain ___: 2022 Nobel laureate for Bell test experiments",
+      "clue": "Surname of Alain, a 2022 physics Nobel co-laureate for Bell-test experiments",
       "topic": "Quantum History",
-      "ref": "Aspect et al. (1982)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "NSF — 2022 Nobel Prize in Physics",
+      "refUrl": "https://www.nsf.gov/news/nsf-congratulates-laureates-2022-nobel-prize-physics",
+      "hint": "First name Alain.",
+      "explanation": "He shared the 2022 Nobel with John Clauser and Anton Zeilinger for entangled-photon experiments and pioneering quantum information science."
     },
     {
       "answer": "PLANAR",
-      "clue": "Having a flat geometry",
+      "clue": "Describes a surface-code layout with boundaries rather than toroidal periodic identification",
       "topic": "QEC",
-      "ref": "Bravyi & Kitaev (1998)",
+      "ref": "Bravyi & Kitaev (1998), Quantum codes on a lattice with boundary",
       "refUrl": "https://arxiv.org/abs/quant-ph/9811052",
-      "hint": "",
-      "explanation": ""
+      "hint": "Flat with boundaries.",
+      "explanation": "Different excitations can terminate on appropriate boundaries to support logical encodings."
     },
     {
       "answer": "COLOR",
-      "clue": "___ code: topological code with transversal Clifford gates",
+      "clue": "___ code: topological stabilizer code constructed on suitable colored lattices",
       "topic": "QEC",
       "ref": "Bombin & Martin-Delgado (2006)",
       "refUrl": "https://arxiv.org/abs/quant-ph/0605138",
-      "hint": "",
-      "explanation": ""
+      "hint": "US spelling of colour.",
+      "explanation": "Standard two-dimensional triangular variants admit transversal Clifford gates; the set depends on code and dimension."
     },
     {
       "answer": "BOSONIC",
-      "clue": "Error-correcting codes using harmonic oscillator modes like cat codes",
+      "clue": "___ code: quantum encoding using modes of a bosonic system",
       "topic": "QEC",
-      "ref": "GKP / Cat Codes",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "Gottesman, Kitaev & Preskill (2001), Encoding a qubit in an oscillator",
+      "refUrl": "https://arxiv.org/abs/quant-ph/0008040",
+      "hint": "Refers to bosons.",
+      "explanation": "GKP, cat and binomial codes use larger oscillator Hilbert spaces to protect information."
     },
     {
       "answer": "ERASURE",
-      "clue": "Error with a known location, such as detected qubit loss",
+      "clue": "Error with a known affected location, such as flagged qubit loss",
       "topic": "QEC Papers",
-      "ref": "Wu et al. (2022)",
+      "ref": "Wu et al. (2022), erasure conversion in Rydberg atom arrays",
       "refUrl": "https://doi.org/10.1038/s41467-022-32094-6",
-      "hint": "",
-      "explanation": ""
+      "hint": "Location known.",
+      "explanation": "The flag gives the affected location, not the lost state. Known locations often simplify recovery."
     },
     {
       "answer": "SURGERY",
       "clue": "Lattice ___: joining and splitting surface code patches",
       "topic": "QEC",
-      "ref": "Horsman et al. (2012)",
-      "refUrl": "https://arxiv.org/abs/1111.4022",
-      "hint": "",
-      "explanation": ""
+      "ref": "Horsman et al. (2012), lattice surgery",
+      "refUrl": "https://doi.org/10.1088/1367-2630/14/12/123011",
+      "hint": "Operation on patches.",
+      "explanation": "Merge and split operations change checks to measure logical parities and support logical operations."
     },
     {
       "answer": "TWISTED",
-      "clue": "___ boundary conditions: identifications involving a shift",
+      "clue": "___ boundary conditions: periodic identifications involving a shift",
       "topic": "QEC Papers",
-      "ref": "Bravyi et al., Nature (2024)",
-      "refUrl": "https://doi.org/10.1038/s41586-024-07107-7",
-      "hint": "",
-      "explanation": ""
+      "ref": "Generalized toric codes on twisted tori (2025)",
+      "refUrl": "https://arxiv.org/abs/2503.03827",
+      "hint": "Not straight wraparound.",
+      "explanation": "Skew identification changes lattice wraparound; ordinary bivariate bicycle codes need not use a twist."
     },
     {
       "answer": "FPGA",
       "clue": "Field-programmable gate array (abbr.)",
       "topic": "QEC Hardware",
-      "ref": "QEC Hardware",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Error correction II",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-ii",
+      "hint": "Programmable logic acronym.",
+      "explanation": "Reconfigurable digital logic can process syndromes in parallel; the reading gives QEC application context rather than FPGA architecture."
     },
     {
       "answer": "LATENCY",
-      "clue": "Delay between receiving decoder input and producing a result",
+      "clue": "Elapsed time from specified input availability to a result",
       "topic": "QEC Papers",
-      "ref": "Google Quantum AI, Nature (2025)",
-      "refUrl": "https://doi.org/10.1038/s41586-024-08449-y",
-      "hint": "",
-      "explanation": ""
+      "ref": "Google Quantum AI et al., below-threshold surface code (online 2024; issue 2025)",
+      "refUrl": "https://www.nature.com/articles/s41586-024-08449-y",
+      "hint": "Delay, not rate.",
+      "explanation": "Specify whether acquisition, transfer, processing and feedback are included; throughput differs."
     },
     {
       "answer": "RAMSEY",
-      "clue": "___ interferometry: two separated coherent pulses",
+      "clue": "Surname in interferometry with coherent pulses separated by free evolution",
       "topic": "Quantum Hardware",
-      "refUrl": "",
-      "hint": "Named after Norman.",
-      "ref": "",
-      "explanation": "___ interferometry: two separated coherent pulses."
+      "refUrl": "https://www.cambridge.org/highereducation/books/quantum-computation-and-quantuminformation/01E10196D0A682A6AEFFEA52D53BE9AE",
+      "hint": "Norman.",
+      "ref": "Nielsen & Chuang, Quantum Computation and Quantum Information — background",
+      "explanation": "Relative phase accumulates between pulses and is converted into populations by the second pulse."
     },
     {
       "answer": "RABI",
-      "clue": "___ oscillations: driven transitions between two levels",
+      "clue": "Surname associated with driven coherent oscillations between quantum levels",
       "topic": "Quantum Hardware",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Named after Isidor Isaac.",
-      "explanation": "Rabi oscillations can calibrate qubit control pulses."
+      "ref": "Nielsen & Chuang, Quantum Computation and Quantum Information — background",
+      "refUrl": "https://www.cambridge.org/highereducation/books/quantum-computation-and-quantuminformation/01E10196D0A682A6AEFFEA52D53BE9AE",
+      "hint": "Isidor Isaac.",
+      "explanation": "On resonance an ideal two-level system oscillates at a frequency depending on drive strength."
     },
     {
       "answer": "RESONANCE",
       "clue": "Enhanced response when a drive matches a characteristic frequency",
       "topic": "Quantum Hardware",
-      "ref": "",
-      "refUrl": "",
-      "hint": "A tuning fork illustrates it.",
-      "explanation": "Resonant drives control transitions in many qubit technologies."
+      "ref": "Nielsen & Chuang, Quantum Computation and Quantum Information — background",
+      "refUrl": "https://www.cambridge.org/highereducation/books/quantum-computation-and-quantuminformation/01E10196D0A682A6AEFFEA52D53BE9AE",
+      "hint": "Tuning fork analogy.",
+      "explanation": "Near a transition frequency a drive can induce rotations; detuning changes the dynamics."
     },
     {
       "answer": "TOMOGRAPHY",
-      "clue": "Reconstructing a quantum state from measurements",
+      "clue": "Reconstruction of a quantum state from informationally complete measurements",
       "topic": "Quantum Basics",
-      "refUrl": "",
-      "hint": "Also used in medical imaging.",
-      "ref": "",
-      "explanation": "Reconstructing a quantum state from measurements."
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/introduction",
+      "hint": "Medical imaging term.",
+      "ref": "IBM Quantum Learning — Density matrices",
+      "explanation": "Many similarly prepared copies and settings are typically needed; one measurement cannot identify an arbitrary state."
     },
     {
       "answer": "DENSITY",
-      "clue": "___ matrix: representation of pure or mixed quantum states",
+      "clue": "___ matrix: positive semidefinite trace-one representation of a quantum state",
       "topic": "Quantum Basics",
-      "ref": "",
-      "refUrl": "",
+      "ref": "IBM Quantum Learning — Density matrices",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/introduction",
       "hint": "Also mass per volume.",
-      "explanation": "A density matrix is positive semidefinite with trace one."
+      "explanation": "This matrix represents pure and mixed states, including subsystems obtained by partial trace."
     },
     {
       "answer": "BASIS",
       "clue": "Set of independent vectors spanning a vector space",
       "topic": "Quantum Basics",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Coordinate axes are an example.",
-      "explanation": "Measurement outcomes depend on the chosen basis."
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Coordinate axes.",
+      "explanation": "An orthonormal basis specifies coordinates and a projective measurement with state-dependent probabilities."
     },
     {
       "answer": "ECHO",
       "clue": "Spin ___: pulse sequence used to refocus phase dispersion",
       "topic": "Quantum Hardware",
-      "ref": "",
-      "refUrl": "",
-      "hint": "A reflected sound.",
-      "explanation": "Echo sequences can refocus some slowly varying noise."
+      "ref": "Nielsen & Chuang, Quantum Computation and Quantum Information — background",
+      "refUrl": "https://www.cambridge.org/highereducation/books/quantum-computation-and-quantuminformation/01E10196D0A682A6AEFFEA52D53BE9AE",
+      "hint": "Reflected sound.",
+      "explanation": "Refocusing pulses can cancel suitable slowly varying detuning but not all irreversible relaxation or noise."
     },
     {
       "answer": "RESET",
-      "clue": "Prepare a qubit in a known initial state again",
+      "clue": "Operation preparing a qubit in a specified state regardless of input",
       "topic": "Quantum Hardware",
-      "ref": "",
-      "refUrl": "",
+      "ref": "IBM Quantum Learning — Density matrices",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/introduction",
       "hint": "Start over.",
-      "explanation": "Reset enables repeated circuit execution and ancilla reuse."
+      "explanation": "Generally nonunitary, it enables ancilla reuse and repeated circuits."
     },
     {
       "answer": "TWIRL",
-      "clue": "Average a channel over a group of conjugations",
+      "clue": "Average of a quantum channel over suitable unitary conjugations",
       "topic": "Quantum Basics",
-      "ref": "",
-      "refUrl": "",
-      "hint": "To spin around.",
-      "explanation": "Pauli twirling maps a channel to a Pauli channel under the corresponding average."
+      "ref": "Nielsen & Chuang, Quantum Computation and Quantum Information — background",
+      "refUrl": "https://www.cambridge.org/highereducation/books/quantum-computation-and-quantuminformation/01E10196D0A682A6AEFFEA52D53BE9AE",
+      "hint": "Spin around.",
+      "explanation": "Pauli twirling produces a Pauli channel; it does not imply the original noise was stochastic Pauli noise."
     },
     {
       "answer": "HERALD",
-      "clue": "Signal announcing a successful event or detected loss",
+      "clue": "Classical signal flagging an event, such as success or detected loss",
       "topic": "QEC",
-      "refUrl": "",
-      "hint": "A messenger.",
-      "ref": "",
-      "explanation": "Signal announcing a successful event or detected loss."
+      "refUrl": "https://doi.org/10.1038/s41467-022-32094-6",
+      "hint": "Messenger.",
+      "ref": "Wu et al. (2022), erasure conversion in Rydberg atom arrays",
+      "explanation": "Heralded loss supplies an erasure location; heralding does not guarantee a perfect state."
     },
     {
       "answer": "GRAPH",
       "clue": "Vertices connected by edges",
       "topic": "QEC",
-      "refUrl": "",
+      "refUrl": "https://arxiv.org/abs/2103.06309",
       "hint": "Nodes and links.",
-      "ref": "",
-      "explanation": "Vertices connected by edges."
+      "ref": "Breuckmann & Eberhardt, Quantum LDPC Codes (2021)",
+      "explanation": "Tanner and detector graphs model constraints or error events for decoding."
     },
     {
       "answer": "MATCHING",
-      "clue": "Pairing vertices, as in minimum-weight ___ decoding",
+      "clue": "Minimum-weight ___: optimization pairing defects for some QEC decoders",
       "topic": "QEC",
-      "refUrl": "",
+      "refUrl": "https://arxiv.org/abs/1208.0928",
       "hint": "Find pairs.",
-      "ref": "",
-      "explanation": "Pairing vertices, as in minimum-weight ___ decoding."
+      "ref": "Fowler et al. (2012), Surface codes",
+      "explanation": "For graphlike error models, weighted paths represent possible error chains; boundaries require appropriate treatment."
     },
     {
       "answer": "SPARSE",
       "clue": "Having relatively few nonzero entries",
       "topic": "QEC",
-      "ref": "",
-      "refUrl": "",
+      "ref": "Breuckmann & Eberhardt, Quantum LDPC Codes (2021)",
+      "refUrl": "https://arxiv.org/abs/2103.06309",
       "hint": "Opposite of dense.",
-      "explanation": "Sparse parity-check matrices enable local message passing."
+      "explanation": "Sparse checks support local operations and message passing but do not guarantee good decoding."
     },
     {
       "answer": "ITERATE",
       "clue": "Repeat a computational step",
       "topic": "QEC",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Perform another round.",
-      "explanation": "Iterative decoders update messages over a graph."
+      "ref": "Kschischang, Frey & Loeliger (2001), Factor graphs and the sum-product algorithm",
+      "refUrl": "https://doi.org/10.1109/18.910572",
+      "hint": "Another round.",
+      "explanation": "Decoders update messages repeatedly until stopping; convergence is not guaranteed on all graphs."
     },
     {
       "answer": "BUFFER",
       "clue": "Temporary storage for incoming data",
       "topic": "Quantum Hardware",
-      "refUrl": "",
-      "hint": "A queue can serve as one.",
-      "ref": "",
-      "explanation": "Temporary storage for incoming data."
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-ii",
+      "hint": "Temporary queue.",
+      "ref": "IBM Quantum Learning — Error correction II",
+      "explanation": "A decoder queue absorbs bursts but sustained arrivals faster than processing cause backlog."
     },
     {
       "answer": "THROUGHPUT",
       "clue": "Amount of work completed per unit time",
       "topic": "Quantum Hardware",
-      "refUrl": "",
-      "hint": "Different from response latency.",
-      "ref": "",
-      "explanation": "Amount of work completed per unit time."
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-ii",
+      "hint": "Rate of completed work.",
+      "ref": "IBM Quantum Learning — Error correction II",
+      "explanation": "High throughput can coexist with high per-instance latency if many inputs are processed concurrently."
     }
   ],
   "hard": [
     {
       "answer": "STABILIZER",
-      "clue": "___ group: commuting Pauli operators that fix a code space",
+      "clue": "___ group: commuting Pauli operators whose common +1 eigenspace defines a code",
       "topic": "QEC",
-      "ref": "Gottesman (1997)",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "explanation": ""
+      "hint": "Operators fixing code states.",
+      "explanation": "The commuting Pauli group excludes minus identity for a nonempty code space; generator measurements yield syndrome information."
     },
     {
       "answer": "GOTTESMAN",
       "clue": "Physicist who formalized stabilizer codes and Knill-___ theorem",
       "topic": "QEC",
-      "ref": "Gottesman (1997)",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "explanation": ""
+      "hint": "Daniel.",
+      "explanation": "His formalism describes Pauli constraints; efficient simulation requires stabilizer operations and appropriate classical control."
     },
     {
       "answer": "THRESHOLD",
-      "clue": "Critical physical error rate below which scaling suppresses logical errors",
+      "clue": "Critical noise parameter for a specified scheme below which scaling can suppress logical errors",
       "topic": "QEC",
       "ref": "Aharonov & Ben-Or (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9611025",
-      "hint": "",
-      "explanation": ""
+      "hint": "Boundary between scaling regimes.",
+      "explanation": "Depends on code, noise, circuits and decoder; finite-size crossings need not be asymptotic thresholds."
     },
     {
       "answer": "TRANSVERSAL",
-      "clue": "Gate implementation acting separately on corresponding physical qubits of code blocks",
+      "clue": "___ gate: implementation whose disjoint elementary components each touch at most one qubit per code block",
       "topic": "QEC",
       "ref": "Shor (1996)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9605011",
-      "hint": "",
-      "explanation": ""
+      "hint": "Across code blocks.",
+      "explanation": "Disjoint elementary components each touch at most one qubit per code block, limiting fault spread. Gate sets are code-dependent."
     },
     {
       "answer": "BICYCLE",
-      "clue": "Bivariate ___ codes: IBM's high-rate qLDPC family on twisted tori",
+      "clue": "Bivariate ___ codes: qLDPC family constructed from two-variable polynomials",
       "topic": "QEC Papers",
-      "ref": "Bravyi et al., Nature (2024)",
-      "refUrl": "https://doi.org/10.1038/s41586-024-07107-7",
-      "hint": "",
-      "explanation": ""
+      "ref": "Bravyi et al. (2024), fault-tolerant quantum memory",
+      "refUrl": "https://www.nature.com/articles/s41586-024-07107-7",
+      "hint": "Two-wheeled vehicle.",
+      "explanation": "The 2024 construction uses cyclic shifts along two axes and commuting X and Z checks; twists are related generalizations."
     },
     {
       "answer": "DECOHERENCE",
       "clue": "Loss of quantum phase coherence through interaction with an environment",
       "topic": "Quantum Basics",
-      "refUrl": "",
-      "hint": "",
-      "ref": "",
-      "explanation": "Loss of quantum phase coherence through interaction with an environment."
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/introduction",
+      "hint": "Loss of phase relationships.",
+      "ref": "IBM Quantum Learning — Density matrices",
+      "explanation": "Interaction with uncontrolled degrees of freedom can reduce off-diagonal density-matrix elements; relaxation and dephasing are distinct."
     },
     {
       "answer": "TELEPORT",
@@ -1198,44 +1198,44 @@
       "topic": "Quantum Algorithms",
       "ref": "Bennett et al. (1993)",
       "refUrl": "https://doi.org/10.1103/PhysRevLett.70.1895",
-      "hint": "",
-      "explanation": ""
+      "hint": "Transport a state, not matter.",
+      "explanation": "Standard qubit teleportation consumes entanglement and two classical bits; it neither copies the state nor signals faster than light."
     },
     {
       "answer": "ENTANGLED",
-      "clue": "Non-separable multi-qubit state defying classical factorability",
+      "clue": "Describes a composite state that is not separable across a specified partition",
       "topic": "Quantum History",
-      "ref": "Bennett et al. (1993)",
-      "refUrl": "https://doi.org/10.1103/PhysRevLett.70.1895",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "More than classical correlation.",
+      "explanation": "Pure states are entangled if they cannot factor; mixed-state separability also permits mixtures of product states."
     },
     {
       "answer": "ZEILINGER",
-      "clue": "2022 Nobel laureate for quantum teleportation and multiphoton entanglement",
+      "clue": "Surname of Anton, a 2022 physics Nobel co-laureate",
       "topic": "Quantum History",
-      "ref": "Zeilinger (1997)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "NSF — 2022 Nobel Prize in Physics",
+      "refUrl": "https://www.nsf.gov/news/nsf-congratulates-laureates-2022-nobel-prize-physics",
+      "hint": "First name Anton.",
+      "explanation": "The shared Nobel recognized entangled-photon experiments, Bell inequality violations and pioneering quantum information science; teleportation was among his contributions."
     },
     {
       "answer": "HEISENBERG",
       "clue": "Physicist behind matrix mechanics and the uncertainty principle",
       "topic": "Quantum History",
-      "ref": "Heisenberg (1927)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+      "hint": "Werner.",
+      "explanation": "Uncertainty relations for noncommuting observables are not merely limitations of instruments."
     },
     {
       "answer": "SCHRODINGER",
-      "clue": "Wave equation pioneer who coined the term entanglement (Verschrankung)",
+      "clue": "Surname, without the umlaut, of the wave-equation pioneer associated with a cat thought experiment",
       "topic": "Quantum History",
-      "ref": "Schrodinger (1926)",
-      "refUrl": "",
-      "hint": "",
-      "explanation": ""
+      "ref": "OpenStax University Physics Volume 3 — Wave Functions",
+      "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions",
+      "hint": "Erwin.",
+      "explanation": "His equation governs isolated nonrelativistic evolution; he introduced the term Verschränkung in 1935."
     },
     {
       "answer": "BERNSTEIN",
@@ -1243,26 +1243,26 @@
       "topic": "Quantum Algorithms",
       "ref": "Bernstein & Vazirani (1993)",
       "refUrl": "https://doi.org/10.1145/167088.167097",
-      "hint": "",
-      "explanation": ""
+      "hint": "Ethan.",
+      "explanation": "Under the standard oracle promise the quantum algorithm recovers an n-bit string in one query versus n deterministic classical queries."
     },
     {
       "answer": "HYPERGRAPH",
-      "clue": "___ product codes: Tillich-Zemor construction of qLDPC codes",
+      "clue": "___ product: Tillich-Zemor construction of CSS codes from classical parity-check matrices",
       "topic": "QEC Papers",
       "ref": "Tillich & Zemor (2014)",
       "refUrl": "https://arxiv.org/abs/0903.0566",
-      "hint": "",
-      "explanation": ""
+      "hint": "Graph with multi-vertex edges.",
+      "explanation": "Under suitable input assumptions the product yields positive-rate qLDPC families with square-root blocklength distance."
     },
     {
       "answer": "CONCATENATED",
-      "clue": "Nested encoding of codes inside codes to reach arbitrary accuracy",
+      "clue": "Nested encoding where outer-code qubits are encoded using inner codes",
       "topic": "QEC",
       "ref": "Aharonov & Ben-Or (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9611025",
-      "hint": "",
-      "explanation": ""
+      "hint": "Codes within codes.",
+      "explanation": "Recursive concatenation can suppress logical errors below a suitable threshold, with scheme-dependent overhead."
     },
     {
       "answer": "DISTILLATION",
@@ -1270,233 +1270,233 @@
       "topic": "QEC",
       "ref": "Bravyi & Kitaev (2005)",
       "refUrl": "https://arxiv.org/abs/quant-ph/0403025",
-      "hint": "",
-      "explanation": ""
+      "hint": "Purification process.",
+      "explanation": "Suitable protocols consume several noisy resources to produce fewer, better states under noise assumptions."
     },
     {
       "answer": "TOPOLOGICAL",
-      "clue": "Codes encoding qubits into global properties of a lattice",
+      "clue": "___ code: quantum code whose logical operators reflect spatial or homological structure",
       "topic": "QEC",
-      "ref": "Dennis et al. (2002)",
-      "refUrl": "https://arxiv.org/abs/quant-ph/0110143",
-      "hint": "",
-      "explanation": ""
+      "ref": "Kitaev, Fault-tolerant quantum computation by anyons (1997 preprint; 2003 journal)",
+      "refUrl": "https://arxiv.org/abs/quant-ph/9707021",
+      "hint": "Global properties of space.",
+      "explanation": "In toric codes nontrivial loops act logically; contractible loops can be stabilizers."
     },
     {
       "answer": "SYMPLECTIC",
-      "clue": "Binary ___ form used to check commutativity of Pauli stabilizers",
+      "clue": "Binary ___ inner product encoding Pauli commutation",
       "topic": "QEC",
-      "ref": "Gottesman (1997)",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "explanation": ""
+      "hint": "Bilinear form in stabilizer theory.",
+      "explanation": "For labels (x,z) and (x',z'), x·z' + z·x' mod 2 is zero for commuting and one for anticommuting Paulis."
     },
     {
       "answer": "READOUT",
-      "clue": "Final qubit measurement step, often a major source of error",
+      "clue": "Acquisition of a classical measurement result from a quantum device",
       "topic": "QEC Hardware",
-      "ref": "Bluvstein et al., Nature (2023)",
-      "refUrl": "https://doi.org/10.1038/s41586-023-06927-3",
-      "hint": "",
-      "explanation": ""
+      "ref": "Google Quantum AI et al., below-threshold surface code (online 2024; issue 2025)",
+      "refUrl": "https://www.nature.com/articles/s41586-024-08449-y",
+      "hint": "Measurement electronics report it.",
+      "explanation": "Occurs during syndrome extraction or at circuit end; assignment errors may arise."
     },
     {
       "answer": "AMPLITUDE",
-      "clue": "Complex coefficient whose squared magnitude gives a measurement probability in a basis",
+      "clue": "Complex coefficient of a pure state in an orthonormal basis",
       "topic": "Quantum Algorithms",
-      "ref": "Grover (1996)",
-      "refUrl": "https://arxiv.org/abs/quant-ph/9605043",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Square its magnitude.",
+      "explanation": "Squared magnitude gives the probability of the associated projective outcome; relative phases enable interference."
     },
     {
       "answer": "FIDELITY",
-      "clue": "Measure of similarity between quantum states",
+      "clue": "Quantum-state similarity measure equal to one for identical normalized states",
       "topic": "QEC Papers",
-      "ref": "Google Quantum AI, Nature (2025)",
-      "refUrl": "https://doi.org/10.1038/s41586-024-08449-y",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Density matrices",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/introduction",
+      "hint": "Perfect agreement gives one.",
+      "explanation": "Squared and unsquared conventions exist; for pure states squared fidelity is squared inner-product magnitude."
     },
     {
       "answer": "HAMMING",
       "clue": "Classical [7,4,3] code underlying Steane's 7-qubit CSS code",
       "topic": "QEC",
-      "ref": "Steane (1996)",
+      "ref": "Steane (1996), Multiple-particle interference and quantum error correction",
       "refUrl": "https://arxiv.org/abs/quant-ph/9601029",
-      "hint": "",
-      "explanation": ""
+      "hint": "Richard.",
+      "explanation": "The classical code and dual satisfy the orthogonality condition for the Steane [[7,1,3]] CSS code."
     },
     {
       "answer": "FACTORING",
       "clue": "Decomposing an integer into factors, the task addressed by Shor's algorithm",
       "topic": "Quantum Algorithms",
       "refUrl": "https://arxiv.org/abs/quant-ph/9508027",
-      "hint": "",
-      "ref": "",
-      "explanation": "Decomposing an integer into factors, the task addressed by Shor's algorithm."
+      "hint": "Express as a product.",
+      "ref": "Shor, Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms (1995 preprint)",
+      "explanation": "Shor uses quantum period finding and classical reductions; this does not speed up every task."
     },
     {
       "answer": "UNITARY",
-      "clue": "Norm-preserving reversible matrix evolution of a closed system",
+      "clue": "___ matrix: square complex matrix whose adjoint equals its inverse",
       "topic": "Quantum Basics",
-      "ref": "Deutsch (1985)",
-      "refUrl": "https://doi.org/10.1098/rspa.1985.0070",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "U†U = I.",
+      "explanation": "Ideal closed-system evolution preserves inner products and norms; the inverse is the conjugate transpose."
     },
     {
       "answer": "COMMUTATOR",
       "clue": "Operator AB minus BA, zero for commuting operators",
       "topic": "QEC",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "ref": "",
-      "explanation": "Operator AB minus BA, zero for commuting operators."
+      "hint": "Square bracket [A,B].",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
+      "explanation": "It vanishes precisely when operators commute; nonzero values reveal order-dependent products."
     },
     {
       "answer": "PROJECTOR",
-      "clue": "Idempotent operator projecting onto a stabilizer code subspace",
+      "clue": "Hermitian idempotent operator selecting a subspace",
       "topic": "QEC",
-      "ref": "Gottesman (1997)",
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
       "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
-      "hint": "",
-      "explanation": ""
+      "hint": "Applying twice equals once.",
+      "explanation": "An orthogonal projector satisfies P²=P and P†=P; a code projector selects the common +1 eigenspace."
     },
     {
       "answer": "INTERFERENCE",
       "clue": "Reinforcement or cancellation when quantum amplitudes combine",
       "topic": "Quantum Basics",
-      "ref": "Steane (1996)",
-      "refUrl": "https://arxiv.org/abs/quant-ph/9601029",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Constructive or destructive.",
+      "explanation": "Relative phases determine how amplitudes add before squared magnitudes become probabilities."
     },
     {
       "answer": "EIGENVALUE",
       "clue": "Scalar λ in the equation Av = λv for nonzero v",
       "topic": "Quantum Algorithms",
-      "ref": "Peruzzo et al. (2014)",
-      "refUrl": "https://doi.org/10.1038/ncomms5213",
-      "hint": "",
-      "explanation": ""
+      "ref": "IBM Quantum Learning — Basics of quantum information",
+      "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
+      "hint": "Scaling factor for special vector.",
+      "explanation": "Hermitian observables have real eigenvalues, possible outcomes of ideal projective measurements."
     },
     {
       "answer": "QUDIT",
-      "clue": "Generalization of a qubit to d levels",
+      "clue": "Quantum information unit with a d-dimensional state space",
       "topic": "QEC",
-      "ref": "Aharonov & Ben-Or (1997)",
-      "refUrl": "https://arxiv.org/abs/quant-ph/9611025",
-      "hint": "",
-      "explanation": ""
+      "ref": "Nielsen & Chuang, Quantum Computation and Quantum Information — background",
+      "refUrl": "https://www.cambridge.org/highereducation/books/quantum-computation-and-quantuminformation/01E10196D0A682A6AEFFEA52D53BE9AE",
+      "hint": "Generalizes qubit.",
+      "explanation": "A qubit has d=2; higher dimensions require generalized operations and error models."
     },
     {
       "answer": "DEGENERACY",
-      "clue": "Multiple distinct physical errors having the same action on the code space",
+      "clue": "In QEC, distinct physical errors acting identically on the code space up to phase",
       "topic": "QEC",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Equivalent errors differ by a stabilizer.",
-      "explanation": "Degeneracy matters when comparing probabilities of logical error classes."
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
+      "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
+      "hint": "Different errors, same encoded action.",
+      "explanation": "Pauli errors differing by a stabilizer up to phase are equivalent; equal syndromes alone do not establish equivalence."
     },
     {
       "answer": "COSET",
       "clue": "Set obtained by multiplying a subgroup by a fixed group element",
       "topic": "QEC",
-      "ref": "",
-      "refUrl": "",
-      "hint": "A translated subgroup.",
-      "explanation": "Error equivalence classes can be described using stabilizer cosets."
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
+      "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
+      "hint": "Translated subgroup.",
+      "explanation": "Stabilizer cosets classify Pauli errors with equivalent action, treating phases appropriately."
     },
     {
       "answer": "NORMALIZER",
-      "clue": "Group elements that map a subgroup to itself under conjugation",
+      "clue": "Set of group elements preserving a subgroup under conjugation",
       "topic": "QEC",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Contains logical Pauli representatives in stabilizer theory.",
-      "explanation": "Logical Pauli operators lie in the Pauli normalizer of the stabilizer, modulo stabilizers."
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
+      "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
+      "hint": "Contains logical Pauli representatives.",
+      "explanation": "For ordinary stabilizer codes the Pauli normalizer modulo stabilizers and phases describes logical Pauli classes."
     },
     {
       "answer": "HOMOLOGY",
-      "clue": "Algebraic framework distinguishing cycles modulo boundaries",
+      "clue": "Algebraic framework classifying cycles modulo boundaries",
       "topic": "QEC",
-      "refUrl": "",
-      "hint": "Used in topological codes.",
-      "ref": "",
-      "explanation": "Algebraic framework distinguishing cycles modulo boundaries."
+      "refUrl": "https://arxiv.org/abs/quant-ph/9707021",
+      "hint": "Cycles modulo boundaries.",
+      "ref": "Kitaev, Fault-tolerant quantum computation by anyons (1997 preprint; 2003 journal)",
+      "explanation": "A cycle in a nonzero homology class may correspond to a logical operator rather than a stabilizer."
     },
     {
       "answer": "PUNCTURE",
-      "clue": "Remove selected coordinates from a code",
+      "clue": "Remove selected coordinates from a classical code, a notion carefully adapted to quantum codes",
       "topic": "QEC",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Also means make a hole.",
-      "explanation": "Puncturing is a standard classical coding operation; quantum variants need care."
+      "ref": "Breuckmann & Eberhardt, Quantum LDPC Codes (2021)",
+      "refUrl": "https://arxiv.org/abs/2103.06309",
+      "hint": "Make a hole.",
+      "explanation": "Classical puncturing projects onto remaining coordinates; quantum adaptations need to preserve intended commutation and logical structure."
     },
     {
       "answer": "GAUGE",
-      "clue": "Subsystem code operators acting on nonlogical degrees of freedom",
+      "clue": "___ subsystem: encoded degrees of freedom not required to carry protected logical information",
       "topic": "QEC",
-      "ref": "",
-      "refUrl": "",
-      "hint": "___ qubit is not the protected logical qubit.",
-      "explanation": "Gauge degrees of freedom can simplify check measurements in subsystem codes."
+      "ref": "Poulin (2005), Operator Quantum Error Correction",
+      "refUrl": "https://arxiv.org/abs/quant-ph/0508131",
+      "hint": "Nonlogical encoded freedom.",
+      "explanation": "Gauge operators act on auxiliary encoded degrees of freedom without changing protected logical information."
     },
     {
       "answer": "HOOK",
-      "clue": "___ error: correlated error propagated through syndrome extraction",
+      "clue": "___ error: correlated data-qubit error due to fault propagation in syndrome extraction",
       "topic": "QEC",
-      "ref": "",
-      "refUrl": "",
-      "hint": "Shaped like a curved tool.",
-      "explanation": "A fault in an ancilla circuit can spread to multiple data qubits."
+      "ref": "Fowler et al. (2012), Surface codes",
+      "refUrl": "https://arxiv.org/abs/1208.0928",
+      "hint": "Curved tool.",
+      "explanation": "Ancilla faults can spread through entangling gates; circuit ordering can limit reductions in effective fault distance."
     },
     {
       "answer": "MINIMUM",
-      "clue": "___ distance: smallest weight of a nontrivial logical Pauli in a stabilizer code",
+      "clue": "___ distance: least Pauli weight of a nontrivial logical operator in an ordinary stabilizer code",
       "topic": "QEC",
-      "refUrl": "",
+      "refUrl": "https://arxiv.org/abs/quant-ph/9705052",
       "hint": "Opposite of maximum.",
-      "ref": "",
-      "explanation": "___ distance: smallest weight of a nontrivial logical Pauli in a stabilizer code."
+      "ref": "Gottesman, Stabilizer Codes and Quantum Error Correction (1997)",
+      "explanation": "Code distance determines ideal correction of up to floor((d-1)/2) unknown Pauli errors; circuit faults require additional analysis."
     },
     {
       "answer": "BELIEF",
-      "clue": "___ propagation: message-passing inference on factor graphs",
+      "clue": "___ propagation: iterative local message passing on a factor graph",
       "topic": "QEC",
-      "ref": "",
-      "refUrl": "",
-      "hint": "A synonym for conviction.",
-      "explanation": "Belief propagation estimates marginal probabilities using local messages."
+      "ref": "Kschischang, Frey & Loeliger (2001), Factor graphs and the sum-product algorithm",
+      "refUrl": "https://doi.org/10.1109/18.910572",
+      "hint": "Synonym for conviction.",
+      "explanation": "Sum-product is exact on trees under the modeled distribution; on loopy graphs it is generally approximate and may not converge."
     },
     {
       "answer": "DAMPING",
-      "clue": "Reducing the change between successive message updates",
+      "clue": "Mixing old and proposed message values to soften an iterative update",
       "topic": "QEC",
-      "refUrl": "",
-      "hint": "Can reduce oscillations in belief propagation.",
-      "ref": "",
-      "explanation": "Reducing the change between successive message updates."
+      "refUrl": "https://doi.org/10.1109/18.910572",
+      "hint": "Suppress oscillations.",
+      "ref": "Kschischang, Frey & Loeliger (2001), Factor graphs and the sum-product algorithm",
+      "explanation": "Mixing old and new message values may reduce oscillations but does not guarantee convergence or better decoding."
     },
     {
       "answer": "OVERHEAD",
       "clue": "Extra resources needed beyond the ideal logical computation",
       "topic": "QEC",
-      "refUrl": "",
-      "hint": "An additional cost.",
-      "ref": "",
-      "explanation": "Extra resources needed beyond the ideal logical computation."
+      "refUrl": "https://www.nature.com/articles/s41586-024-07107-7",
+      "hint": "Additional cost.",
+      "ref": "Bravyi et al. (2024), fault-tolerant quantum memory",
+      "explanation": "QEC overhead includes data qubits, ancillas, gates, rounds, processing and time; specify the metric."
     },
     {
       "answer": "SCHEDULE",
       "clue": "Order and timing of operations or decoder updates",
       "topic": "QEC",
-      "ref": "",
-      "refUrl": "",
-      "hint": "A timetable.",
-      "explanation": "Measurement and decoder schedules affect performance and fault propagation."
+      "ref": "Bravyi et al. (2024), fault-tolerant quantum memory",
+      "refUrl": "https://www.nature.com/articles/s41586-024-07107-7",
+      "hint": "Timetable.",
+      "explanation": "Extraction gate ordering changes propagated faults; decoder update ordering affects convergence and latency."
     }
   ]
 }
