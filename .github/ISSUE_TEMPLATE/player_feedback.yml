@@ -1,0 +1,44 @@
+name: Player feedback
+description: Tell us how Qrossword feels to play
+title: "[Feedback]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for playing! This issue will be public. Avoid personal information, private research, and puzzle answers. No account data or game history is attached automatically."
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Which mode did you play?
+      options:
+        - Mini
+        - Explorer
+        - Research
+        - Beyond the Abstract
+        - Multiple modes
+    validations:
+      required: true
+  - type: dropdown
+    id: enjoyment
+    attributes:
+      label: How enjoyable was it?
+      options:
+        - "1 — Not enjoyable"
+        - "2"
+        - "3"
+        - "4"
+        - "5 — Very enjoyable"
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: How was the difficulty?
+      options:
+        - Too easy
+        - About right
+        - Too hard
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What worked well, or what would you improve?
+      description: "Optional: include the puzzle date, device type and browser. Avoid spoilers."
+    validations:
+      required: true

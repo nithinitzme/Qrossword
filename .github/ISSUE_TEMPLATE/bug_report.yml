@@ -1,0 +1,15 @@
+name: Bug or accessibility report
+description: Report a reproducible gameplay issue
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: "Include steps to reproduce, expected behavior, and actual behavior. Avoid personal information and spoilers."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device, browser and puzzle date or mode
