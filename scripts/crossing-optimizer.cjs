@@ -6,10 +6,10 @@ function metrics(p){
  const per=entries.map(e=>0);let i=0;for(const [dir,list] of [[0,p.across],[1,p.down]])for(const e of list){let n=0;for(let j=0;j<e.answer.length;j++)if(cover.get((e.row+dir*j)+','+(e.col+(1-dir)*j))===2)n++;per[i++]=n}
  return {cross,filled,density:cross/filled,area:p.rows*p.cols,side:Math.max(p.rows,p.cols),weak:per.filter(x=>x<2).length,balance:Math.min(p.across.length,p.down.length),unchecked:filled-cross};
 }
-function optimizeGrid(base,{width=32,maxSide=15}={}){
+function optimizeGrid(base,{width=48,maxSide=15}={}){
  const terms=[...base.across,...base.down].sort((a,b)=>a.answer.localeCompare(b.answer)).map(({row,col,number,length,...e})=>e);
  if(terms.length>10||terms.length<3)return base;
- const n=terms.length,full=(1<<n)-1,total=terms.reduce((s,e)=>s+e.answer.length,0);
+ const n=terms.length,full=(1<<n)-1;
  const key=(r,c)=>(r+32)*64+c+32, coords=k=>[(k>>6)-32,(k&63)-32];
  const letters=terms.map(e=>{const m={};for(let i=0;i<e.answer.length;i++)(m[e.answer[i]]??=[]).push(i);return m});
  const val=(ch,d)=>({ch,mask:1<<d});
@@ -47,7 +47,7 @@ function optimizeGrid(base,{width=32,maxSide=15}={}){
   const groups=new Map(),kept=[],deferred=[];for(const s of next){const count=groups.get(s.mask)||0;if(count<Math.max(3,Math.ceil(width/4))){kept.push(s);groups.set(s.mask,count+1)}else deferred.push(s);if(kept.length===width)break}
   beam=kept.concat(deferred.slice(0,Math.max(0,width-kept.length)));
  }
- function better(a,b){const x=metrics(a),y=metrics(b);if(x.cross!==y.cross)return x.cross>y.cross;if(x.weak!==y.weak)return x.weak<y.weak;if(x.area!==y.area)return x.area<y.area;return x.balance>y.balance}
+ function better(a,b){const x=metrics(a),y=metrics(b);if(x.cross!==y.cross)return x.cross>y.cross;if(x.area!==y.area)return x.area<y.area;if(x.weak!==y.weak)return x.weak<y.weak;return x.balance>y.balance}
  let best=base;for(const s of beam){if(s.mask!==full)continue;const q=make(s);if(better(q,best))best=q}
  return best===base?base:{...base,...best};
 }
