@@ -1,6 +1,6 @@
 'use strict';
-const base=new URL(self.registration.scope),prefix='qrossword:'+base.pathname+':',cacheName=prefix+'mobile-v1';
-const shell=['./','index.html','puzzles.json','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png'].map(x=>new URL(x,base).href);
+const base=new URL(self.registration.scope),prefix='qrossword:'+base.pathname+':',cacheName=prefix+'mobile-v2-papers';
+const shell=['./','index.html','puzzles.json','paper-puzzles.json','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png'].map(x=>new URL(x,base).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(shell.map(url=>new Request(url,{cache:'reload'}))))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(prefix)&&k!==cacheName).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{
