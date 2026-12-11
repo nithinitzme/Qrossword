@@ -29,3 +29,6 @@ See [the per-term audit](docs/scientific-audit-2026-12-10.md). All 166 terms hav
 See [the nine-check editorial process](docs/editorial-process.md). The pending review intentionally prevents production publication until a human explicitly approves the exact vocabulary and ledger digest. The approval is reusable for daily generation and invalidated by content changes.
 
 The owner subsequently authorized delegated AI editorial review. This release records the actual reviewer type and retains the exact-content approval gate; it is not independently peer-reviewed. See [delegated review](docs/delegated-review-2026-12-10.md).
+
+## Player experience
+My progress records completions, unassisted best times, distinct encountered terms, longest daily streak and achievements using existing browser-local history. After completing an edition, a deterministic featured concept highlights one reviewed answer and its source, without spoilers before completion. Sharing supports the native share sheet where available, clipboard fallback, and a direct challenge link. The generator now tries a recent-word cooldown with a smaller oldest-first candidate pool, relaxing only when no valid grid can be found. Existing generated grids and editorial approval remain unchanged; cooldown applies when new dates are generated. No new analytics or account data is collected.
