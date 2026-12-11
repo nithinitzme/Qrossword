@@ -17,3 +17,6 @@ test('scientific metadata complete and synchronized with archive and fallback',(
  const embedded=JSON.parse(html.match(/<script[^>]*id="embedded-bank"[^>]*>([\s\S]*?)<\/script>/)[1]);
  for(const p of [...bank,...embedded])for(const e of [...p.across,...p.down]){const t=map.get(e.answer);assert.ok(t,e.answer+' missing from reviewed terms');for(const k of ['clue','explanation','hint','ref','refUrl','topic'])assert.equal(e[k],t[k],p.id+' '+e.answer+' '+k);}
 });
+
+
+test('editorial review is complete and approved content is hash-bound',()=>{const editorial=require('../scripts/editorial.cjs');assert.match(editorial.validateReview(),/^[a-f0-9]{64}$/);const a=require('../data/editorial-approval.json');if(a.status==='approved'){assert.equal(editorial.checkApproval(),a.digest);}else{assert.throws(()=>editorial.checkApproval(),/Publication blocked/);}});

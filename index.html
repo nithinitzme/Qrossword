@@ -275,7 +275,7 @@
       {
         "number": 2,
         "answer": "BICYCLE",
-        "clue": "Bivariate ___ codes: qLDPC family constructed from two-variable polynomials",
+        "clue": "Bivariate ___ codes: qLDPC construction from two-variable polynomials",
         "topic": "QEC Papers",
         "ref": "Bravyi et al. (2024), fault-tolerant quantum memory",
         "refUrl": "https://www.nature.com/articles/s41586-024-07107-7",
@@ -283,7 +283,7 @@
         "col": 6,
         "length": 7,
         "hint": "Two-wheeled vehicle.",
-        "explanation": "The 2024 construction uses cyclic shifts along two axes and commuting X and Z checks; twists are related generalizations."
+        "explanation": "The 2024 theoretical construction uses two commuting cyclic shifts and X/Z checks; its reported memory-performance estimates were simulated. Twisted boundary constructions are related generalizations."
       },
       {
         "number": 4,
@@ -490,14 +490,14 @@
       {
         "number": 3,
         "answer": "QLDPC",
-        "clue": "Abbreviation for quantum low-density parity-check codes",
+        "clue": "Acronym for quantum codes with low-density parity checks",
         "topic": "QEC Papers",
         "ref": "Breuckmann & Eberhardt, Quantum LDPC Codes (2021)",
         "refUrl": "https://arxiv.org/abs/2103.06309",
         "row": 2,
         "col": 0,
         "length": 5,
-        "hint": "Q followed by LDPC.",
+        "hint": "Sparse checks and bounded qubit participation.",
         "explanation": "A family admits generators of bounded weight and participation per qubit as blocklength grows; good rate or distance is not guaranteed."
       },
       {
@@ -785,8 +785,8 @@
         "answer": "BERNSTEIN",
         "clue": "Co-author of the ___–Vazirani algorithm finding a hidden bitstring in one query",
         "topic": "Quantum Algorithms",
-        "ref": "Bernstein & Vazirani (1993)",
-        "refUrl": "https://doi.org/10.1145/167088.167097",
+        "ref": "IBM Quantum Learning — Deutsch–Jozsa and Bernstein–Vazirani",
+        "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/deutsch-jozsa-algorithm",
         "row": 4,
         "col": 4,
         "length": 9,
@@ -798,8 +798,8 @@
         "answer": "ZEILINGER",
         "clue": "Surname of Anton, a 2022 physics Nobel co-laureate",
         "topic": "Quantum History",
-        "ref": "NSF — 2022 Nobel Prize in Physics",
-        "refUrl": "https://www.nsf.gov/news/nsf-congratulates-laureates-2022-nobel-prize-physics",
+        "ref": "Nobel Prize in Physics 2022 — official press release",
+        "refUrl": "https://www.nobelprize.org/uploads/2022/10/press-physicsprize2022.pdf",
         "row": 7,
         "col": 0,
         "length": 9,
@@ -850,10 +850,10 @@
       {
         "number": 4,
         "answer": "FIDELITY",
-        "clue": "Quantum-state similarity measure equal to one for identical normalized states",
+        "clue": "Quantum-state similarity measure with value one for identical normalized states",
         "topic": "QEC Papers",
-        "ref": "IBM Quantum Learning — Density matrices",
-        "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/introduction",
+        "ref": "IBM Quantum Learning — Fidelity",
+        "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/purifications-and-fidelity/fidelity",
         "row": 1,
         "col": 10,
         "length": 8,
@@ -1028,15 +1028,15 @@
       {
         "number": 7,
         "answer": "DEUTSCH",
-        "clue": "Surname associated with a 1985 universal quantum computer proposal and a one-input-bit function algorithm",
+        "clue": "Surname of the researcher who proposed a universal quantum computer in 1985",
         "topic": "Quantum Algorithms",
-        "ref": "Deutsch (1985)",
-        "refUrl": "https://doi.org/10.1098/rspa.1985.0070",
+        "ref": "David Deutsch (1985), bibliographic record",
+        "refUrl": "https://inspirehep.net/literature/2933686",
         "row": 8,
         "col": 4,
         "length": 7,
         "hint": "David.",
-        "explanation": "His original algorithm addresses whether a Boolean function on one bit is constant or balanced."
+        "explanation": "His 1985 theoretical proposal formalized a universal quantum computer; the later Deutsch–Jozsa problem generalizes the single-bit constant-versus-balanced task."
       }
     ],
     "down": [
@@ -1071,13 +1071,13 @@
         "answer": "FPGA",
         "clue": "Field-programmable gate array (abbr.)",
         "topic": "QEC Hardware",
-        "ref": "IBM Quantum Learning — Error correction II",
-        "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/tools-for-quantum-advantage/error-correction-ii",
+        "ref": "AMD technical glossary — FPGA",
+        "refUrl": "https://edf.docs.amd.com/en/latest/ref/glossary.html",
         "row": 1,
         "col": 0,
         "length": 4,
-        "hint": "Programmable logic acronym.",
-        "explanation": "Reconfigurable digital logic can process syndromes in parallel; the reading gives QEC application context rather than FPGA architecture."
+        "hint": "Reconfigurable digital logic.",
+        "explanation": "Reconfigurable digital logic can implement parallel syndrome processing; the linked glossary defines the hardware rather than benchmarking QEC performance."
       },
       {
         "number": 4,
@@ -1089,7 +1089,7 @@
         "row": 1,
         "col": 5,
         "length": 8,
-        "hint": "Pattern of violated constraints.",
+        "hint": "Check outcomes, not a uniquely identified physical error.",
         "explanation": "Different Pauli errors can share a syndrome; decoding considers their logical effects and probabilities."
       }
     ]
@@ -1262,7 +1262,7 @@
         "col": 1,
         "length": 6,
         "hint": "Named after a tree.",
-        "explanation": "The experiments showed logical error suppression with increasing distance, not universal fault-tolerant computation."
+        "explanation": "In the reported hardware experiment, logical errors fell as surface-code distance increased under the studied conditions. This does not demonstrate universal fault-tolerant computing."
       },
       {
         "number": 2,
@@ -1282,8 +1282,8 @@
         "answer": "BELL",
         "clue": "Physicist whose inequalities constrain local hidden-variable correlations",
         "topic": "Quantum History",
-        "ref": "NSF — 2022 Nobel Prize in Physics",
-        "refUrl": "https://www.nsf.gov/news/nsf-congratulates-laureates-2022-nobel-prize-physics",
+        "ref": "Nobel Prize in Physics 2022 — official press release",
+        "refUrl": "https://www.nobelprize.org/uploads/2022/10/press-physicsprize2022.pdf",
         "row": 0,
         "col": 7,
         "length": 4,
@@ -1430,8 +1430,8 @@
         "answer": "ASPECT",
         "clue": "Surname of Alain, a 2022 physics Nobel co-laureate for Bell-test experiments",
         "topic": "Quantum History",
-        "ref": "NSF — 2022 Nobel Prize in Physics",
-        "refUrl": "https://www.nsf.gov/news/nsf-congratulates-laureates-2022-nobel-prize-physics",
+        "ref": "Nobel Prize in Physics 2022 — official press release",
+        "refUrl": "https://www.nobelprize.org/uploads/2022/10/press-physicsprize2022.pdf",
         "row": 3,
         "col": 0,
         "length": 6,
@@ -1456,8 +1456,8 @@
         "answer": "SURGERY",
         "clue": "Lattice ___: joining and splitting surface code patches",
         "topic": "QEC",
-        "ref": "Horsman et al. (2012), lattice surgery",
-        "refUrl": "https://doi.org/10.1088/1367-2630/14/12/123011",
+        "ref": "Horsman et al., lattice surgery (2011 preprint; 2012 journal)",
+        "refUrl": "https://arxiv.org/abs/1111.4022",
         "row": 8,
         "col": 1,
         "length": 7,
@@ -1469,15 +1469,15 @@
       {
         "number": 1,
         "answer": "QAOA",
-        "clue": "Quantum approximate optimization algorithm (abbr.)",
+        "clue": "Four-letter acronym for an approximate quantum optimization algorithm using alternating operations",
         "topic": "Quantum Algorithms",
         "ref": "Farhi et al. (2014)",
         "refUrl": "https://arxiv.org/abs/1411.4028",
         "row": 0,
         "col": 0,
         "length": 4,
-        "hint": "Four-letter acronym.",
-        "explanation": "Alternating problem and mixing operations are tuned variationally, with no general advantage guarantee."
+        "hint": "Alternates a cost operator and a mixer.",
+        "explanation": "This theoretical variational approach alternates problem and mixing operations; it gives no general guarantee of practical advantage."
       },
       {
         "number": 2,
@@ -1608,8 +1608,8 @@
         "answer": "LATTICE",
         "clue": "___ surgery: joint logical measurements using merging and splitting code patches",
         "topic": "QEC",
-        "ref": "Horsman et al. (2012), lattice surgery",
-        "refUrl": "https://doi.org/10.1088/1367-2630/14/12/123011",
+        "ref": "Horsman et al., lattice surgery (2011 preprint; 2012 journal)",
+        "refUrl": "https://arxiv.org/abs/1111.4022",
         "row": 2,
         "col": 0,
         "length": 7,
@@ -1627,7 +1627,7 @@
         "col": 2,
         "length": 5,
         "hint": "A dozen dozen.",
-        "explanation": "Encodes 12 logical qubits in 144 data qubits with code distance 12; ancillas and circuit distance are separate."
+        "explanation": "The [[144,12,12]] code is a mathematical construction: 144 data qubits encode 12 logical qubits with distance 12. The 2024 paper's circuit-level performance estimates are simulations, not hardware measurements of that code."
       },
       {
         "number": 7,
@@ -1647,14 +1647,14 @@
       {
         "number": 1,
         "answer": "QFT",
-        "clue": "Quantum Fourier transform (abbr.)",
+        "clue": "Three-letter acronym for a quantum version of the discrete Fourier transform",
         "topic": "Quantum Algorithms",
         "ref": "Shor, Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms (1995 preprint)",
         "refUrl": "https://arxiv.org/abs/quant-ph/9508027",
         "row": 0,
         "col": 2,
         "length": 3,
-        "hint": "F means Fourier.",
+        "hint": "Often used before measuring a phase estimate.",
         "explanation": "A unitary discrete Fourier transform on amplitudes used in phase estimation and Shor's algorithm."
       },
       {
@@ -1686,14 +1686,14 @@
       {
         "number": 5,
         "answer": "CSS",
-        "clue": "Initials of the Calderbank–Shor–Steane code family",
+        "clue": "Three-letter acronym for stabilizer codes with separate X-type and Z-type generators",
         "topic": "QEC",
         "ref": "Steane (1996), Multiple-particle interference and quantum error correction",
         "refUrl": "https://arxiv.org/abs/quant-ph/9601029",
         "row": 2,
         "col": 5,
         "length": 3,
-        "hint": "Three surnames.",
+        "hint": "Two compatible classical codes provide X and Z checks.",
         "explanation": "These codes have separate X-type and Z-type generators from compatible classical codes."
       }
     ]
@@ -1797,7 +1797,7 @@
       {
         "number": 3,
         "answer": "ANYON",
-        "clue": "Two-dimensional quasiparticle with exchange statistics beyond ordinary bosons and fermions",
+        "clue": "Two-dimensional excitation that can have exchange statistics beyond ordinary bosons and fermions",
         "topic": "QEC",
         "ref": "Kitaev, Fault-tolerant quantum computation by anyons (1997 preprint; 2003 journal)",
         "refUrl": "https://arxiv.org/abs/quant-ph/9707021",
@@ -1838,15 +1838,15 @@
       {
         "number": 4,
         "answer": "VQE",
-        "clue": "Variational quantum eigensolver (abbr.)",
+        "clue": "Three-letter acronym for a hybrid variational method of estimating eigenvalues",
         "topic": "Quantum Algorithms",
-        "ref": "Peruzzo et al. (2014)",
-        "refUrl": "https://doi.org/10.1038/ncomms5213",
+        "ref": "Peruzzo et al. (2014), variational eigenvalue solver",
+        "refUrl": "https://www.nature.com/articles/ncomms5213",
         "row": 3,
         "col": 5,
         "length": 3,
-        "hint": "Three-letter acronym.",
-        "explanation": "This hybrid algorithm estimates energy expectation values for trial states and uses classical optimization."
+        "hint": "Optimizes parameters to seek low energy.",
+        "explanation": "The 2014 study demonstrated a hybrid variational algorithm on a small photonic processor. This experiment does not establish a general practical quantum advantage."
       },
       {
         "number": 6,
@@ -1954,8 +1954,8 @@
         "answer": "BORN",
         "clue": "Physicist associated with the quantum probability rule",
         "topic": "Quantum History",
-        "ref": "OpenStax University Physics Volume 3 — Wave Functions",
-        "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions",
+        "ref": "Max Born — Nobel lecture, statistical interpretation",
+        "refUrl": "https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf",
         "row": 3,
         "col": 0,
         "length": 4,
@@ -1982,8 +1982,8 @@
         "answer": "SPIN",
         "clue": "Intrinsic angular momentum of a particle",
         "topic": "Quantum Basics",
-        "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
-        "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+        "ref": "OpenStax — Electron spin",
+        "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/8-3-electron-spin",
         "row": 0,
         "col": 3,
         "length": 4,
@@ -2116,7 +2116,7 @@
         "col": 3,
         "length": 6,
         "hint": "Lov.",
-        "explanation": "For one marked item among N, it takes order square root of N oracle queries; implementation costs are separate."
+        "explanation": "The theoretical query bound is order square root of N for one marked item; total implementation costs are separate."
       },
       {
         "number": 6,
@@ -2149,14 +2149,14 @@
       {
         "number": 3,
         "answer": "CNOT",
-        "clue": "Four-letter abbreviation for a gate that flips a target if its control is one",
+        "clue": "Gate abbreviated by four letters that conditionally flips a target qubit",
         "topic": "Quantum Algorithms",
         "ref": "Barenco et al. (1995)",
         "refUrl": "https://arxiv.org/abs/quant-ph/9503016",
         "row": 0,
         "col": 5,
         "length": 4,
-        "hint": "Controlled NOT.",
+        "hint": "A two-qubit conditional operation.",
         "explanation": "This two-qubit gate can create entanglement from suitable product states."
       },
       {
@@ -2301,13 +2301,13 @@
         "answer": "ARRAY",
         "clue": "Ordered arrangement of sites, such as optical tweezers for neutral atoms",
         "topic": "QEC Hardware",
-        "ref": "Bluvstein et al., reconfigurable atom arrays (online 2023; issue 2024)",
-        "refUrl": "https://doi.org/10.1038/s41586-023-06927-3",
+        "ref": "Bluvstein et al., logical processor using reconfigurable atom arrays (2024)",
+        "refUrl": "https://www.nature.com/articles/s41586-023-06927-3",
         "row": 2,
         "col": 1,
         "length": 5,
         "hint": "Rows of sites.",
-        "explanation": "Reconfigurable arrays can move atoms for operations and QEC; arrays need not be two-dimensional."
+        "explanation": "The cited 2024 Nature issue reports an experimental logical processor using reconfigurable neutral-atom arrays; arrays in general need not be two-dimensional."
       },
       {
         "number": 5,
@@ -2424,8 +2424,8 @@
         "answer": "PHOTON",
         "clue": "Quantum of the electromagnetic field",
         "topic": "Quantum History",
-        "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
-        "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+        "ref": "OpenStax — Wave-particle duality",
+        "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-6-wave-particle-duality",
         "row": 3,
         "col": 1,
         "length": 6,
@@ -2478,8 +2478,8 @@
         "answer": "BOHR",
         "clue": "Danish physicist known for a 1913 quantized atomic model",
         "topic": "Quantum History",
-        "ref": "OpenStax University Physics Volume 3 — photons and matter waves",
-        "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-introduction",
+        "ref": "OpenStax — Chapter 6 summary: Bohr model",
+        "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/6-summary",
         "row": 2,
         "col": 5,
         "length": 4,
@@ -2625,8 +2625,8 @@
         "answer": "ITERATE",
         "clue": "Repeat a computational step",
         "topic": "QEC",
-        "ref": "Kschischang, Frey & Loeliger (2001), Factor graphs and the sum-product algorithm",
-        "refUrl": "https://doi.org/10.1109/18.910572",
+        "ref": "Kschischang et al. (2001), bibliographic record for sum-product algorithm",
+        "refUrl": "https://dblp.org/rec/journals/tit/KschischangFL01.html",
         "row": 6,
         "col": 0,
         "length": 7,
@@ -2950,13 +2950,13 @@
         "answer": "SCHRODINGER",
         "clue": "Surname, without the umlaut, of the wave-equation pioneer associated with a cat thought experiment",
         "topic": "Quantum History",
-        "ref": "OpenStax University Physics Volume 3 — Wave Functions",
-        "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions",
+        "ref": "OpenStax — The Schrödinger equation (scientific background)",
+        "refUrl": "https://openstax.org/books/university-physics-volume-3/pages/7-3-schrodingers-equation",
         "row": 0,
         "col": 9,
         "length": 11,
         "hint": "Erwin.",
-        "explanation": "His equation governs isolated nonrelativistic evolution; he introduced the term Verschränkung in 1935."
+        "explanation": "His equation governs isolated nonrelativistic quantum evolution. The surname is entered without the umlaut."
       },
       {
         "number": 2,
@@ -3125,7 +3125,7 @@
       {
         "number": 1,
         "answer": "BINARY",
-        "clue": "Number system using just 0 and 1",
+        "clue": "Base-two numeral system used for classical measurement records",
         "topic": "Quantum Basics",
         "ref": "IBM Quantum Learning — Basics of quantum information",
         "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
@@ -3140,8 +3140,8 @@
         "answer": "COIL",
         "clue": "Looped wire that can generate a magnetic field",
         "topic": "Quantum Hardware",
-        "ref": "OpenStax University Physics Volume 2 — background",
-        "refUrl": "https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
+        "ref": "OpenStax — Magnetic field of a current loop",
+        "refUrl": "https://openstax.org/books/university-physics-volume-2/pages/12-4-magnetic-field-of-a-current-loop",
         "row": 0,
         "col": 5,
         "length": 4,
@@ -3314,12 +3314,12 @@
         "clue": "Error with a known affected location, such as flagged qubit loss",
         "topic": "QEC Papers",
         "ref": "Wu et al. (2022), erasure conversion in Rydberg atom arrays",
-        "refUrl": "https://doi.org/10.1038/s41467-022-32094-6",
+        "refUrl": "https://www.nature.com/articles/s41467-022-32094-6",
         "row": 0,
         "col": 1,
         "length": 7,
         "hint": "Location known.",
-        "explanation": "The flag gives the affected location, not the lost state. Known locations often simplify recovery."
+        "explanation": "A flag gives the affected location, not the lost state. The cited 2022 Rydberg-atom work proposes erasure conversion and studies its expected performance with models and simulations."
       },
       {
         "number": 2,
@@ -3627,7 +3627,7 @@
         "row": 4,
         "col": 2,
         "length": 5,
-        "hint": "Translated subgroup.",
+        "hint": "All products of a fixed element with a subgroup.",
         "explanation": "Stabilizer cosets classify Pauli errors with equivalent action, treating phases appropriately."
       },
       {
@@ -3635,8 +3635,8 @@
         "answer": "BELIEF",
         "clue": "___ propagation: iterative local message passing on a factor graph",
         "topic": "QEC",
-        "ref": "Kschischang, Frey & Loeliger (2001), Factor graphs and the sum-product algorithm",
-        "refUrl": "https://doi.org/10.1109/18.910572",
+        "ref": "Kschischang et al. (2001), bibliographic record for sum-product algorithm",
+        "refUrl": "https://dblp.org/rec/journals/tit/KschischangFL01.html",
         "row": 4,
         "col": 6,
         "length": 6,
@@ -3721,20 +3721,20 @@
       {
         "number": 1,
         "answer": "NISQ",
-        "clue": "Noisy intermediate-scale quantum (abbr.)",
+        "clue": "Four-letter acronym for the noisy intermediate-scale regime of quantum computing",
         "topic": "Quantum History",
         "ref": "Preskill (2018)",
         "refUrl": "https://arxiv.org/abs/1801.00862",
         "row": 0,
         "col": 0,
         "length": 4,
-        "hint": "N means noisy.",
+        "hint": "A term popularized by John Preskill in 2018.",
         "explanation": "Refers to imperfect intermediate-scale processors without full large-scale fault tolerance."
       },
       {
         "number": 5,
         "answer": "LAB",
-        "clue": "Short name for a place where experiments are performed",
+        "clue": "Three-letter informal name for a room equipped for scientific experiments",
         "topic": "General Science",
         "ref": "OpenStax University Physics Volume 1 — background",
         "refUrl": "https://openstax.org/books/university-physics-volume-1/pages/preface",
@@ -3747,7 +3747,7 @@
       {
         "number": 6,
         "answer": "REPEAT",
-        "clue": "Do something again",
+        "clue": "Run the same circuit again",
         "topic": "General Science",
         "ref": "IBM Quantum Learning — Basics of quantum information",
         "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
@@ -3946,8 +3946,8 @@
         "answer": "ASPECT",
         "clue": "Surname of Alain, a 2022 physics Nobel co-laureate for Bell-test experiments",
         "topic": "Quantum History",
-        "ref": "NSF — 2022 Nobel Prize in Physics",
-        "refUrl": "https://www.nsf.gov/news/nsf-congratulates-laureates-2022-nobel-prize-physics",
+        "ref": "Nobel Prize in Physics 2022 — official press release",
+        "refUrl": "https://www.nobelprize.org/uploads/2022/10/press-physicsprize2022.pdf",
         "row": 5,
         "col": 0,
         "length": 6,
@@ -3993,7 +3993,7 @@
         "col": 1,
         "length": 5,
         "hint": "A dozen dozen.",
-        "explanation": "Encodes 12 logical qubits in 144 data qubits with code distance 12; ancillas and circuit distance are separate."
+        "explanation": "The [[144,12,12]] code is a mathematical construction: 144 data qubits encode 12 logical qubits with distance 12. The 2024 paper's circuit-level performance estimates are simulations, not hardware measurements of that code."
       },
       {
         "number": 4,
@@ -4227,7 +4227,7 @@
       {
         "number": 7,
         "answer": "BICYCLE",
-        "clue": "Bivariate ___ codes: qLDPC family constructed from two-variable polynomials",
+        "clue": "Bivariate ___ codes: qLDPC construction from two-variable polynomials",
         "topic": "QEC Papers",
         "ref": "Bravyi et al. (2024), fault-tolerant quantum memory",
         "refUrl": "https://www.nature.com/articles/s41586-024-07107-7",
@@ -4235,7 +4235,7 @@
         "col": 3,
         "length": 7,
         "hint": "Two-wheeled vehicle.",
-        "explanation": "The 2024 construction uses cyclic shifts along two axes and commuting X and Z checks; twists are related generalizations."
+        "explanation": "The 2024 theoretical construction uses two commuting cyclic shifts and X/Z checks; its reported memory-performance estimates were simulated. Twisted boundary constructions are related generalizations."
       }
     ],
     "down": [
@@ -4249,7 +4249,7 @@
         "row": 0,
         "col": 2,
         "length": 5,
-        "hint": "Translated subgroup.",
+        "hint": "All products of a fixed element with a subgroup.",
         "explanation": "Stabilizer cosets classify Pauli errors with equivalent action, treating phases appropriately."
       },
       {
@@ -4268,10 +4268,10 @@
       {
         "number": 3,
         "answer": "FIDELITY",
-        "clue": "Quantum-state similarity measure equal to one for identical normalized states",
+        "clue": "Quantum-state similarity measure with value one for identical normalized states",
         "topic": "QEC Papers",
-        "ref": "IBM Quantum Learning — Density matrices",
-        "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/introduction",
+        "ref": "IBM Quantum Learning — Fidelity",
+        "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/purifications-and-fidelity/fidelity",
         "row": 1,
         "col": 4,
         "length": 8,
@@ -4301,7 +4301,7 @@
         "row": 2,
         "col": 0,
         "length": 10,
-        "hint": "Different errors, same encoded action.",
+        "hint": "Same effect on the code space does not require identical physical errors.",
         "explanation": "Pauli errors differing by a stabilizer up to phase are equivalent; equal syndromes alone do not establish equivalence."
       }
     ]
@@ -4398,15 +4398,15 @@
       {
         "number": 1,
         "answer": "HHL",
-        "clue": "Initials of Harrow, Hassidim and Lloyd’s quantum linear-systems algorithm",
+        "clue": "Three initials of the researchers behind a quantum linear-systems algorithm",
         "topic": "Quantum Algorithms",
         "ref": "Harrow, Hassidim, Lloyd (2009)",
         "refUrl": "https://arxiv.org/abs/0811.3171",
         "row": 0,
         "col": 0,
         "length": 3,
-        "hint": "Three surnames.",
-        "explanation": "Under data-access and conditioning assumptions it prepares a state proportional to a linear-system solution, not the full classical vector for free."
+        "hint": "A quantum linear-system solver named for its authors.",
+        "explanation": "The theoretical algorithm prepares a state proportional to a solution under assumptions on data access, conditioning and other parameters; it does not return a full classical vector for free."
       },
       {
         "number": 5,
@@ -4452,7 +4452,7 @@
       {
         "number": 3,
         "answer": "RANDOM",
-        "clue": "Describes an outcome not predetermined by its probability model",
+        "clue": "Describes a measurement outcome sampled from a probability distribution rather than fixed in advance",
         "topic": "Quantum Basics",
         "ref": "IBM Quantum Learning — Basics of quantum information",
         "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
@@ -4568,8 +4568,8 @@
         "answer": "LATTICE",
         "clue": "___ surgery: joint logical measurements using merging and splitting code patches",
         "topic": "QEC",
-        "ref": "Horsman et al. (2012), lattice surgery",
-        "refUrl": "https://doi.org/10.1088/1367-2630/14/12/123011",
+        "ref": "Horsman et al., lattice surgery (2011 preprint; 2012 journal)",
+        "refUrl": "https://arxiv.org/abs/1111.4022",
         "row": 1,
         "col": 2,
         "length": 7,
@@ -4579,7 +4579,7 @@
       {
         "number": 6,
         "answer": "ANYON",
-        "clue": "Two-dimensional quasiparticle with exchange statistics beyond ordinary bosons and fermions",
+        "clue": "Two-dimensional excitation that can have exchange statistics beyond ordinary bosons and fermions",
         "topic": "QEC",
         "ref": "Kitaev, Fault-tolerant quantum computation by anyons (1997 preprint; 2003 journal)",
         "refUrl": "https://arxiv.org/abs/quant-ph/9707021",
@@ -4594,8 +4594,8 @@
         "answer": "SURGERY",
         "clue": "Lattice ___: joining and splitting surface code patches",
         "topic": "QEC",
-        "ref": "Horsman et al. (2012), lattice surgery",
-        "refUrl": "https://doi.org/10.1088/1367-2630/14/12/123011",
+        "ref": "Horsman et al., lattice surgery (2011 preprint; 2012 journal)",
+        "refUrl": "https://arxiv.org/abs/1111.4022",
         "row": 5,
         "col": 0,
         "length": 7,
@@ -4653,7 +4653,7 @@
         "row": 1,
         "col": 0,
         "length": 5,
-        "hint": "Coordinate axes.",
+        "hint": "Independent coordinate directions.",
         "explanation": "An orthonormal basis specifies coordinates and a projective measurement with state-dependent probabilities."
       }
     ]
@@ -4891,8 +4891,8 @@
         "answer": "BERNSTEIN",
         "clue": "Co-author of the ___–Vazirani algorithm finding a hidden bitstring in one query",
         "topic": "Quantum Algorithms",
-        "ref": "Bernstein & Vazirani (1993)",
-        "refUrl": "https://doi.org/10.1145/167088.167097",
+        "ref": "IBM Quantum Learning — Deutsch–Jozsa and Bernstein–Vazirani",
+        "refUrl": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/deutsch-jozsa-algorithm",
         "row": 0,
         "col": 0,
         "length": 9,

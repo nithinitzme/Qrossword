@@ -24,3 +24,6 @@ Static site contains puzzle answers and future editions in JSON, though the UI h
 
 ## Scientific review
 See [the per-term audit](docs/scientific-audit-2026-12-10.md). All 166 terms have individually reviewed clues, explanations, hints and further-reading links. This model-assisted audit is not independent peer review. CI checks archive and fallback metadata against the vocabulary; individual source verification and human editorial approval remain outstanding.
+
+## Editorial publication gate
+See [the nine-check editorial process](docs/editorial-process.md). The pending review intentionally prevents production publication until a human explicitly approves the exact vocabulary and ledger digest. The approval is reusable for daily generation and invalidated by content changes.
