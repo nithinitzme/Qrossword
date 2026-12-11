@@ -43,7 +43,7 @@ async function layout(page,label){
  await page.locator('#share').click();assert.match(await page.locator('#modalBody').innerText(),/No answers are shared/);await page.locator('#close').click();
  await page.reload();await page.locator('#board .cell').first().waitFor();await page.waitForFunction(()=>!document.querySelector('.game').inert);assert.match(await page.locator('#learning').innerText(),/What you learned/i);assert.equal(await page.locator('#modal[open]').count(),0);
  // Corrupt storage cannot crash gameplay.
- await page.evaluate(k=>{localStorage.setItem(k,JSON.stringify({values:null,marks:null,revealed:null,seconds:-1,solved:true}));localStorage.setItem('qross:v2:stats',JSON.stringify({bad:null}))},key);
+ await page.addInitScript(k=>{if(!sessionStorage.getItem('qa-corrupt-once')){sessionStorage.setItem('qa-corrupt-once','1');localStorage.setItem(k,JSON.stringify({values:null,marks:null,revealed:null,seconds:-1,solved:true}));localStorage.setItem('qross:v2:stats',JSON.stringify({bad:null}))}},key);
  await page.reload();await page.locator('#board .cell').first().waitFor();await page.waitForFunction(()=>!document.querySelector('.game').inert);assert.ok(await page.locator('#hint').isEnabled());assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).solved,key),false);
  // Research deep links, calendar and explicit fallback for a future/nonexistent edition.
  await ready(page,url+'?date='+date+'&level=paper');assert.match(await page.locator('#paperBanner').innerText(),/BEYOND THE ABSTRACT/);await page.getByRole('button',{name:'Research calendar'}).click();assert.match(await page.locator('#modalTitle').innerText(),/Research calendar/);await page.locator('#close').click();
