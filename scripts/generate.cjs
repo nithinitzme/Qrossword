@@ -29,7 +29,7 @@ function validate(p){
 
 function rng(seed){let x=seed>>>0;return ()=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return x/4294967296}}
 
-function layout(pool,count,seed,maxSide=15){
+function layout(pool,count,seed,maxSide=15,daily=false){
  const rand=rng(seed),key=(r,c)=>`${r},${c}`;
  let best=null,bestScore=-Infinity;
  for(let attempt=0;attempt<40;attempt++){
@@ -60,7 +60,7 @@ function layout(pool,count,seed,maxSide=15){
   across.sort((a,b)=>a.number-b.number);down.sort((a,b)=>a.number-b.number);
   const score=[...cells.values()].filter(c=>c.dirs.length===2).length*60+Math.min(across.length,down.length)*18-R*C*.5-Math.abs(R-C)*2;
   if(score>bestScore){best={rows:R,cols:C,grid:g,cellNumbers,across,down};bestScore=score}
-  if(attempt>=7&&best)break
+  if(attempt>=(daily?15:7)&&best)break
  }
  if(!best)throw Error(`Unable to build ${count}-word grid`);validate(best);return best
 }
@@ -80,12 +80,12 @@ function maintain(bank,terms,date,days=30){
    const sorted=terms[level].slice().sort((a,b)=>(last.get(a.answer)||"").localeCompare(last.get(b.answer)||"")||(uses.get(a.answer)||0)-(uses.get(b.answer)||0)||a.answer.localeCompare(b.answer));
    const seed=Number(day.replace(/-/g,""))+count*991;let grid;
    // Enforce a recent-use cooldown when feasible, then relax it only if no valid grid fits.
-   const target=Math.min(7,Math.max(1,Math.floor(sorted.length/count)-1));
+   const target=Math.min(14,Math.max(1,Math.floor(sorted.length/count)-1));
    for(let cooldown=target;cooldown>=0&&!grid;cooldown--){
     const eligible=sorted.filter(t=>!last.has(t.answer)||(Date.parse(day)-Date.parse(last.get(t.answer)))/86400000>cooldown);
     if(eligible.length<count)continue;
     for(const n of [...new Set([Math.min(count+4,eligible.length),Math.min(count+8,eligible.length),Math.min(24,eligible.length),eligible.length])]){
-     try{grid=layout(eligible.slice(0,n),count,seed+n+cooldown*101);break}catch{}
+     try{grid=layout(eligible.slice(0,n),count,seed+n+cooldown*101,15,true);break}catch{}
     }
    }
    if(!grid)throw Error(`No valid ${level} grid for ${day}`);
