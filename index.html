@@ -4999,7 +4999,7 @@ function paperBanner(q){
  const m=q.paper;box.append(el('div','BEYOND THE ABSTRACT · '+paperThemes[m.theme],'eyebrow'),el('h2',m.title),el('p',m.authors),el('p',m.venue+' · '+m.evidence),paperLink(m));const b=el('button','Research calendar');b.onclick=paperCalendar;box.append(b);
 }
 function paperReview(q){const m=q.paper;if(!m)return null;const wrap=el('article',undefined,'paper-review');wrap.append(el('h3','Beyond the Abstract · Research debrief'));
- for(const [label,value] of [['What the paper contributes',m.summary],['Evidence and limitations',m.limitation],['Open research question',m.question]])wrap.append(el('h4',label),el('p',value));wrap.append(paperLink(m),el('p','AI-assisted educational review; not independent peer review.','muted'));return wrap}
+ for(const [label,value] of [['What the paper contributes',m.summary],['Evidence and limitations',m.limitation],['Open research question',m.question]])wrap.append(el('h4',label),el('p',value));wrap.append(paperLink(m),el('p','Review scope: '+m.review.scope,'muted'),el('p','AI-assisted educational review; not independent peer review.','muted'));return wrap}
 function playerMetrics(){return progressMetrics(stats,available,todayUTC())}
 function refreshPlayerSummary(){const m=playerMetrics(),n=milestones(m).filter(x=>x.earned).length;const summary=$('playerSummary');summary.replaceChildren(el('strong',m.completed+' completed'),el('span',' · '+m.uniqueTerms+' terms encountered · '+n+' achievements'))}
 
