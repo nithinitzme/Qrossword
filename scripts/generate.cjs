@@ -71,7 +71,8 @@ function maintain(bank,terms,date,days=30){
  const levels=[["easy",6,"Quantum Mini"],["medium",7,"Quantum Explorer"],["hard",8,"QEC Research Challenge"]];
  if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isInteger(days)||days<1||days>90)throw Error("Invalid date/buffer");
  const start=new Date(date+"T00:00:00Z");if(start.toISOString().slice(0,10)!==date)throw Error("Invalid calendar date");
- const out=bank.slice();bankCheck(out);
+ const byAnswer=new Map(Object.values(terms).flat().map(t=>[t.answer,t]));
+ const out=bank.map(p=>({...p,...Object.fromEntries(['across','down'].map(dir=>[dir,p[dir].map(e=>{const t=byAnswer.get(e.answer);if(!t)throw Error('Missing vocabulary for '+e.answer);return {...e,...t}})]))}));bankCheck(out);
  const earliest=[date,...out.map(p=>p.date)].sort()[0],base=new Date(earliest+"T00:00:00Z");
  for(let i=0;i<days;i++){const d=new Date(start.getTime()+i*86400000),day=d.toISOString().slice(0,10);
   for(const [level,count,title] of levels){if(out.some(p=>p.date===day&&p.difficulty===level))continue;

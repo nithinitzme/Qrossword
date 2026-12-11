@@ -13,6 +13,11 @@ on:
     - cron: '17 0 * * *'
     - cron: '37 12 * * *'
   workflow_dispatch:
+    inputs:
+      approve_digest:
+        description: 'Optional: exact editorial digest reviewed and approved by you'
+        required: false
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -31,6 +36,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Record explicit human editorial approval
+        if: github.event_name == 'workflow_dispatch' && inputs.approve_digest != ''
+        env:
+          APPROVAL_DIGEST: ${{ inputs.approve_digest }}
+          APPROVER: ${{ github.actor }}
+        run: node scripts/editorial.cjs --approve "$APPROVER" "$APPROVAL_DIGEST"
+      - name: Require editorial approval for publication
+        run: node scripts/editorial.cjs --check
       - name: Generate rolling 30-day buffer and validate
         run: |
           node scripts/generate.cjs --days 30
@@ -39,7 +52,7 @@ jobs:
         run: |
           git config user.name 'Qrossword Bot'
           git config user.email 'bot@qeclabs.com'
-          git add puzzles.json social_post.json
+          git add puzzles.json social_post.json data/editorial-approval.json
           if ! git diff --cached --quiet; then
             git commit -m "Maintain Qrossword buffer $(date -u +%F)"
             git push origin main
